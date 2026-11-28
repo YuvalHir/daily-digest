@@ -1,0 +1,361 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 21,
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T20:42:28+02:00",
+  "editionType": "close",
+  "editionSlug": "2042-close",
+  "editorialLead": {
+    "he": "ראלי סגירה ביום מקוצר: S&P ‎+1.61%, זינוק תוך-יומי של Anthropic, ותקיפה אמריקאית על אונייה שיצאה מאיראן",
+    "en": "Rally into a half-day close: S&P +1.61%, an Anthropic intraday surge, and a US strike on a vessel out of Iran"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה את יום המסחר המקוצר בראלי: S&P עלה 1.61% והנאסד״ק 2.31%, לפי נתוני הסגירה של רויטרס. Anthropic זינקה מעל 11% במהלך המסחר.",
+    "en": "Wall Street closed the shortened session in a rally: the S&P rose 1.61% and the Nasdaq 2.31%, per Reuters closing data. Anthropic jumped over 11% intraday."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "ANT"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "close-rally",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה ירוקה ביום מקוצר",
+        "en": "Wall Street · green close on a half day"
+      },
+      "headline": {
+        "he": "סגירה ירוקה: S&P עלה 1.61%, הנאסד״ק 2.31% והדאו 1.19% - נתוני סגירה מסודרים של רויטרס",
+        "en": "Green close: S&P up 1.61%, Nasdaq 2.31%, Dow 1.19% - settled Reuters closing data"
+      },
+      "summary": {
+        "he": "יום המסחר המקוצר ב-27 בנובמבר הסתיים בראלי. לפי סיכום הסגירה של רויטרס, ה-S&P 500 עלה 115.56 נקודות, כלומר 1.61%, לסגירה של 7,298.34 - הגבוהה מאז 18 בנובמבר; הדאו עלה 597.69 נקודות, כלומר 1.19%, ל-50,780.64; והנאסד״ק עלה 543.70 נקודות, כלומר 2.31%, ל-24,129.50. האימות מול ממשק הציטוטים הרשמי של נאסד״ק התייחס למדד הנאסד״ק בלבד, והוא זהה לחלוטין לנתון רויטרס. ציטוטי CNBC ויאהו מ-13:20 עד 13:26 שעון ניו יורק זהים בנאסד״ק ונבדלים בשני המדדים האחרים: S&P 7,297.49 (פער של 0.85 נקודה, כלומר 1.60% מול 1.61%) ודאו 50,774.94 (פער של 5.70 נקודות, כלומר 1.18% מול 1.19%); לפי אותם ציטוטים הנאסד״ק 100 סגר בעלייה של 2.61% ל-26,726.39. הפערים מוצגים כפי שהם, בלי מיצוע בין המקורות.",
+        "en": "The shortened November 27 session ended in a rally. Per Reuters' closing wrap, the S&P 500 rose 115.56 points, or 1.61%, to close at 7,298.34 - its highest since November 18; the Dow rose 597.69 points, or 1.19%, to 50,780.64; and the Nasdaq rose 543.70 points, or 2.31%, to 24,129.50. Verification against Nasdaq's official quote API covered the Nasdaq Composite only, and it matches Reuters exactly. CNBC/Yahoo quotes from 1:20-1:26 PM New York time match on the Nasdaq and differ on the other two: S&P 7,297.49 (a 0.85-point gap, 1.60% versus 1.61%) and Dow 50,774.94 (a 5.70-point gap, 1.18% versus 1.19%); per the same quotes the Nasdaq 100 closed up 2.61% at 26,726.39. The differences are shown as they are, with no averaging between sources."
+      },
+      "source": {
+        "name": "Reuters · Wall Street ends higher as battered AI stocks gain in volatile week",
+        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:week}}",
+          "url": "https://x.com/DeItaone/status/2126376724854432090"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:tril}}",
+          "url": "https://x.com/KobeissiLetter/status/2126375863121834116"
+        }
+      ],
+      "timeRefs": {
+        "week": {
+          "at": "2026-11-27T18:04:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tril": {
+          "at": "2026-11-27T18:01:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "לסיכום השבוע, לפי DeItaone ב-{{time:week}}: ה-S&P עלה 5.6% והשלים את השבוע הטוב ביותר מאז אפריל 2025, הנאסד״ק עלה 6.7% בשבוע הטוב ביותר שלו מאז אפריל 2026, והדאו עלה 5.5%.",
+          "ה-S&P הוסיף היום כטריליון דולר לשווי השוק, לפי KobeissiLetter ב-{{time:tril}}.",
+          "לפי רויטרס, המסחר התנהל בנפחים דלים ביום המקוצר, וה-S&P והנאסד״ק עדיין בכיוון לנובמבר הגרוע מאז 2008 - לשון רויטרס היא ״on track״, לא נתון רשמי של סוף חודש."
+        ],
+        "en": [
+          "For the week, per DeItaone at {{time:week}}: the S&P rose 5.6% for its best week since April 2025, the Nasdaq rose 6.7% for its best week since April 2026, and the Dow rose 5.5%.",
+          "The S&P added about $1 trillion of market cap today, per KobeissiLetter at {{time:tril}}.",
+          "Per Reuters, trading ran on thin half-day volumes, and the S&P and Nasdaq are still 'on track' for their worst November since 2008 - Reuters' wording, not an official month-end figure."
+        ]
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-surge",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "Anthropic · זינוק תוך-יומי",
+        "en": "Anthropic · intraday surge"
+      },
+      "headline": {
+        "he": "Anthropic זינקה מעל 11% במהלך המסחר ושוויה עבר את ברקשייר - צילומי מצב תוך-יומיים, לא נתון סגירה",
+        "en": "Anthropic jumped over 11% intraday and passed Berkshire - intraday snapshots, not a close"
+      },
+      "summary": {
+        "he": "מניית Anthropic (הטיקר ANT) האיצה במהלך היום ונסחרה לקראת הסגירה בעלייה של מעל 11%, סביב 92 דולר למניה - 11% מעל מחיר ההנפקה - לפי KobeissiLetter ב-{{time:ant11}}. שווי השוק של החברה עלה ביותר מ-100 מיליארד דולר במהלך היום, לפי StockMKTNewz ב-{{time:ant100}}, ושוב עבר את שווי ברקשייר האת׳אוויי, לפי StockMKTNewz ב-{{time:antbrk}}. אלה צילומי מצב תוך-יומיים בשעות הצוינו; לא פורסם נתון סגירה רשמי למנייה בזמן הפקת המהדורה.",
+        "en": "Anthropic stock (ticker ANT) accelerated through the day and traded near the close up more than 11%, around $92 a share - 11% above its IPO price - per KobeissiLetter at {{time:ant11}}. The company's market cap rose by more than $100 billion during the day, per StockMKTNewz at {{time:ant100}}, and again passed Berkshire Hathaway's, per StockMKTNewz at {{time:antbrk}}. These are intraday snapshots at the times shown; no official closing print for the stock was published when this edition was produced."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:ant11}}",
+        "url": "https://x.com/KobeissiLetter/status/2126360829151068191"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:ant100}}",
+          "url": "https://x.com/StockMKTNewz/status/2126373265102823447"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:antbrk}}",
+          "url": "https://x.com/StockMKTNewz/status/2126367895307661495"
+        }
+      ],
+      "timeRefs": {
+        "ant11": {
+          "at": "2026-11-27T17:01:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ant100": {
+          "at": "2026-11-27T17:51:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "antbrk": {
+          "at": "2026-11-27T17:29:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "centcom-strike",
+      "section": "geopolitics",
+      "priority": 3,
+      "kicker": {
+        "he": "מפרץ · תקיפה אמריקאית",
+        "en": "Gulf · US strike"
+      },
+      "headline": {
+        "he": "CENTCOM: כלי טיס אמריקאיים תקפו אונייה בדגל פלאו שיצאה מנמל באיראן וניסתה לפרוץ סגר",
+        "en": "CENTCOM: US aircraft struck a Palau-flagged vessel that left an Iranian port and tried to run a blockade"
+      },
+      "summary": {
+        "he": "כלי טיס של צבא ארה״ב תקפו בתחמושת מדויקת את ה-Pacific Archer, אוניית סוחר בדגל פלאו, ופגעו בירכתיה, לפי הודעת CENTCOM שציטט FirstSquawk ב-{{time:strike}}. לפי CENTCOM, האונייה יצאה מנמל באיראן וניסתה לפרוץ את הסגר, כפי שצוטט ב-{{time:depart}}. זוהי הודעה של CENTCOM, והפרטים מיוחסים לה.",
+        "en": "US military aircraft struck the Pacific Archer, a Palau-flagged merchant vessel, with precision munitions hitting its stern, per a CENTCOM statement quoted by FirstSquawk at {{time:strike}}. According to CENTCOM, the vessel had departed an Iranian port and tried to run the blockade, as quoted at {{time:depart}}. This is a CENTCOM statement and the details are attributed to it."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:strike}}",
+        "url": "https://x.com/FirstSquawk/status/2126368882269237643"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:depart}}",
+          "url": "https://x.com/FirstSquawk/status/2126350896078663749"
+        }
+      ],
+      "timeRefs": {
+        "strike": {
+          "at": "2026-11-27T17:33:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "depart": {
+          "at": "2026-11-27T16:22:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "cloudone-breach",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "סייבר · פריצה ל-Cloud One",
+        "en": "Cyber · Cloud One breach"
+      },
+      "headline": {
+        "he": "רויטרס: האקרים פרצו ל-Cloud One, פלטפורמת הענן הראשית של חיל האוויר האמריקאי",
+        "en": "Reuters: hackers breached Cloud One, the US Air Force flagship cloud platform"
+      },
+      "summary": {
+        "he": "האקרים פרצו ל-Cloud One, פלטפורמת מחשוב הענן המרכזית של חיל האוויר האמריקאי, כך דיווחה רויטרס לפי LiveSquawk ב-{{time:co1}}. לפי KobeissiLetter ב-{{time:co2}}, הפריצה עלולה לסכן מידע טקטי, אישי ולוגיסטי רגיש.",
+        "en": "Hackers breached Cloud One, the US Air Force's flagship cloud computing platform, Reuters reported per LiveSquawk at {{time:co1}}. Per KobeissiLetter at {{time:co2}}, the breach could jeopardize sensitive tactical, personnel and logistics information."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:co1}}",
+        "url": "https://x.com/LiveSquawk/status/2126272104207151398"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:co2}}",
+          "url": "https://x.com/KobeissiLetter/status/2126275511076708534"
+        }
+      ],
+      "timeRefs": {
+        "co1": {
+          "at": "2026-11-27T11:09:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "co2": {
+          "at": "2026-11-27T11:22:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "trump-nvidia-stake",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "NVIDIA · אמירת טראמפ",
+        "en": "NVIDIA · Trump remark"
+      },
+      "headline": {
+        "he": "טראמפ לניו יורק פוסט: שקל השקעה ממשלתית ב-NVIDIA בדומה ל-Intel",
+        "en": "Trump to the NY Post: he considered a government stake in Nvidia similar to Intel"
+      },
+      "summary": {
+        "he": "נשיא ארה״ב טראמפ אמר לניו יורק פוסט ששקל השקעה ממשלתית ב-NVIDIA בדומה לעסקת Intel, והוסיף ש״כנראה עוד לא מאוחר מדי״, לפי DeItaone ב-{{time:nyp}}. בראיון הועלתה גם שאלת הסכנות של סחר במידע פנים.",
+        "en": "President Trump told the New York Post he has considered a government stake in Nvidia similar to the Intel deal, adding that 'it's probably not too late', per DeItaone at {{time:nyp}}. The interview also raised insider-trading concerns."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:nyp}}",
+        "url": "https://x.com/DeItaone/status/2126346536250400914"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "nyp": {
+          "at": "2026-11-27T16:04:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "corporate-deals",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "עסקאות · OpenAI, ורייזון, Palantir",
+        "en": "Deals · OpenAI, Verizon, Palantir"
+      },
+      "headline": {
+        "he": "OpenAI תבעה את אפל שכנגד; ורייזון במו״מ על Fidium ב-6 מיליארד דולר; פולין חתמה עם Palantir על 300 מיליון",
+        "en": "OpenAI countersued Apple; Verizon in $6B Fidium talks; Poland signed a $300M Palantir deal"
+      },
+      "summary": {
+        "he": "OpenAI הגישה תביעה שכנגד נגד אפל בטענה לגניבת סודות מסחריים, כך דיווחה ה-Financial Times לפי LiveSquawk ב-{{time:oai}}. ורייזון נמצאת במו״מ מתקדם לרכישת Fidium תמורת כ-6 מיליארד דולר כדי להרחיב את פרישת הברודבנד, כך דיווחה ה-FT לפי LiveSquawk ב-{{time:vz}}. פולין חתמה על הסכם עם Palantir בהיקף של כ-300 מיליון דולר לחמש שנים לאימוץ מערכת Maven, לפי StockMKTNewz ב-{{time:pltr}}; ההסכם נמסר גם קודם ביום ב-{{time:pltr2}}.",
+        "en": "OpenAI filed a countersuit against Apple claiming trade-secret theft, the Financial Times reported per LiveSquawk at {{time:oai}}. Verizon is in advanced talks to buy Fidium for about $6 billion to expand its broadband footprint, per the FT via LiveSquawk at {{time:vz}}. Poland signed an agreement with Palantir worth about $300 million over five years to adopt the Maven Smart System, per StockMKTNewz at {{time:pltr}}; the deal was also reported earlier in the day at {{time:pltr2}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:oai}}",
+        "url": "https://x.com/LiveSquawk/status/2126381730735251607"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:vz}}",
+          "url": "https://x.com/LiveSquawk/status/2126368163411677518"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:pltr}}",
+          "url": "https://x.com/StockMKTNewz/status/2126371415460823358"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:pltr2}}",
+          "url": "https://x.com/StockMKTNewz/status/2126282009396097334"
+        }
+      ],
+      "timeRefs": {
+        "oai": {
+          "at": "2026-11-27T18:24:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vz": {
+          "at": "2026-11-27T17:30:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pltr": {
+          "at": "2026-11-27T17:43:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pltr2": {
+          "at": "2026-11-27T11:48:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-central-banks",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "מאקרו · ריביות ותחזיות",
+        "en": "Macro · rates and forecasts"
+      },
+      "headline": {
+        "he": "דרום קוריאה העלתה ריבית ל-3.25%; תחזית ה-NY Fed עלתה ל-2.99%; אינפלציית צרפת 2.9%",
+        "en": "South Korea hiked to 3.25%; NY Fed Nowcast rose to 2.99%; French CPI 2.9%"
+      },
+      "summary": {
+        "he": "בנק דרום קוריאה העלה את הריבית בפעם השלישית השנה, ב-25 נקודות בסיס ל-3.25%, ואיתת על העלאות נוספות, לפי charliebilello ב-{{time:kor}}. תחזית ה-GDP Nowcast של הפד של ניו יורק לרבעון הרביעי עלתה ל-2.99% מ-2.85%, לפי LiveSquawk ב-{{time:nowcast}}. בצרפת, מדד המחירים לצרכן לנובמבר עלה ב-2.9% בחישוב שנתי, מתחת לתחזית של 3.4%, והתוצר ירד ב-0.2%, לפי LiveSquawk ב-{{time:france}}.",
+        "en": "South Korea hiked rates for the third time this year, by 25 basis points to 3.25%, signaling more hikes to come, per charliebilello at {{time:kor}}. The NY Fed GDP Nowcast for Q4 rose to 2.99% from 2.85%, per LiveSquawk at {{time:nowcast}}. In France, November CPI rose 2.9% year over year, below the 3.4% estimate, and GDP fell 0.2%, per LiveSquawk at {{time:france}}."
+      },
+      "source": {
+        "name": "@charliebilello · {{time:kor}}",
+        "url": "https://x.com/charliebilello/status/2126366130105377156"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:nowcast}}",
+          "url": "https://x.com/LiveSquawk/status/2126373698865344915"
+        },
+        {
+          "name": "@LiveSquawk · {{time:france}}",
+          "url": "https://x.com/LiveSquawk/status/2126221263794213342"
+        }
+      ],
+      "timeRefs": {
+        "kor": {
+          "at": "2026-11-27T17:22:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nowcast": {
+          "at": "2026-11-27T17:52:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "france": {
+          "at": "2026-11-27T07:47:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
