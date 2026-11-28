@@ -1,0 +1,617 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 20,
+  "date": "2026-11-27",
+  "publishedAt": "2026-11-27T17:22:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1722-open",
+  "editorialLead": {
+    "he": "ראלי התאוששות ביום מסחר מקוצר, אבל NVIDIA התהפכה על דיווח בלומברג והנפט זינק על רקע איראן",
+    "en": "Relief rally on a shortened session, but NVIDIA flipped on a Bloomberg report and oil surged on Iran"
+  },
+  "topSummary": {
+    "he": "וול סטריט נפתחה ב-27 בנובמבר בראלי התאוששות: S&P עלה 1.12% והנאסד״ק 1.46% בפתיחה, לפי קריאות FirstSquawk. NVIDIA התהפכה לשלילי אחרי דיווח בלומברג על שבבי Blackwell באתר בסין, והנפט זינק על רקע הצהרות משמרות המהפכה.",
+    "en": "Wall Street opened on November 27 with a relief rally: the S&P rose 1.12% and the Nasdaq 1.46% at the open, per FirstSquawk readings. NVIDIA turned negative after a Bloomberg report on Blackwell chips at a China site, and oil surged on IRGC statements."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "NVDA",
+    "ANT",
+    "META"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "open-rally",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · פתיחה ירוקה ביום מקוצר",
+        "en": "Wall Street · green open on a half day"
+      },
+      "headline": {
+        "he": "ראלי התאוששות בפתיחה: S&P עלה 1.12%, הנאסד״ק 1.46%, והדאו 1.00% - קריאות פתיחה של FirstSquawk",
+        "en": "Relief rally at the open: S&P up 1.12%, Nasdaq 1.46%, Dow 1.00% - FirstSquawk opening readings"
+      },
+      "summary": {
+        "he": "יום המסחר המקוצר ב-27 בנובמבר נפתח בראלי התאוששות אחרי יומיים אדומים. לפי קריאות הפתיחה של FirstSquawk ב-{{time:open}}, ה-S&P 500 עלה 80.63 נקודות, כלומר 1.12%, ל-7,263.41, הדאו עלה 502.15 נקודות, כלומר 1.00%, ל-50,685.10, והנאסד״ק עלה 343.53 נקודות, כלומר 1.46%, ל-23,929.33. אלו קריאות פתיחה של FirstSquawk, לא נתוני סגירה; נתוני הסגירה המוסדרים יאומתו מול מקור בלתי תלוי בסיכום הסגירה. בהמשך המסחר הנאסד״ק 100 קיצץ את העלייה ל-1%, לפי FirstSquawk ב-{{time:ndx1}}.",
+        "en": "Friday's shortened session on November 27 opened with a relief rally after two red days. Per FirstSquawk's opening readings at {{time:open}}, the S&P 500 rose 80.63 points, or 1.12%, to 7,263.41, the Dow rose 502.15 points, or 1.00%, to 50,685.10, and the Nasdaq rose 343.53 points, or 1.46%, to 23,929.33. These are FirstSquawk opening readings, not closing data; settled closes will be verified against an independent source in the closing summary. Later in the session the Nasdaq 100 pared its gain to 1%, per FirstSquawk at {{time:ndx1}}."
+      },
+      "bullets": {
+        "he": [
+          "הפתיחה באה אחרי פרה-מרקט ירוק: חוזי הנאסד״ק עלו כמעט 3%, הקוספי זינק 4.2% ומניות השבבים האסייתיות עלו בחדות, לפי wallstengine ב-{{time:prem}}; השבבים הגרמנים עלו 3% עד 6% באירופה, לפי FirstSquawk ב-{{time:gsemi}}.",
+          "כל מניות השבבים בתעודת הסל XSD נסחרו בעליות בבוקר, לפי eWhispers ב-{{time:xsd}}.",
+          "המסחר היום מסתיים ב-13:00 שעון ניו יורק, 20:00 שעון ישראל, לפי StockMKTNewz ב-{{time:half}}."
+        ],
+        "en": [
+          "The open followed a green premarket: Nasdaq futures rose nearly 3%, the KOSPI jumped 4.2% and Asian chip stocks rallied, per wallstengine at {{time:prem}}; German semiconductors rose 3% to 6% in Europe, per FirstSquawk at {{time:gsemi}}.",
+          "Every semiconductor stock in the XSD ETF traded higher in the morning, per eWhispers at {{time:xsd}}.",
+          "Trading today ends at 13:00 New York time, 20:00 Israel time, per StockMKTNewz at {{time:half}}."
+        ]
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:open}}",
+        "url": "https://x.com/FirstSquawk/status/2126323215199076383"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ndx1}}",
+          "url": "https://x.com/FirstSquawk/status/2126324861752823889"
+        },
+        {
+          "name": "@wallstengine · {{time:prem}}",
+          "url": "https://x.com/wallstengine/status/2126203599571349785"
+        },
+        {
+          "name": "@FirstSquawk · {{time:gsemi}}",
+          "url": "https://x.com/FirstSquawk/status/2126227471972667539"
+        },
+        {
+          "name": "@eWhispers · {{time:xsd}}",
+          "url": "https://x.com/eWhispers/status/2126308771978776657"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:half}}",
+          "url": "https://x.com/StockMKTNewz/status/2126325831479742642"
+        }
+      ],
+      "timeRefs": {
+        "open": {
+          "at": "2026-11-27T14:32:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx1": {
+          "at": "2026-11-27T14:38:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "prem": {
+          "at": "2026-11-27T06:36:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gsemi": {
+          "at": "2026-11-27T08:11:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "xsd": {
+          "at": "2026-11-27T13:34:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "half": {
+          "at": "2026-11-27T14:42:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvda-blackwell",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · דיווח בלומברג",
+        "en": "NVIDIA · Bloomberg report"
+      },
+      "headline": {
+        "he": "NVIDIA התהפכה לשלילי אחרי דיווח: שבבי Blackwell נמצאו באתר בסין הקשור לאליס הואנג",
+        "en": "NVIDIA turned negative after a report that Blackwell chips were found at a China site tied to Alice Huang"
+      },
+      "summary": {
+        "he": "מניית NVIDIA מחקה את העליות והתהפכה לשלילי אחרי שבלומברג דיווחה ששבבי Blackwell של החברה נמצאו באתר בסין הקשור לאליס הואנג, לפי KobeissiLetter ב-{{time:nvda}}; הדיווח עצמו נצטט גם ב-DeItaone ב-{{time:nvda2}}. זהו דיווח של בלומברג, לא ממצא רשמי.",
+        "en": "NVIDIA stock erased its gains and turned negative after Bloomberg reported that the company's Blackwell chips were found at a site in China linked to Alice Huang, per KobeissiLetter at {{time:nvda}}; the report itself was also cited by DeItaone at {{time:nvda2}}. This is a Bloomberg report, not an official finding."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:nvda}}",
+        "url": "https://x.com/KobeissiLetter/status/2126327729712968167"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:nvda2}}",
+          "url": "https://x.com/DeItaone/status/2126323212103598193"
+        }
+      ],
+      "timeRefs": {
+        "nvda": {
+          "at": "2026-11-27T14:50:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvda2": {
+          "at": "2026-11-27T14:32:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "bigtech-rebound",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "טכנולוגיה · ראלי ביג-טק",
+        "en": "Tech · big-tech rally"
+      },
+      "headline": {
+        "he": "ביג-טק התאושש: Anthropic עלתה 3.5% ו-Meta עלתה 3% בפתיחה; CoreWeave המשיכה לרדת",
+        "en": "Big tech rebounded: Anthropic rose 3.5% and Meta 3% at the open; CoreWeave kept falling"
+      },
+      "summary": {
+        "he": "מניות הטכנולוגיה הגדולות התאוששו מהמכירות של תחילת השבוע: הטיקר ANT עלה 3.5% ו-Meta עלתה 3.0%, לפי DeItaone ב-{{time:rebound}}. הזהות מאומתת: הכוונה ב-ANT היא ל-Anthropic - FirstSquawk ציין את השם המלא ״ANTHROPIC״ בפרה-מרקט ב-{{time:antname}}, ובימים האחרונים DeItaone עצמו כתב ״ANT - ANTHROPIC״ במפורש. CoreWeave ירדה 2.3% והמשיכה את הירידות, לפי DeItaone ב-{{time:crwv}}.",
+        "en": "Large technology stocks rebounded from the week's selloff: the ANT ticker rose 3.5% and Meta rose 3.0%, per DeItaone at {{time:rebound}}. The identity is verified: ANT refers to Anthropic - FirstSquawk used the full name 'ANTHROPIC' in the premarket at {{time:antname}}, and DeItaone itself wrote 'ANT - ANTHROPIC' explicitly in recent days. CoreWeave fell 2.3%, extending its losses, per DeItaone at {{time:crwv}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:rebound}}",
+        "url": "https://x.com/DeItaone/status/2126323481620992362"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:antname}}",
+          "url": "https://x.com/FirstSquawk/status/2126242769496858737"
+        },
+        {
+          "name": "@DeItaone · {{time:crwv}}",
+          "url": "https://x.com/DeItaone/status/2126329004504588359"
+        }
+      ],
+      "timeRefs": {
+        "rebound": {
+          "at": "2026-11-27T14:33:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "antname": {
+          "at": "2026-11-27T09:12:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "crwv": {
+          "at": "2026-11-27T14:55:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ai-credit",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "אשראי · אזהרת גולדמן",
+        "en": "Credit · Goldman warning"
+      },
+      "headline": {
+        "he": "חוב ענף ה-AI הגיע ל-705 מיליארד דולר וגולדמן מזהיר מ״שוק אשראי תלת-מהירותי״, לדיווח zerohedge",
+        "en": "AI-sector debt hit $705 billion and Goldman warns of a \"three-speed market\", per zerohedge"
+      },
+      "summary": {
+        "he": "חוב ענף ה-AI הגיע ל-705 מיליארד דולר, וגולדמן סאקס מתאר את שוק האשראי כ״שוק תלת-מהירותי״, לפי דיווח של zerohedge ב-{{time:ccc}}. הדיווח ציין גם מדד אשראי ברמה חריגה בלי לפרט את בסיס המדד, ולכן הנתון אינו מוצג כאן. נושא האשראי נפרד מתנועות המניות: אלה נתוני דירוג ואשראי, לא מדדי מניות.",
+        "en": "AI-sector debt reached $705 billion, and Goldman Sachs describes credit as a 'three-speed market', per a zerohedge report at {{time:ccc}}. The report also cited a CCC credit measure at an extreme level without specifying what it measures against, so that figure is not shown here. The credit story is distinct from the stock moves: these are debt and rating metrics, not equity indexes."
+      },
+      "source": {
+        "name": "@zerohedge · {{time:ccc}}",
+        "url": "https://x.com/zerohedge/status/2126327798658678792"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "ccc": {
+          "at": "2026-11-27T14:50:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "liquidity-commentary",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "פרשנות · נזילות דקיקה",
+        "en": "Commentary · thin liquidity"
+      },
+      "headline": {
+        "he": "zerohedge מזהיר מנזילות דקיקה במסחר המקוצר - פרשנות, לא נתון מאומת",
+        "en": "zerohedge warns of thin half-day liquidity - commentary, not a verified datum"
+      },
+      "summary": {
+        "he": "אתר zerohedge העריץ שהנזילות ביום המסחר המקוצר דקיקה במיוחד: עומק ספר הפקודות בחוזי ה-E-mini קטן ממיליון, לפי zerohedge ב-{{time:liq}}; בהערכה נוספת, מסומנת כפרשנות של האתר ולא כזרימה מאומתת, נטען שגופים מוסדיים מכרו לתוך קניות הקמעוניים בתוך דקות, לפי zerohedge ב-{{time:liq2}}.",
+        "en": "zerohedge flagged especially thin liquidity on the shortened session: E-mini top-of-book depth under one million, per zerohedge at {{time:liq}}; in a further assessment, labeled here as the site's commentary rather than a verified flow, it claimed institutions sold into retail buying within minutes, per zerohedge at {{time:liq2}}."
+      },
+      "source": {
+        "name": "@zerohedge · {{time:liq}}",
+        "url": "https://x.com/zerohedge/status/2126327473008681366"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:liq2}}",
+          "url": "https://x.com/zerohedge/status/2126327658028192066"
+        }
+      ],
+      "timeRefs": {
+        "liq": {
+          "at": "2026-11-27T14:49:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "liq2": {
+          "at": "2026-11-27T14:49:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "iran-hormuz",
+      "section": "geopolitics",
+      "priority": 6,
+      "kicker": {
+        "he": "איראן · הורמוז והנפט",
+        "en": "Iran · Hormuz and oil"
+      },
+      "headline": {
+        "he": "הנפט זינק על רקע הצהרות המשמרות ודיווח IRIB על מכלית שפגעה במוקש; טראמפ: המלחמה תיגמר ״מתי שארצה״",
+        "en": "Oil surged on IRGC statements and an IRIB-reported tanker mine strike; Trump says the war ends \"whenever I want\""
+      },
+      "summary": {
+        "he": "מחיר הנפט זינק, לפי zerohedge ב-{{time:oil}}. סוכנות הידיעות האיראנית הממלכתית IRIB דיווחה שמכלית פגעה במוקש ימי ליד אי ג׳נאם, לפי FirstSquawk ב-{{time:mine}} - דיווח של גוף איראני ממלכתי, לא אימות עצמאי. מפקד זרוע האוויר של משמרות המהפכה, מוסאווי, מסר ש״על האויב לצפות לפעולה באוויר ובים״, לפי רויטרס כפי שצוטט ב-LiveSquawk ב-{{time:mousavi}} וב-DeItaone ב-{{time:mousavi2}}; מפקד הזירה הימית אמר ש״שעת האפס״ לשבירת הסגר הימי קרבה, לפי FirstSquawk ב-{{time:zerohour}}.",
+        "en": "Oil prices surged, per zerohedge at {{time:oil}}. Iran's state news agency IRIB reported that a tanker struck a sea mine near Ghanam Island, per FirstSquawk at {{time:mine}} - a report from an Iranian state body, not independent verification. The IRGC aerospace commander Mousavi said 'the enemy should expect action in air and at sea', per Reuters as quoted by LiveSquawk at {{time:mousavi}} and DeItaone at {{time:mousavi2}}; the naval commander said the 'zero hour' for breaking the naval blockade is imminent, per FirstSquawk at {{time:zerohour}}."
+      },
+      "bullets": {
+        "he": [
+          "המשמרות טוענים שמטוס קרב אמריקני סובב לאחר ירי אזהרה ליד האי הורמוז, לפי FirstSquawk ב-{{time:jet}} - טענה של המשמרות.",
+          "טראמפ מסר שהמלחמה עם איראן תסתיים ״מתי שארצה״, לפי wallstengine ב-{{time:trump}} וב-DeItaone ב-{{time:trump2}}, והוסיף ״אנחנו לא צריכים את הנפט״, לפי zerohedge ב-{{time:oil}}."
+        ],
+        "en": [
+          "The IRGC claims a US fighter jet was turned away after warning fire near Hormuz Island, per FirstSquawk at {{time:jet}} - an IRGC claim.",
+          "Trump said the war with Iran will end \"whenever I want\", per wallstengine at {{time:trump}} and DeItaone at {{time:trump2}}, adding \"we don't need the oil\", per zerohedge at {{time:oil}}."
+        ]
+      },
+      "source": {
+        "name": "@zerohedge · {{time:oil}}",
+        "url": "https://x.com/zerohedge/status/2126325281992425727"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:mine}}",
+          "url": "https://x.com/FirstSquawk/status/2126273925965590552"
+        },
+        {
+          "name": "@LiveSquawk · {{time:mousavi}}",
+          "url": "https://x.com/LiveSquawk/status/2126330524608221455"
+        },
+        {
+          "name": "@DeItaone · {{time:mousavi2}}",
+          "url": "https://x.com/DeItaone/status/2126330339056668841"
+        },
+        {
+          "name": "@FirstSquawk · {{time:zerohour}}",
+          "url": "https://x.com/FirstSquawk/status/2126322207886635144"
+        },
+        {
+          "name": "@FirstSquawk · {{time:jet}}",
+          "url": "https://x.com/FirstSquawk/status/2126209085066613101"
+        },
+        {
+          "name": "@wallstengine · {{time:trump}}",
+          "url": "https://x.com/wallstengine/status/2126202191711215660"
+        },
+        {
+          "name": "@DeItaone · {{time:trump2}}",
+          "url": "https://x.com/DeItaone/status/2126292153500336268"
+        }
+      ],
+      "timeRefs": {
+        "oil": {
+          "at": "2026-11-27T14:40:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mine": {
+          "at": "2026-11-27T11:16:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mousavi": {
+          "at": "2026-11-27T15:01:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mousavi2": {
+          "at": "2026-11-27T15:00:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "zerohour": {
+          "at": "2026-11-27T14:28:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jet": {
+          "at": "2026-11-27T06:58:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump": {
+          "at": "2026-11-27T06:31:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump2": {
+          "at": "2026-11-27T12:28:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "black-friday",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "צריכה · בלאק פריידי",
+        "en": "Consumer · Black Friday"
+      },
+      "headline": {
+        "he": "שיא ביום ההודיה: 7.1 מיליארד דולר בקניות אונליין; Adobe צופה 12.9 מיליארד היום",
+        "en": "Thanksgiving record: $7.1 billion in online spending; Adobe expects $12.9 billion today"
+      },
+      "summary": {
+        "he": "צרכנים אמריקאים הוציאו 7.1 מיליארד דולר בקניות אונליין ביום ההודיה, עלייה של 10.4% לעומת אשתקד ומעל התחזית, ו-Adobe צופה שיא של 12.9 מיליארד דולר בקניות האונליין היום, בבלאק פריידי, עלייה של 9.2% - לפי נתוני Adobe כפי שדווחו ב-KobeissiLetter ב-{{time:adobe}}.",
+        "en": "US consumers spent $7.1 billion online on Thanksgiving Day, up 10.4% year over year and above expectations, and Adobe expects a record $12.9 billion in online spending today, Black Friday, up 9.2% - per Adobe data as reported by KobeissiLetter at {{time:adobe}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:adobe}}",
+        "url": "https://x.com/KobeissiLetter/status/2126311579918405919"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "adobe": {
+          "at": "2026-11-27T13:46:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 8,
+      "kicker": {
+        "he": "מאקרו · ארה״ב ואירופה",
+        "en": "Macro · US and Europe"
+      },
+      "headline": {
+        "he": "הגירעון הסחורי התרחב ל-149.5 מיליארד דולר; מדד ה-PCE החתוך של פד דאלאס מתון ל-2.8%",
+        "en": "The goods trade deficit widened to $149.5 billion; the Dallas Fed trimmed-mean PCE cooled to 2.8%"
+      },
+      "summary": {
+        "he": "הגירעון הסחורי של ארה״ב התרחב באוקטובר ל-149.5 מיליארד דולר, מעל התחזית של 136 מיליארד, כשהייבוא קפץ 6.1%, לפי LiveSquawk ב-{{time:trade}} ו-DeItaone ב-{{time:trade2}}. מדד ה-PCE החתוך של פד דאלאס התמתן ל-2.8% בקצב שנתי, מ-3.0%, לפי FirstSquawk ב-{{time:dallas}}. מלאי הסיטונאות עלו 0.9%, מעל התחזית, לפי LiveSquawk ב-{{time:inv}}.",
+        "en": "The US goods trade deficit widened in October to $149.5 billion, above the $136 billion estimate, with imports jumping 6.1%, per LiveSquawk at {{time:trade}} and DeItaone at {{time:trade2}}. The Dallas Fed trimmed-mean PCE cooled to a 2.8% annualized rate, from 3.0%, per FirstSquawk at {{time:dallas}}. Wholesale inventories rose 0.9%, above the estimate, per LiveSquawk at {{time:inv}}."
+      },
+      "bullets": {
+        "he": [
+          "בגרמניה אושר תקציב 2027 עם 210 מיליארד יורו בהלוואות חדשות, לפי FirstSquawk ב-{{time:bundestag}}; נגיד ה-ECB וויצ׳יץ׳ מסר שצריך לפעול כדי לא לפגר אחרי העקומה, לפי FirstSquawk ב-{{time:vujcic}}."
+        ],
+        "en": [
+          "Germany passed its 2027 budget with 210 billion euros in new borrowing, per FirstSquawk at {{time:bundestag}}; ECB's Vujcic said action is needed to avoid falling behind the curve, per FirstSquawk at {{time:vujcic}}."
+        ]
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:trade}}",
+        "url": "https://x.com/LiveSquawk/status/2126308014294790586"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:trade2}}",
+          "url": "https://x.com/DeItaone/status/2126307977673965852"
+        },
+        {
+          "name": "@FirstSquawk · {{time:dallas}}",
+          "url": "https://x.com/FirstSquawk/status/2126328469818921404"
+        },
+        {
+          "name": "@LiveSquawk · {{time:inv}}",
+          "url": "https://x.com/LiveSquawk/status/2126308050533589296"
+        },
+        {
+          "name": "@FirstSquawk · {{time:bundestag}}",
+          "url": "https://x.com/FirstSquawk/status/2126312481484337282"
+        },
+        {
+          "name": "@FirstSquawk · {{time:vujcic}}",
+          "url": "https://x.com/FirstSquawk/status/2126326600564425077"
+        }
+      ],
+      "timeRefs": {
+        "trade": {
+          "at": "2026-11-27T13:31:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trade2": {
+          "at": "2026-11-27T13:31:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dallas": {
+          "at": "2026-11-27T14:53:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "inv": {
+          "at": "2026-11-27T13:31:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bundestag": {
+          "at": "2026-11-27T13:49:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vujcic": {
+          "at": "2026-11-27T14:45:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "us-corporate",
+      "section": "markets",
+      "priority": 9,
+      "kicker": {
+        "he": "ארה״ב · פוליטיקה וחברות",
+        "en": "US · politics and companies"
+      },
+      "headline": {
+        "he": "טראמפ האשים את משרד המסחר בנתוני צמיחה שגויים בכוונה; IBM ו-SAP עם צעדי כוח אדם",
+        "en": "Trump accused his Commerce Department of intentionally wrong growth data; IBM and SAP make workforce moves"
+      },
+      "summary": {
+        "he": "הנשיא טראמפ האשים את משרד המסחר של ממשלו בפרסום נתוני צמיחה שגויים בכוונה לפני הבחירות לקונגרס ומסר שהוא רוצה חקירה, לפי unusual_whales ב-{{time:commerce}} וב-zerohedge ב-{{time:commerce2}}.",
+        "en": "President Trump accused his own Commerce Department of purposely issuing incorrect growth figures before the midterm elections and said he wants an investigation, per unusual_whales at {{time:commerce}} and zerohedge at {{time:commerce2}}."
+      },
+      "bullets": {
+        "he": [
+          "IBM הורתה לעובדים בעלי ויזת H-1B ברוב תפקידי הייעוץ לעבור לחו״ל או לעזוב עד 31 בדצמבר, לפי FirstSquawk ב-{{time:ibm}}.",
+          "SAP שוקלת פיטורי 10,000 עד 15,000 עובדים, עם החלטה בתחילת 2027, לפי זידויטשה צייטונג כפי שדווח ב-FirstSquawk ב-{{time:sap}}.",
+          "סקיידאנס שילמה מראש את כל פדיונות החוב ל-2027 בערך נקוב, לפי FirstSquawk ב-{{time:sky}}."
+        ],
+        "en": [
+          "IBM told H-1B visa holders in most consulting roles to relocate abroad or leave by December 31, per FirstSquawk at {{time:ibm}}.",
+          "SAP is weighing 10,000 to 15,000 job cuts with a decision in early 2027, per Sueddeutsche Zeitung as reported by FirstSquawk at {{time:sap}}.",
+          "Skydance prepaid all 2027 debt maturities at par, per FirstSquawk at {{time:sky}}."
+        ]
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:commerce}}",
+        "url": "https://x.com/unusual_whales/status/2126329339406897457"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:commerce2}}",
+          "url": "https://x.com/zerohedge/status/2126288789882487053"
+        },
+        {
+          "name": "@FirstSquawk · {{time:ibm}}",
+          "url": "https://x.com/FirstSquawk/status/2126311325869723714"
+        },
+        {
+          "name": "@FirstSquawk · {{time:sap}}",
+          "url": "https://x.com/FirstSquawk/status/2126322071924015160"
+        },
+        {
+          "name": "@FirstSquawk · {{time:sky}}",
+          "url": "https://x.com/FirstSquawk/status/2126309499929797065"
+        }
+      ],
+      "timeRefs": {
+        "commerce": {
+          "at": "2026-11-27T14:56:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "commerce2": {
+          "at": "2026-11-27T12:15:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ibm": {
+          "at": "2026-11-27T13:44:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sap": {
+          "at": "2026-11-27T14:27:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sky": {
+          "at": "2026-11-27T13:37:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-week",
+      "section": "israel",
+      "priority": 10,
+      "kicker": {
+        "he": "ישראל · סיום שבוע חזק",
+        "en": "Israel · strong weekly close"
+      },
+      "headline": {
+        "he": "הבורסה בתל אביב ננעלה בעליות: ת״א-35 עלה 1.54% ות״א-125 עלה 1.77% השבוע; מחזורי המסחר קפצו",
+        "en": "The Tel Aviv exchange closed the week higher: TA-35 up 1.54% and TA-125 up 1.77%; volumes jumped"
+      },
+      "summary": {
+        "he": "שבוע המסחר בתל אביב הסתיים בעליות בכל מדדי הדגל: ת״א-35 עלה 1.54%, ת״א-125 עלה 1.77% ות״א-90 עלה 2.45% וזינק כ-8% בתוך יומיים, בהובלת האנרגיה המתחדשת, הטכנולוגיה והביטוח, לפי הבורסה לניירות ערך ב-{{time:tase}}. מחזורי המסחר קפצו בחדות, לפי דה מרקר ב-{{time:vol}}.",
+        "en": "The Tel Aviv trading week ended higher across flagship indexes: TA-35 rose 1.54%, TA-125 rose 1.77% and TA-90 rose 2.45%, jumping about 8% in two days, led by renewables, technology and insurance, per the Tel Aviv Stock Exchange at {{time:tase}}. Trading volumes jumped sharply, per TheMarker at {{time:vol}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2126288510181154859"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:vol}}",
+          "url": "https://x.com/TheMarker/status/2126330248480379125"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-11-27T12:14:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vol": {
+          "at": "2026-11-27T15:00:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
