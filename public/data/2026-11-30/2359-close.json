@@ -1,0 +1,538 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 23,
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-30T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "סגירה ירוקה: Anthropic זינקה לסגירת שיא על דיווח Guardian, ו-NVIDIA בין דיווחים סותרים על הדירקטוריון",
+    "en": "Green close: Anthropic jumped to a record close on a Guardian report, and NVIDIA sits between conflicting board reports"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה ב-30 בנובמבר בעליות: S&P עלה 0.65% והנאסד״ק 1.45%, לפי נתוני CNBC אחרי הסגירה. Anthropic זינקה 15.86% לסגירת שיא על דיווח Guardian על פריצת הצפנה עמידת-קוונטום, דיווח שטרם נהפך להכרזה.",
+    "en": "Wall Street closed higher on November 30: the S&P rose 0.65% and the Nasdaq 1.45%, per CNBC after-bell data. Anthropic jumped 15.86% to a record close on a Guardian report of a quantum-resistant encryption break, a report that is not yet an announcement."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "ANT",
+    "NVDA",
+    "BE"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "close-rally",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה ירוקה",
+        "en": "Wall Street · green close"
+      },
+      "headline": {
+        "he": "סגירה ירוקה: S&P עלה 0.65%, הנאסד״ק 1.45% והדאו 0.10% - נתוני CNBC אחרי הסגירה, ספק מידע ולא בורסה",
+        "en": "Green close: S&P up 0.65%, Nasdaq 1.45%, Dow 0.10% - CNBC after-bell data, a vendor not an exchange"
+      },
+      "summary": {
+        "he": "וול סטריט סגרה ב-30 בנובמבר בעליות. לפי נתוני CNBC אחרי הסגירה, ה-S&P 500 עלה 0.65% ל-7,344.73, הנאסד״ק עלה 1.45% ל-24,479.21, הדאו עלה 0.10% ל-50,823.73, והנאסד״ק 100 עלה 1.27% ל-27,065.43. CNBC הוא ספק מידע ולא בורסה; לא נמצא נתון בורסה רשמי, ונתוני Investing.com, רויטרס ו-AP מסכימים בגבולות העיגול. ההדפסות הלא רשמיות של FirstSquawk ב-{{time:unofficial}} היו גבוהות יותר, בעיקר בדאו, בפער של כ-60 נקודות.",
+        "en": "Wall Street closed higher on November 30. Per CNBC after-bell data, the S&P 500 rose 0.65% to 7,344.73, the Nasdaq rose 1.45% to 24,479.21, the Dow rose 0.10% to 50,823.73, and the Nasdaq 100 rose 1.27% to 27,065.43. CNBC is a data vendor, not an exchange; no official exchange figure was found, and Investing.com, Reuters and AP agree within rounding. FirstSquawk's unofficial prints at {{time:unofficial}} came in higher, mainly on the Dow, by about 60 points."
+      },
+      "source": {
+        "name": "Investing.com · US stocks higher at close of trade",
+        "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-009-5056882"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:unofficial}}",
+          "url": "https://x.com/FirstSquawk/status/2127508883916886046"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:low}}",
+          "url": "https://x.com/KobeissiLetter/status/2127508227999010880"
+        },
+        {
+          "name": "@FirstSquawk · {{time:oil}}",
+          "url": "https://x.com/FirstSquawk/status/2127485928566648834"
+        }
+      ],
+      "timeRefs": {
+        "unofficial": {
+          "at": "2026-11-30T21:03:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "low": {
+          "at": "2026-11-30T21:01:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oil": {
+          "at": "2026-11-30T19:32:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הנאסד״ק השלים עלייה של 9% מהשפל של 20 בנובמבר, ומניות ארה״ב הוסיפו מעל 400 מיליארד דולר לשווי השוק, לפי KobeissiLetter ב-{{time:low}}.",
+          "ה-VIX ירד 7.9% ל-21.93, לפי Investing.com. נפט WTI נסגר ב-82.40 דולר לחבית, ירידה של 0.82%, לפי FirstSquawk ב-{{time:oil}}."
+        ],
+        "en": [
+          "The Nasdaq is now up 9% from its November 20 low, and US stocks added over $400 billion of market cap today, per KobeissiLetter at {{time:low}}.",
+          "The VIX fell 7.9% to 21.93, per Investing.com. WTI crude settled at $82.40 a barrel, down 0.82%, per FirstSquawk at {{time:oil}}."
+        ]
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-quantum",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "Anthropic · דיווח Guardian",
+        "en": "Anthropic · Guardian report"
+      },
+      "headline": {
+        "he": "Anthropic זינקה 15.86% לסגירת שיא של 106.45 דולר על דיווח Guardian: עומדת להכריז על פריצת הצפנה עמידת-קוונטום - דיווח, לא הכרזה",
+        "en": "Anthropic jumped 15.86% to a record 106.45 close on a Guardian report it is set to announce breaking quantum-resistant encryption - a report, not an announcement"
+      },
+      "summary": {
+        "he": "מניית Anthropic נסגרה בעלייה של 15.86% ל-106.45 דולר, הסגירה הגבוהה מאז ההנפקה, לפי טבלת Investing.com; wallstengine ציין ב-{{time:close}} עלייה של 15% לכ-106 דולר, סגירת השיא מאז ההנפקה. הזינוק הגיע אחרי דיווח של ה-Guardian שהחברה עומדת להכריז שמצאה דרך לפרוץ הצפנה מתקדמת שנועדה לעמוד בפני התקפות של מחשבי קוונטום, לפי KobeissiLetter ב-{{time:guard}} ו-unusual_whales ב-{{time:guard2}}; FirstSquawk מסר את הדיווח ב-{{time:guard3}}. לפי הדיווח, הפריצה מאיימת על תקני הצפנה נפוצים בבנקים, ממשלות וספקי ענן. יודגש: זהו דיווח של ה-Guardian, וההכרזה עצמה עדיין לא פורסמה.",
+        "en": "Anthropic stock closed up 15.86% at 106.45, its highest close since the IPO, per Investing.com's table; wallstengine noted at {{time:close}} a 15% gain to about $106, a record close since going public. The jump followed a Guardian report that the company is set to announce it has found a way to break advanced encryption designed to withstand quantum-computer attacks, per KobeissiLetter at {{time:guard}} and unusual_whales at {{time:guard2}}; FirstSquawk carried the report at {{time:guard3}}. Per the report, the breakthrough threatens encryption standards widely used by banks, governments and cloud providers. To be clear: this is a Guardian report, and the announcement itself has not been published."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:close}}",
+        "url": "https://x.com/wallstengine/status/2127508466499780685"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:guard}}",
+          "url": "https://x.com/KobeissiLetter/status/2127480633559543849"
+        },
+        {
+          "name": "@unusual_whales · {{time:guard2}}",
+          "url": "https://x.com/unusual_whales/status/2127480029030355432"
+        },
+        {
+          "name": "@FirstSquawk · {{time:guard3}}",
+          "url": "https://x.com/FirstSquawk/status/2127473192327639374"
+        }
+      ],
+      "timeRefs": {
+        "close": {
+          "at": "2026-11-30T21:02:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "guard": {
+          "at": "2026-11-30T19:11:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "guard2": {
+          "at": "2026-11-30T19:09:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "guard3": {
+          "at": "2026-11-30T18:41:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nvidia-board",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "NVIDIA · דיווחים סותרים על הדירקטוריון",
+        "en": "NVIDIA · conflicting board reports"
+      },
+      "headline": {
+        "he": "רויטרס: דירקטוריון NVIDIA לא מתכנן שינויים מקיפים; Semafor: שוקל הרחבה או החלפת דירקטורים - הדיווחים סותרים ולא נפתרו",
+        "en": "Reuters: NVIDIA board not planning sweeping changes; Semafor: considering expanding or replacing directors - the reports conflict and are unresolved"
+      },
+      "summary": {
+        "he": "רויטרס דיווחה, מגורם המכיר את הלך הרוח בדירקטוריון, שדירקטוריון NVIDIA לא מתכנן שינויים מקיפים בשלב זה, לפי DeItaone ב-{{time:rtrs}} ו-wallstengine ב-{{time:rtrs2}}. Semafor דיווח הפוך: החברה שוקלת שינויים מקיפים בדירקטוריון, כולל הרחבת הורכבו או החלפת דירקטורים קיימים, מגורמים המכירים את הנושא, לפי FirstSquawk ב-{{time:semafor}}. שני הדיווחים מוצגים כאן זה לצד זה והסתירה לא נפתרה.",
+        "en": "Reuters reported, citing a person familiar with the board's thinking, that NVIDIA's board is not planning sweeping changes at this time, per DeItaone at {{time:rtrs}} and wallstengine at {{time:rtrs2}}. Semafor reported the opposite: the company is considering sweeping board changes, including potentially expanding its membership or replacing existing directors, citing people familiar, per FirstSquawk at {{time:semafor}}. Both reports are presented side by side here; the conflict is unresolved."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:rtrs}}",
+        "url": "https://x.com/DeItaone/status/2127463386527216008"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:rtrs2}}",
+          "url": "https://x.com/wallstengine/status/2127463675787165840"
+        },
+        {
+          "name": "@FirstSquawk · {{time:semafor}}",
+          "url": "https://x.com/FirstSquawk/status/2127509170413011005"
+        },
+        {
+          "name": "@unusual_whales · {{time:chief}}",
+          "url": "https://x.com/unusual_whales/status/2127489340259377528"
+        },
+        {
+          "name": "@LiveSquawk · {{time:jeffries}}",
+          "url": "https://x.com/LiveSquawk/status/2127496775422325072"
+        },
+        {
+          "name": "@FirstSquawk · {{time:jeffries2}}",
+          "url": "https://x.com/FirstSquawk/status/2127497890625196089"
+        }
+      ],
+      "timeRefs": {
+        "rtrs": {
+          "at": "2026-11-30T18:02:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rtrs2": {
+          "at": "2026-11-30T18:04:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "semafor": {
+          "at": "2026-11-30T21:04:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "chief": {
+          "at": "2026-11-30T19:46:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jeffries": {
+          "at": "2026-11-30T20:15:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jeffries2": {
+          "at": "2026-11-30T20:19:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "ממונה הציות החדש של NVIDIA ידווח לג׳נסן הואנג ולא לוועדת דירקטוריון, וכך גם שני התפקידים החדשים האחרים, לפי רויטרס דרך unusual_whales ב-{{time:chief}}.",
+          "מנהיג הדמוקרטים בבית הנבחרים ג׳פריס אמר שיש צורך בבקרות יצוא משמעותיות, ושעדותו של הואנג מחר ככל הנראה לא תימסר בשבועה, לפי LiveSquawk ב-{{time:jeffries}} ו-FirstSquawk ב-{{time:jeffries2}}."
+        ],
+        "en": [
+          "NVIDIA's new compliance chief will report to Jensen Huang rather than a board committee, as will the other two new roles, per Reuters via unusual_whales at {{time:chief}}.",
+          "House Democratic Leader Jeffries said meaningful export controls are needed, and that Huang's testimony tomorrow will apparently not be under oath, per LiveSquawk at {{time:jeffries}} and FirstSquawk at {{time:jeffries2}}."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-israel",
+      "section": "israel",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · פריסה בישראל",
+        "en": "NVIDIA · Israel buildout"
+      },
+      "headline": {
+        "he": "NVIDIA: פריסה של מעל 200 אלף מעבדי AI בישראל עד 2030, עם שותפות כמו Crusoe ו-Nebius",
+        "en": "NVIDIA: over 200,000 AI GPUs to be deployed in Israel through 2030, with partners including Crusoe and Nebius"
+      },
+      "summary": {
+        "he": "NVIDIA משיקה פריסת AI גדולה בישראל: שותפות יפרסו מעל 200 אלף מעבדי Blackwell ו-Rubin במפעלי AI חדשים שיעלו לאוויר עד 2030, לפי unusual_whales ב-{{time:il}}. בין השותפות: Crusoe, Nebius, Highrise AI ו-SDS AI, שמתכננת לבדה 100 אלף מעבדים.",
+        "en": "NVIDIA is launching a massive AI buildout in Israel: partners will deploy over 200,000 Blackwell and Rubin GPUs in new AI factories coming online through 2030, per unusual_whales at {{time:il}}. Partners include Crusoe, Nebius, Highrise AI and SDS AI, which alone plans 100,000 GPUs."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:il}}",
+        "url": "https://x.com/unusual_whales/status/2127494373550030898"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "il": {
+          "at": "2026-11-30T20:06:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "golden-dome",
+      "section": "geopolitics",
+      "priority": 5,
+      "kicker": {
+        "he": "ביטחון · Golden Dome",
+        "en": "Defense · Golden Dome"
+      },
+      "headline": {
+        "he": "Bloomberg: SpaceX, Booz Allen ו-Firefly הוצאו מתוכנית Golden Dome להגנה מטילים בחלל",
+        "en": "Bloomberg: SpaceX, Booz Allen and Firefly cut from the Golden Dome space missile-defense program"
+      },
+      "summary": {
+        "he": "SpaceX, Booz Allen Hamilton, Firefly Aerospace וחברות נוספות הוצאו מתוכנית Golden Dome להגנה מטילים בחלל, כך דיווחה בלומברג לפי wallstengine ב-{{time:gd}} ו-FirstSquawk ב-{{time:gd2}}. לפי הדיווח, גורמי מחלקת ההגנה הוציאו את החברות אחרי שלא עמדו באבן הדרך הראשונה של התוכנית.",
+        "en": "SpaceX, Booz Allen Hamilton, Firefly Aerospace and other firms have been cut from the Golden Dome space missile-defense program, Bloomberg reported per wallstengine at {{time:gd}} and FirstSquawk at {{time:gd2}}. Per the report, Defense Department officials removed the companies after they did not perform well enough on the program's first milestone."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:gd}}",
+        "url": "https://x.com/wallstengine/status/2127489251260707295"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:gd2}}",
+          "url": "https://x.com/FirstSquawk/status/2127490188373098631"
+        }
+      ],
+      "timeRefs": {
+        "gd": {
+          "at": "2026-11-30T19:45:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gd2": {
+          "at": "2026-11-30T19:49:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "bloom-energy",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "אנרגיה · Bloom Energy",
+        "en": "Energy · Bloom Energy"
+      },
+      "headline": {
+        "he": "Bloom Energy זינקה כ-17% על דיווח Bloomberg: SpaceX תשתמש ב-4.3 ג׳יגה-וואט מתאי הדלק שלה למרכז נתונים בטקסס",
+        "en": "Bloom Energy jumped about 17% on a Bloomberg report that SpaceX will use 4.3 GW of its fuel cells for a Texas data center"
+      },
+      "summary": {
+        "he": "מניית Bloom Energy זינקה כ-17% אחרי דיווח של בלומברג ש-SpaceX מתכננת להשתמש בכ-4.3 ג׳יגה-וואט של תאי דלק של החברה להפעלת מרכז נתונים בעלות של 24 מיליארד דולר ליד אתר Starbase בטקסס, לפי wallstengine ב-{{time:be}} וב-{{time:be2}}; StockMKTNewz מסר את הדיווח ב-{{time:be3}}. לפי wallstengine, זו הספקה בהיקף של כארבעה כורים גרעיניים גדולים.",
+        "en": "Bloom Energy stock jumped about 17% after Bloomberg reported that SpaceX plans to use about 4.3 gigawatts of the company's fuel cells to power a $24 billion data center near its Starbase site in Texas, per wallstengine at {{time:be}} and {{time:be2}}; StockMKTNewz carried the report at {{time:be3}}. Per wallstengine, that is roughly the output of four large nuclear reactors."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:be}}",
+        "url": "https://x.com/wallstengine/status/2127507378090439122"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:be2}}",
+          "url": "https://x.com/wallstengine/status/2127507950487183601"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:be3}}",
+          "url": "https://x.com/StockMKTNewz/status/2127506820113588551"
+        }
+      ],
+      "timeRefs": {
+        "be": {
+          "at": "2026-11-30T20:57:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "be2": {
+          "at": "2026-11-30T20:59:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "be3": {
+          "at": "2026-11-30T20:55:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "china-advisory",
+      "section": "geopolitics",
+      "priority": 7,
+      "kicker": {
+        "he": "ארה״ב-סין · אזהרה לחברות",
+        "en": "US-China · business warning"
+      },
+      "headline": {
+        "he": "סוכנויות ממשל אמריקאיות הזהירו חברות מ״הידרדרות משמעותית״ באקלים ההשקעות בסין",
+        "en": "US government agencies warned companies of a \"significant deterioration\" in China's investment climate"
+      },
+      "summary": {
+        "he": "סוכנויות ממשל אמריקאיות, בהן מחלקת המדינה, פרסמו אזהרה משותפת לחברות אמריקאיות על הסיכונים הגדלים בפעילות בסין, וציינו שהצווים הכלכליים שהוציאה בייג׳ינג השנה מסמנים ״הידרדרות משמעותית״ באקלים ההשקעות, לפי DeItaone ב-{{time:cn}} ו-FirstSquawk ב-{{time:cn2}}. לפי LiveSquawk ב-{{time:cn3}}, הצווים הסיניים עלולים לקנוס חברות זרות שמעבירות שרשראות אספקה מחוץ לסין.",
+        "en": "US government agencies, including the State Department, issued a joint advisory warning American businesses about growing risks of operating in China, saying economic decrees issued by Beijing this year mark a 'significant deterioration' in the investment climate, per DeItaone at {{time:cn}} and FirstSquawk at {{time:cn2}}. Per LiveSquawk at {{time:cn3}}, the Chinese decrees could penalize foreign firms for moving supply chains out of China."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:cn}}",
+        "url": "https://x.com/DeItaone/status/2127493447514734758"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:cn2}}",
+          "url": "https://x.com/FirstSquawk/status/2127494659614388692"
+        },
+        {
+          "name": "@LiveSquawk · {{time:cn3}}",
+          "url": "https://x.com/LiveSquawk/status/2127494992562155874"
+        }
+      ],
+      "timeRefs": {
+        "cn": {
+          "at": "2026-11-30T20:02:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cn2": {
+          "at": "2026-11-30T20:07:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cn3": {
+          "at": "2026-11-30T20:08:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "after-bell",
+      "section": "markets",
+      "priority": 8,
+      "kicker": {
+        "he": "אחרי הסגירה · דוחות וחדשות",
+        "en": "After the bell · earnings and news"
+      },
+      "headline": {
+        "he": "Rubrik ביססה את התחזיות אחרי הסגירה; Robinhood מתכננת מסחר בסופי שבוע מינואר; Trump Media גייסה 450 מיליון דולר בגיבוי ביטקוין",
+        "en": "Rubrik beat estimates after the close; Robinhood plans weekend trading from January; Trump Media raised $450M in bitcoin-backed financing"
+      },
+      "summary": {
+        "he": "Rubrik דיווחה אחרי הסגירה על הכנסות רבעוניות של 461.5 מיליון דולר מול תחזית של 430 מיליון, צמיחה של 32% שנתי, ורווח מתואם למניה של 0.27 דולר מול תחזית של 0.08, והעלתה את תחזית השנה, לפי wallstengine ב-{{time:rbrk}}. Robinhood מתכננת לאפשר מסחר במניות ותעודות סל בסופי שבוע החל מינואר, מ-20:00 ביום שישי עד 04:00 ביום שני שעון ניו יורק, כך דיווח ה-WSJ לפי StockMKTNewz ב-{{time:hood}} ו-unusual_whales ב-{{time:hood2}}. Trump Media השיגה מימון בגיבוי ביטקוין של כ-450 מיליון דולר והשלימה רכישה חוזרת של כל 883.5 מיליון הדולר באגרות ההמרה, לפי FirstSquawk ב-{{time:djt}} על סמך מקורות.",
+        "en": "Rubrik reported after the close with quarterly revenue of $461.5 million versus a $430 million estimate, up 32% year over year, and adjusted EPS of $0.27 versus $0.08 expected, raising its full-year guidance, per wallstengine at {{time:rbrk}}. Robinhood is aiming to offer weekend stock and ETF trading starting in January, from 8 PM Friday to 4 AM Monday New York time, the WSJ reported per StockMKTNewz at {{time:hood}} and unusual_whales at {{time:hood2}}. Trump Media obtained about $450 million in bitcoin-backed financing and completed the repurchase of all $883.5 million in outstanding convertible notes, per FirstSquawk at {{time:djt}} citing sources."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:rbrk}}",
+        "url": "https://x.com/wallstengine/status/2127296634425942051"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:hood}}",
+          "url": "https://x.com/StockMKTNewz/status/2127503497071374414"
+        },
+        {
+          "name": "@unusual_whales · {{time:hood2}}",
+          "url": "https://x.com/unusual_whales/status/2127512479790182842"
+        },
+        {
+          "name": "@FirstSquawk · {{time:djt}}",
+          "url": "https://x.com/FirstSquawk/status/2127518427418087611"
+        }
+      ],
+      "timeRefs": {
+        "rbrk": {
+          "at": "2026-11-30T07:00:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hood": {
+          "at": "2026-11-30T20:42:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hood2": {
+          "at": "2026-11-30T21:17:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "djt": {
+          "at": "2026-11-30T21:41:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "shipping-redsea",
+      "section": "geopolitics",
+      "priority": 9,
+      "kicker": {
+        "he": "ים · אונייה רוסית טבעה",
+        "en": "Sea · Russian ship sank"
+      },
+      "headline": {
+        "he": "אוניית המטען הרוסית Baltic Leader כנראה טבעה אחרי שנפגעה מכלי תקיפה ורחפנים לא מזוהים - רויטרס מגורמי ביטחון אירופיים",
+        "en": "Russian cargo ship Baltic Leader likely sank after being struck by unidentified attack craft and drones - Reuters citing European security sources"
+      },
+      "summary": {
+        "he": "אוניית המטען הרוסית Baltic Leader כנראה טבעה, ואותרה לאחרונה ב-11 בנובמבר כ-180 ק״מ מול חופי מצרים, כך דיווחה רויטרס מגורמי ביטחון אירופיים, לפי LiveSquawk ב-{{time:ship}}. לפי הדיווח, האונייה כנראה נפגעה מכלי תקיפה קטנים ורחפנים שמקורם לא ידוע; FirstSquawk ציין ב-{{time:ship2}} שלושה מקורות. הייחוס לתוקף נותר מעורפל.",
+        "en": "The Russian cargo ship Baltic Leader likely sank, last tracked on November 11 about 180 km off the Egyptian coast, Reuters reported citing European security sources, per LiveSquawk at {{time:ship}}. Per the report, the ship was likely struck by small attack craft and drones of unknown origin; FirstSquawk cited three sources at {{time:ship2}}. Attribution for the attacker remains unclear."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:ship}}",
+        "url": "https://x.com/LiveSquawk/status/2127482318981886460"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ship2}}",
+          "url": "https://x.com/FirstSquawk/status/2127484856716431431"
+        },
+        {
+          "name": "@LiveSquawk · {{time:houthi}}",
+          "url": "https://x.com/LiveSquawk/status/2127483665349222401"
+        },
+        {
+          "name": "@FirstSquawk · {{time:houthi2}}",
+          "url": "https://x.com/FirstSquawk/status/2127488151296065862"
+        }
+      ],
+      "timeRefs": {
+        "ship": {
+          "at": "2026-11-30T19:18:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ship2": {
+          "at": "2026-11-30T19:28:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "houthi": {
+          "at": "2026-11-30T19:23:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "houthi2": {
+          "at": "2026-11-30T19:41:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הקואליציה בראשות סעודיה מסרה שמתקן גז בח׳מיס מושיית הותקף ברחפן של החות׳ים מתימן; האש הוגבלה ולא היו נפגעים או פגיעה בפעילות, לפי LiveSquawk ב-{{time:houthi}} ו-FirstSquawk ב-{{time:houthi2}}."
+        ],
+        "en": [
+          "The Saudi-led coalition said a gas facility at Khamis Mushait came under a drone attack by Yemen's Houthis; the fire was limited with no injuries and no impact on operations, per LiveSquawk at {{time:houthi}} and FirstSquawk at {{time:houthi2}}."
+        ]
+      }
+    }
+  ]
+}
