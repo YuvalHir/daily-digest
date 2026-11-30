@@ -1,0 +1,579 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 22,
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-30T17:30:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1730-open",
+  "editorialLead": {
+    "he": "פתיחה ירוקה: טסלה זינקה על דיווח מיזוג עם SpaceX, אמודיי קורא להאטת AI, ו-NVIDIA מרחיבה בקרות יצוא",
+    "en": "Green open: Tesla jumps on a SpaceX merger report, Amodei calls for slower AI, and NVIDIA expands export controls"
+  },
+  "topSummary": {
+    "he": "וול סטריט נפתחה ב-30 בנובמבר בעליות: S&P עלה 0.54% והנאסד״ק 0.67% בהדפסי פתיחה לא רשמיים של FirstSquawk. טסלה זינקה מעל 6% על דיווח WSJ על התקרבות למיזוג עם SpaceX.",
+    "en": "Wall Street opened higher on November 30: the S&P rose 0.54% and the Nasdaq 0.67% in unofficial FirstSquawk opening prints. Tesla jumped over 6% on a WSJ report of a move toward a SpaceX merger."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "TSLA",
+    "ANT",
+    "NVDA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "open-rally",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · פתיחה ירוקה",
+        "en": "Wall Street · green open"
+      },
+      "headline": {
+        "he": "פתיחה ירוקה: S&P עלה 0.54%, הנאסד״ק 0.67% והדאו 0.49% - הדפסי פתיחה לא רשמיים של FirstSquawk",
+        "en": "Green open: S&P up 0.54%, Nasdaq 0.67%, Dow 0.49% - unofficial FirstSquawk opening prints"
+      },
+      "summary": {
+        "he": "וול סטריט נפתחה ב-30 בנובמבר בעליות. לפי הדפסי הפתיחה של FirstSquawk ב-{{time:open}}, ה-S&P 500 עלה 39.47 נקודות, כלומר 0.54%, ל-7,336.96, הדאו עלה 250.85 נקודות, כלומר 0.49%, ל-51,025.79, והנאסד״ק עלה 161.48 נקודות, כלומר 0.67%, ל-24,290.98. אלה הדפסי פתיחה לא רשמיים, לא נתוני סגירה. ההדפסים מחושבים מבסיס הסגירה המתוקן של יום שישי: 7,297.49 ל-S&P ו-50,774.94 לדאו, לפי דפי הציטוטים של CNBC. לפני הפתיחה חוזי ה-E-mini על ה-S&P עלו 0.61% וחוזי הנאסד״ק 1.01%, לפי FirstSquawk ב-{{time:prem}}.",
+        "en": "Wall Street opened higher on November 30. Per FirstSquawk's opening prints at {{time:open}}, the S&P 500 rose 39.47 points, or 0.54%, to 7,336.96, the Dow rose 250.85 points, or 0.49%, to 51,025.79, and the Nasdaq rose 161.48 points, or 0.67%, to 24,290.98. These are unofficial opening prints, not closing data. The prints are computed off Friday's corrected close: 7,297.49 for the S&P and 50,774.94 for the Dow, per CNBC quote pages. Before the open, S&P E-mini futures rose 0.61% and Nasdaq futures 1.01%, per FirstSquawk at {{time:prem}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:open}}",
+        "url": "https://x.com/FirstSquawk/status/2127410325456887915"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:prem}}",
+          "url": "https://x.com/FirstSquawk/status/2127329796355207399"
+        },
+        {
+          "name": "@DeItaone · {{time:hf}}",
+          "url": "https://x.com/DeItaone/status/2127411556321251580"
+        }
+      ],
+      "timeRefs": {
+        "open": {
+          "at": "2026-11-30T14:32:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "prem": {
+          "at": "2026-11-30T09:12:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hf": {
+          "at": "2026-11-30T14:36:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "קרנות גידור חזרו לקניות נטו במניות אמריקאיות לראשונה מזה חודש, אחרי ארבעה שבועות של מכירות, לפי דסק הפריים ברוקרג׳ של גולדמן סאקס שצוטט ב-DeItaone ב-{{time:hf}}."
+        ],
+        "en": [
+          "Hedge funds returned to net buying of US stocks for the first time in a month, after four straight weeks of selling, per Goldman Sachs' prime brokerage desk as quoted by DeItaone at {{time:hf}}."
+        ]
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "tesla-spacex",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "Tesla · דיווח WSJ",
+        "en": "Tesla · WSJ report"
+      },
+      "headline": {
+        "he": "טסלה זינקה מעל 6% לפני הפתיחה על דיווח WSJ: התקרבות למיזוג מלא במניות עם SpaceX עד סוף השנה - דיווח, לא הודעה רשמית",
+        "en": "Tesla jumped over 6% premarket on a WSJ report of an all-stock SpaceX merger by year-end - a report, not an announcement"
+      },
+      "summary": {
+        "he": "מניית טסלה זינקה מעל 6% במסחר המוקדם בעקבות דיווח של הוול סטריט ג׳ורנל שהחברה מתקרבת למיזוג מלא במניות עם SpaceX, אפשר שכבר עד סוף השנה, לפי KobeissiLetter ב-{{time:tsla}}. zerohedge ציין ב-{{time:movers}} שהדיווח מתאר עסקה שהייתה העסקה התאגידית הגדולה בהיסטוריה, ושטסלה מובילה את מניות המג-7 במסחר המוקדם. יודגש: זהו דיווח עיתונאי, לא הודעה רשמית של החברות.",
+        "en": "Tesla stock jumped over 6% in premarket trading after the Wall Street Journal reported the company is moving toward an all-stock merger with SpaceX, possibly by year-end, per KobeissiLetter at {{time:tsla}}. zerohedge noted at {{time:movers}} that the report describes what would rank as the largest corporate deal of all time, with Tesla leading the Mag 7 premarket. To be clear: this is a press report, not an official announcement by the companies."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:tsla}}",
+        "url": "https://x.com/KobeissiLetter/status/2127386290718994748"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:movers}}",
+          "url": "https://x.com/zerohedge/status/2127390677424058731"
+        }
+      ],
+      "timeRefs": {
+        "tsla": {
+          "at": "2026-11-30T12:56:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "movers": {
+          "at": "2026-11-30T13:13:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "anthropic-safety",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "Anthropic · מאמר אמודיי",
+        "en": "Anthropic · Amodei essay"
+      },
+      "headline": {
+        "he": "אמודיי קורא להאטת פיתוח ה-AI ולחוקי בטיחות; המודל הבא יתעכב בשישה שבועות",
+        "en": "Amodei calls for slower AI development and safety laws; the next model is delayed six weeks"
+      },
+      "summary": {
+        "he": "מנכ״ל Anthropic, דריו אמודיי, פרסם מאמר שבו הוא מציג תוכנית להאטת פיתוח ה-AI הגבוה וקורא לחיקוק בטיחות מחמיר, וחשף שהחברה כבר דחתה פרויקטים מרכזיים, לפי DeItaone ב-{{time:ant}}. על דחיית המודל הבא הוא אמר ש״שישה שבועות הם דחייה משמעותית מאוד במירוץ שבו חברות ה-AI האמריקאיות רחוקות זו מזו חודשים ספורים״, כפי שצוטט ב-wallstengine ב-{{time:ant2}}. בנוסף, Anthropic מחליפה כמה שיותר תלויות בתוכנה חיצונית בכלים פנימיים, לפי wallstengine ב-{{time:ant3}}, ומניות התוכנה ירדו בתגובה: Salesforce ירדה 1.9%, ServiceNow 2.9%, Workday 4.9%, DocuSign 3.6%, HubSpot 3.6% ואדובי 3.3%, לפי wallstengine ב-{{time:soft}}.",
+        "en": "Anthropic CEO Dario Amodei published an essay laying out a plan to slow frontier AI development and calling for stricter safety regulation, revealing the company has already delayed major projects, per DeItaone at {{time:ant}}. On the next model's delay he said 'a six-week delay is very substantial in a race where US frontier AI companies are rarely more than a few months apart', as quoted by wallstengine at {{time:ant2}}. Anthropic is also replacing as many third-party software dependencies as possible with in-house tools, per wallstengine at {{time:ant3}}, and software stocks fell in response: Salesforce down 1.9%, ServiceNow 2.9%, Workday 4.9%, DocuSign 3.6%, HubSpot 3.6% and Adobe 3.3%, per wallstengine at {{time:soft}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ant}}",
+        "url": "https://x.com/DeItaone/status/2127397025582821770"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:ant2}}",
+          "url": "https://x.com/wallstengine/status/2127399349177266195"
+        },
+        {
+          "name": "@wallstengine · {{time:ant3}}",
+          "url": "https://x.com/wallstengine/status/2127400667891531901"
+        },
+        {
+          "name": "@wallstengine · {{time:soft}}",
+          "url": "https://x.com/wallstengine/status/2127413646162809264"
+        },
+        {
+          "name": "@FirstSquawk · {{time:drug}}",
+          "url": "https://x.com/FirstSquawk/status/2127406110336508039"
+        }
+      ],
+      "timeRefs": {
+        "ant": {
+          "at": "2026-11-30T13:39:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ant2": {
+          "at": "2026-11-30T13:48:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ant3": {
+          "at": "2026-11-30T13:53:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "soft": {
+          "at": "2026-11-30T14:45:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "drug": {
+          "at": "2026-11-30T14:15:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "The Information דיווח ש-Anthropic מבקשת נתוני תרופות מחברות ביוטק, והן מסרבות, לפי FirstSquawk ב-{{time:drug}}."
+        ],
+        "en": [
+          "The Information reported that Anthropic wants drug data from biotechs and they do not want to give it, per FirstSquawk at {{time:drug}}."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-export",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · בקרות יצוא",
+        "en": "NVIDIA · export controls"
+      },
+      "headline": {
+        "he": "NVIDIA מרחיבה אמצעי ציות ליצוא ולאבטחה לאומית; יו״ר ועדת החוץ: הואנג ״עשה הכול כדי לעקוף את בקרות היצוא״",
+        "en": "NVIDIA expands export-compliance and national-security measures; House Foreign Affairs chair says Huang 'did everything to get around export controls'"
+      },
+      "summary": {
+        "he": "NVIDIA הודיעה על הרחבת אמצעי הציות לבקרות היצוא והאבטחה הלאומית: ספקי ענן חדשים מחוץ לארה״ב יידרשו להשתמש בכלי ה-Fleet Intelligence, החברה תמשיך באימותי לאחר-משלוח ותמנה סמנכ״ל למודיעין גלובלי וביטחון לאומי, לפי DeItaone ב-{{time:nv}} ו-zerohedge ב-{{time:nv2}}. ברקע, יו״ר ועדת החוץ של בית הנבחרים מאסט אמר לפוקס שג׳נסן הואנג ״עשה הכול כדי לעקוף את בקרות היצוא״, לפי FirstSquawk ב-{{time:mast}}.",
+        "en": "NVIDIA announced expanded export-control and national-security compliance: non-US neocloud providers will be required to use its Fleet Intelligence tool, post-shipment verifications will continue, and a VP of global intelligence/national security role is being added, per DeItaone at {{time:nv}} and zerohedge at {{time:nv2}}. Against that backdrop, House Foreign Affairs Committee chair Mast told Fox that Jensen Huang 'has done everything to get around export controls', per FirstSquawk at {{time:mast}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:nv}}",
+        "url": "https://x.com/DeItaone/status/2127402720801775807"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:nv2}}",
+          "url": "https://x.com/zerohedge/status/2127403067100520791"
+        },
+        {
+          "name": "@FirstSquawk · {{time:mast}}",
+          "url": "https://x.com/FirstSquawk/status/2127413590298910964"
+        },
+        {
+          "name": "@FirstSquawk · {{time:hynix}}",
+          "url": "https://x.com/FirstSquawk/status/2127316317057462551"
+        },
+        {
+          "name": "@wallstengine · {{time:hynix2}}",
+          "url": "https://x.com/wallstengine/status/2127336696325017812"
+        }
+      ],
+      "timeRefs": {
+        "nv": {
+          "at": "2026-11-30T14:01:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nv2": {
+          "at": "2026-11-30T14:03:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mast": {
+          "at": "2026-11-30T14:45:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hynix": {
+          "at": "2026-11-30T08:18:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hynix2": {
+          "at": "2026-11-30T09:39:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "בתחום השבבים: SK Hynix מבקשת להתחיל בדצמבר בבניית מפעל ה-DRAM הראשון שלה בארה״ב, באתר של אינטל ב-Ohio, לפי FirstSquawk ב-{{time:hynix}} ו-wallstengine ב-{{time:hynix2}}."
+        ],
+        "en": [
+          "In chips: SK Hynix aims to begin construction of its first US DRAM fab in December, at Intel's site in Ohio, per FirstSquawk at {{time:hynix}} and wallstengine at {{time:hynix2}}."
+        ]
+      }
+    },
+    {
+      "id": "rsa-rumor",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "סייבר · שמועת RSA-2048",
+        "en": "Cyber · RSA-2048 rumor"
+      },
+      "headline": {
+        "he": "מסק על שמועות שה-AI פרץ הצפנת RSA-2048: ״שמעתי את זה מכמה אנשים״ - לא אושר; ה-BSI הגרמני עוקב",
+        "en": "Musk on rumors that AI cracked RSA-2048: 'I've heard this from a few people' - unconfirmed; Germany's BSI is monitoring"
+      },
+      "summary": {
+        "he": "אילון מסק אמר על שמועות שמעבדת AI מובילה פרצה את תקן ההצפנה RSA-2048: ״שמעתי את זה מכמה אנשים״, לפי wallstengine ב-{{time:rsa}}. אין כל אישור פומבי לפריצה; 21 קריפטוגרפים בכירים, בהם דן בונה מסטנפורד, הקימו קבוצת בחינה שהצהרה שלה ״בדרך״, וקוינבייס ציינה שבלוקצ׳יינים אינם משתמשים ב-RSA, כפי שצוטט באותו פוסט. סוכנות הסייבר הגרמנית BSI מסרה שהיא ״מודעת להצהרה ועוקבת מקרוב אחר הדיון וההתפתחויות״, לפי DeItaone ב-{{time:bsi}}. DeItaone ציין ב-{{time:rsa2}} שאין כל אישור פומבי. זו שמועה לא מאומתת בשלב זה.",
+        "en": "Elon Musk said of rumors that a leading AI lab has cracked the widely used RSA-2048 encryption standard: 'I've heard this from a few people', per wallstengine at {{time:rsa}}. There is no public confirmation of any break; 21 top cryptographers, including Stanford's Dan Boneh, have formed a review group with a statement 'forthcoming', and Coinbase noted that blockchains do not use RSA, per the same post. Germany's cybersecurity agency BSI said it is 'aware of this statement and closely monitoring the discussion and related developments', per DeItaone at {{time:bsi}}. DeItaone noted at {{time:rsa2}} that there is no public confirmation. This is an unverified rumor at this stage."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:rsa}}",
+        "url": "https://x.com/wallstengine/status/2127386744995877181"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:bsi}}",
+          "url": "https://x.com/DeItaone/status/2127400973417291872"
+        },
+        {
+          "name": "@DeItaone · {{time:rsa2}}",
+          "url": "https://x.com/DeItaone/status/2127415494512669092"
+        }
+      ],
+      "timeRefs": {
+        "rsa": {
+          "at": "2026-11-30T12:58:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bsi": {
+          "at": "2026-11-30T13:54:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rsa2": {
+          "at": "2026-11-30T14:52:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "banks-forecasts",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "בנקים · תחזיות ואותות",
+        "en": "Banks · forecasts and signals"
+      },
+      "headline": {
+        "he": "מורגן סטנלי: התיקון הסתיים; טום לי מצפה ל-8,900 ב-S&P עד סוף 2027; zerohedge מזהיר מבנקים אזוריים",
+        "en": "Morgan Stanley says the correction is over; Tom Lee sees S&P at 8,900 by end-2027; zerohedge flags regional banks"
+      },
+      "summary": {
+        "he": "מייקל ווילסון ממורגן סטנלי אמר שהתיקון בשוק הסתיים ושהרגל הבאה של שוק השור מתחילה, עם תחזית צמיחת רווחים של 14% ב-2027, והבנק הוסיף 10 מניות לרשימת הקנייה, לפי DeItaone ב-{{time:ms}}. טום לי מ-Fundstrat צופה שה-S&P 500 יגיע ל-8,900 עד סוף 2027, עלייה של 22% מסגירת יום שישי ב-7,297.49, לפי DeItaone ב-{{time:lee}}. בכיוון הזהיר, zerohedge פרסם כתבה בנושא בנקים אזוריים שמתחילים שוב להיכשל, לפי zerohedge ב-{{time:banks}} - סימון של האתר, לא נתון רשמי.",
+        "en": "Morgan Stanley's Michael Wilson said the market correction is over and the next leg of the bull market is beginning, with 14% earnings growth forecast for 2027, and the bank added 10 stocks to its buy list, per DeItaone at {{time:ms}}. Fundstrat's Tom Lee sees the S&P 500 reaching 8,900 by the end of 2027, a 22% gain from Friday's close of 7,297.49, per DeItaone at {{time:lee}}. On the cautious side, zerohedge ran a piece on regional banks starting to fail again, per zerohedge at {{time:banks}} - the site's take, not an official figure."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ms}}",
+        "url": "https://x.com/DeItaone/status/2127380425639084459"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:lee}}",
+          "url": "https://x.com/DeItaone/status/2127410907454083469"
+        },
+        {
+          "name": "@zerohedge · {{time:banks}}",
+          "url": "https://x.com/zerohedge/status/2127379729640505481"
+        }
+      ],
+      "timeRefs": {
+        "ms": {
+          "at": "2026-11-30T12:33:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "lee": {
+          "at": "2026-11-30T14:34:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "banks": {
+          "at": "2026-11-30T12:30:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "נתונים · PMI, תוצר, אינפלציה",
+        "en": "Data · PMI, GDP, inflation"
+      },
+      "headline": {
+        "he": "Chicago PMI עלה ל-57.4, מעל התחזית; התוצר הקנדי +2.2%; אינפלציית גרמניה 2.6%; תשואת השנתיים 4.76%",
+        "en": "Chicago PMI rose to 57.4, above forecast; Canada GDP +2.2%; German CPI 2.6%; the 2-year yield at 4.76%"
+      },
+      "summary": {
+        "he": "מדד ה-Chicago PMI לנובמבר עלה ל-57.4 מול תחזית של 55.0, לפי FirstSquawk ב-{{time:pmi}}. התוצר הקנדי ברבעון השלישי עלה 2.2% בחישוב שנתי מול תחזית של 1.5%, לפי LiveSquawk ב-{{time:canada}}. אינפלציית נובמבר בגרמניה (מקדימה) עמדה על 2.6% שנתי, מעט מתחת לתחזית של 2.7%, לפי LiveSquawk ב-{{time:germany}}. תשואת האג״ח האמריקאית לשנתיים עלתה 5 נקודות בסיס ל-4.76%, לפי FirstSquawk ב-{{time:ust}}.",
+        "en": "The November Chicago PMI rose to 57.4 against a 55.0 forecast, per FirstSquawk at {{time:pmi}}. Canada Q3 GDP rose 2.2% annualized against a 1.5% forecast, per LiveSquawk at {{time:canada}}. German November CPI (preliminary) came in at 2.6% year over year, slightly below the 2.7% estimate, per LiveSquawk at {{time:germany}}. The US 2-year Treasury yield rose 5 basis points to 4.76%, per FirstSquawk at {{time:ust}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:pmi}}",
+        "url": "https://x.com/FirstSquawk/status/2127414580070773113"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:canada}}",
+          "url": "https://x.com/LiveSquawk/status/2127395048816062693"
+        },
+        {
+          "name": "@LiveSquawk · {{time:germany}}",
+          "url": "https://x.com/LiveSquawk/status/2127387344311611429"
+        },
+        {
+          "name": "@FirstSquawk · {{time:ust}}",
+          "url": "https://x.com/FirstSquawk/status/2127415574473163070"
+        }
+      ],
+      "timeRefs": {
+        "pmi": {
+          "at": "2026-11-30T14:48:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "canada": {
+          "at": "2026-11-30T13:31:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "germany": {
+          "at": "2026-11-30T13:00:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ust": {
+          "at": "2026-11-30T14:52:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "geopolitics",
+      "section": "geopolitics",
+      "priority": 8,
+      "kicker": {
+        "he": "גאו-פוליטיקה · עיראק, סין, ספרד",
+        "en": "Geopolitics · Iraq, China, Spain"
+      },
+      "headline": {
+        "he": "עיראק שוקלת השעיית חברותה ב-OPEC; ארה״ב תקפה אונייה בבעלות סינית שלדבריה הפרה את הסגר על איראן; סאנצ'ס הודח בספרד",
+        "en": "Iraq considers suspending OPEC membership; the US struck a Chinese-owned vessel it says ran the Iran blockade; Sánchez ousted in Spain"
+      },
+      "summary": {
+        "he": "עיראק, היצרנית השנייה בגודלה ב-OPEC, שוקלת להשעות את חברותה בארגון אחרי מחלוקת על מכסות ייצור, ודורשת להעלות את המכסה שלה ל-5.9 מיליון חביות ביום - כך דיווחה רויטרס, לפי wallstengine ב-{{time:iraq}}. ארה״ב תקפה אוניית מטען בבעלות סינית שלפי הצהרתה ניסתה להפר את הסגר על איראן, לפי zerohedge ב-{{time:carrier}}, שהעלה גם סרטון; הייחוס הוא של ההצהרה האמריקאית. בספרד, ראש הממשלה סאנצ'ס התפטר מראשות המפלגה הסוציאליסטית אחרי ההפסד בבחירות, לפי FirstSquawk ב-{{time:spain}}, ו-zerohedge דיווח ב-{{time:spain2}} שהימין חוזר לשלטון אחרי שיעור הצבעה שיא.",
+        "en": "Iraq, OPEC's second-largest producer, is considering suspending its membership after a clash over production quotas, pushing to raise its quota to 5.9 million barrels per day, Reuters reported per wallstengine at {{time:iraq}}. The US struck a Chinese-owned bulk carrier that it says attempted to run the Iran blockade, per zerohedge at {{time:carrier}}, which also posted video; the attribution is to the US statement. In Spain, Prime Minister Sánchez resigned as Socialist party leader after losing the election, per FirstSquawk at {{time:spain}}, and zerohedge reported at {{time:spain2}} that record turnout gave conservatives back control."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:iraq}}",
+        "url": "https://x.com/wallstengine/status/2127371927304171747"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:carrier}}",
+          "url": "https://x.com/zerohedge/status/2127403638943252584"
+        },
+        {
+          "name": "@FirstSquawk · {{time:spain}}",
+          "url": "https://x.com/FirstSquawk/status/2127354999869178098"
+        },
+        {
+          "name": "@zerohedge · {{time:spain2}}",
+          "url": "https://x.com/zerohedge/status/2127384762302001360"
+        }
+      ],
+      "timeRefs": {
+        "iraq": {
+          "at": "2026-11-30T11:59:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "carrier": {
+          "at": "2026-11-30T14:05:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spain": {
+          "at": "2026-11-30T10:52:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spain2": {
+          "at": "2026-11-30T12:50:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "crypto-gold",
+      "section": "markets",
+      "priority": 9,
+      "kicker": {
+        "he": "סחורות · ביטקוין וזהב",
+        "en": "Commodities · bitcoin and gold"
+      },
+      "headline": {
+        "he": "Strategy קנתה עוד 1,195 ביטקוין ב-71.5 מיליון דולר; הזהב ירד 1% ל-3,616.78 דולר",
+        "en": "Strategy bought 1,195 more bitcoin for $71.5 million; gold fell 1% to $3,616.78"
+      },
+      "summary": {
+        "he": "Strategy רכשה 1,195 ביטקוין תמורת 71.5 מיליון דולר במחיר ממוצע של 59,842 דולר, וההחזקות שלה עומדות על 852,500 ביטקוין שנרכשו ב-64.3 מיליארד דולר, לפי DeItaone ב-{{time:mstr}}. הזהב נחלש 1% ל-3,616.78 דולר לאונקיה, לפי DeItaone ב-{{time:gold}}.",
+        "en": "Strategy purchased 1,195 bitcoin for $71.5 million at an average price of $59,842, bringing its holdings to 852,500 bitcoin acquired for $64.3 billion, per DeItaone at {{time:mstr}}. Spot gold fell 1% to $3,616.78 an ounce, per DeItaone at {{time:gold}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:mstr}}",
+        "url": "https://x.com/DeItaone/status/2127387743915327647"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:gold}}",
+          "url": "https://x.com/DeItaone/status/2127403589723443639"
+        }
+      ],
+      "timeRefs": {
+        "mstr": {
+          "at": "2026-11-30T13:02:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold": {
+          "at": "2026-11-30T14:05:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-markets",
+      "section": "israel",
+      "priority": 10,
+      "kicker": {
+        "he": "ישראל · עסקאות ודוחות",
+        "en": "Israel · deals and earnings"
+      },
+      "headline": {
+        "he": "Ormat רוכשת מתחם גיאותרמי בארה״ב בכמיליארד שקל; הרווח של רמי לוי זינק 50%",
+        "en": "Ormat buys a US geothermal complex for about 1 billion shekels; Rami Levy profit jumped 50%"
+      },
+      "summary": {
+        "he": "Ormat רוכשת את המתחם הגיאותרמי השלישי בגודלו בארה״ב תמורת כמיליארד שקל, לפי גלובס ב-{{time:ormat}}. רשת רמי לוי מגבירה מבצעים מול המתחרים, והרווח הנקי זינק 50%, לפי TheMarker ב-{{time:rami}}.",
+        "en": "Ormat is acquiring the third-largest geothermal complex in the US for about 1 billion shekels, per Globes at {{time:ormat}}. Rami Levy is stepping up promotions against competitors, and net profit jumped 50%, per TheMarker at {{time:rami}}."
+      },
+      "source": {
+        "name": "@globesnews · {{time:ormat}}",
+        "url": "https://x.com/globesnews/status/2127378319284789534"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:rami}}",
+          "url": "https://x.com/TheMarker/status/2127402366966149613"
+        }
+      ],
+      "timeRefs": {
+        "ormat": {
+          "at": "2026-11-30T12:24:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rami": {
+          "at": "2026-11-30T14:00:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
