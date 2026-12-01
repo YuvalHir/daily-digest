@@ -1,0 +1,711 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 25,
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "רצף שלישי של עליות: הואנג העיד תחת שבועה, טראמפ נטש את מסלול ההסכם עם איראן והנפט זינק; תיקון לנתון ה-PMI של הבוקר",
+    "en": "Third straight gain: Huang testified under oath, Trump dropped the Iran deal track and oil jumped; a correction to the morning PMI figure"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה ב-1 בדצמבר בעליות ביום שלישי ברציפות: S&P עלה 0.81% והנאסד״ק 1.31%, לפי נתוני CNBC. תיקון: ISM התעשייתי היה 55.4, וה-53.8 של הבוקר הוא מדד S&P Global.",
+    "en": "Wall Street closed higher on December 1 for a third straight session: the S&P rose 0.81% and the Nasdaq 1.31%, per CNBC data. Correction: ISM manufacturing was 55.4, and the morning 53.8 figure was the S&P Global index."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "ANT",
+    "NVDA",
+    "AMZN"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "close-rally",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · רצף שלישי של עליות",
+        "en": "Wall Street · third straight gain"
+      },
+      "headline": {
+        "he": "סגירה ירוקה שלישית ברציפות: S&P עלה 0.81% ל-7,404.20, הנאסד״ק 1.31% והדאו 0.22% - נתוני CNBC, ספק מידע ולא בורסה",
+        "en": "Third straight green close: S&P up 0.81% to 7,404.20, Nasdaq 1.31%, Dow 0.22% - CNBC data, a vendor not an exchange"
+      },
+      "summary": {
+        "he": "וול סטריט סגרה ב-1 בדצמבר בעליות, יום שלישי ברציפות, לפי FirstSquawk ב-{{time:rally}}. לפי נתוני CNBC אחרי הסגירה, ה-S&P 500 עלה 0.81% ל-7,404.20, הנאסד״ק עלה 1.31% ל-24,800.05, הדאו עלה 0.22% ל-50,935.33, והנאסד״ק 100 עלה 1.69% ל-27,523.77. CNBC הוא ספק מידע ולא בורסה; ההדפסות הלא רשמיות והמקדמיות של FirstSquawk ב-{{time:unofficial}} וב-{{time:unofficial2}} היו נמוכות במעט: 7,399.03 ל-S&P ו-24,790.83 לנאסד״ק.",
+        "en": "Wall Street closed higher on December 1, a third consecutive session, per FirstSquawk at {{time:rally}}. Per CNBC after-bell data, the S&P 500 rose 0.81% to 7,404.20, the Nasdaq rose 1.31% to 24,800.05, the Dow rose 0.22% to 50,935.33, and the Nasdaq 100 rose 1.69% to 27,523.77. CNBC is a data vendor, not an exchange; FirstSquawk's unofficial preliminary prints at {{time:unofficial}} and {{time:unofficial2}} came in slightly lower: 7,399.03 for the S&P and 24,790.83 for the Nasdaq."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:rally}}",
+        "url": "https://x.com/FirstSquawk/status/2127877311869698526"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:unofficial}}",
+          "url": "https://x.com/FirstSquawk/status/2127870724694216878"
+        },
+        {
+          "name": "@FirstSquawk · {{time:unofficial2}}",
+          "url": "https://x.com/FirstSquawk/status/2127870854646370788"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:ndx}}",
+          "url": "https://x.com/KobeissiLetter/status/2127875804847816753"
+        },
+        {
+          "name": "@charliebilello · {{time:vixcrash}}",
+          "url": "https://x.com/charliebilello/status/2127879238229315845"
+        },
+        {
+          "name": "@charliebilello · {{time:bonds}}",
+          "url": "https://x.com/charliebilello/status/2127767735413178513"
+        },
+        {
+          "name": "@DeItaone · {{time:ty}}",
+          "url": "https://x.com/DeItaone/status/2127796782243729902"
+        }
+      ],
+      "timeRefs": {
+        "rally": {
+          "at": "2026-12-01T21:27:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "unofficial": {
+          "at": "2026-12-01T21:01:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "unofficial2": {
+          "at": "2026-12-01T21:02:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-01T21:21:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vixcrash": {
+          "at": "2026-12-01T21:35:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bonds": {
+          "at": "2026-12-01T14:12:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ty": {
+          "at": "2026-12-01T16:07:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הנאסד״ק 100 השלים עלייה של יותר מ-10% מהשפל של 25 בנובמבר, לפי KobeissiLetter ב-{{time:ndx}}. ה-VIX נסגר על 19.26, ירידה של 12.3%, מתחת ל-20; הירידה של 46% בשישה ימים היא קריסת התנודתיות השנייה בגודלה בהיסטוריה, לפי charliebilello ב-{{time:vixcrash}}.",
+          "שוק האג״ח האמריקאי נמצא בירידה מהשיא זה 76 חודשים, הארוכה בהיסטוריה, לפי charliebilello ב-{{time:bonds}}. תשואת האג״ח ל-10 שנים הגיעה ל-5.056% במהלך היום, לפי DeItaone ב-{{time:ty}}."
+        ],
+        "en": [
+          "The Nasdaq 100 is now up more than 10% from its November 25 low, per KobeissiLetter at {{time:ndx}}. The VIX closed at 19.26, down 12.3%, below 20; its 46% drop over six sessions is the second-biggest volatility crash in history, per charliebilello at {{time:vixcrash}}.",
+          "The US bond market has been in a drawdown for 76 months, the longest in history, per charliebilello at {{time:bonds}}. The 10-year Treasury yield reached 5.056% during the day, per DeItaone at {{time:ty}}."
+        ]
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "huang-testimony",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · עדות בקפיטול",
+        "en": "NVIDIA · Capitol Hill testimony"
+      },
+      "headline": {
+        "he": "הואנג העיד בפני חברי קונגרס תחת שבועה והכחיש שהעביר מידע רגיש; טראמפ: ההתערבות שלי עצרה קריסת שוק - NVIDIA עלתה 2.8%",
+        "en": "Huang testified to lawmakers under oath and denied sharing sensitive information; Trump: my intervention stopped a market collapse - NVIDIA rose 2.8%"
+      },
+      "summary": {
+        "he": "ג׳נסן הואנג הושבע תחת שבועה בפני חברי הקונגרס, לפי CNN דרך DeItaone ב-{{time:oath}}, והכחיש שהאמין שאליס הואנג, מנהלת ב-Megaspeed, הייתה סוכנת מודיעין סינית, או שהעביר לה מידע רגיש, לפי unusual_whales ב-{{time:deny}}. הניו יורק טיימס דיווח ש-NVIDIA התעלמה מסימני אזהרה בעת שעלה חשש להברחת שבבי AI לסין, ושכמעט 400 שרתי NVIDIA עם שבבים מוגבלים נמצאו אצל חברות סיניות המקושרות לאליס הואנג, לפי LiveSquawk ב-{{time:nyt}} ו-unusual_whales ב-{{time:nyt2}}; NVIDIA מסרה שלא מצאה ראיות להסטת שבבים לסין. מזכיר המדינה רוביו אמר ש-NVIDIA הבהירה שתשתף פעולה באופן מלא עם כל חקירה, לפי FirstSquawk ב-{{time:rubio}}. מניית NVIDIA עלתה 2.8% בסגירה, לפי FirstSquawk ב-{{time:rallynv}}.",
+        "en": "Jensen Huang was sworn in under oath before lawmakers, per CNN via DeItaone at {{time:oath}}, and denied believing that Megaspeed executive Alice Huang was a Chinese intelligence asset or that he ever gave her sensitive information, per unusual_whales at {{time:deny}}. The New York Times reported that NVIDIA ignored warning signs as fears of AI chip smuggling to China rose, and that nearly 400 NVIDIA servers with restricted chips were found at Chinese firms linked to Alice Huang, per LiveSquawk at {{time:nyt}} and unusual_whales at {{time:nyt2}}; NVIDIA said it found no evidence of chip diversion to China. Secretary of State Rubio said NVIDIA made clear it will fully cooperate with any investigation, per FirstSquawk at {{time:rubio}}. NVIDIA stock rose 2.8% at the close, per FirstSquawk at {{time:rallynv}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:oath}}",
+        "url": "https://x.com/DeItaone/status/2127819628508319814"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:deny}}",
+          "url": "https://x.com/unusual_whales/status/2127777677331538300"
+        },
+        {
+          "name": "@LiveSquawk · {{time:nyt}}",
+          "url": "https://x.com/LiveSquawk/status/2127835006772949388"
+        },
+        {
+          "name": "@unusual_whales · {{time:nyt2}}",
+          "url": "https://x.com/unusual_whales/status/2127785794223886814"
+        },
+        {
+          "name": "@FirstSquawk · {{time:rubio}}",
+          "url": "https://x.com/FirstSquawk/status/2127838433733382451"
+        },
+        {
+          "name": "@FirstSquawk · {{time:rallynv}}",
+          "url": "https://x.com/FirstSquawk/status/2127877311869698526"
+        },
+        {
+          "name": "@wallstengine · {{time:trump}}",
+          "url": "https://x.com/wallstengine/status/2127804687663697990"
+        },
+        {
+          "name": "@FirstSquawk · {{time:trump2}}",
+          "url": "https://x.com/FirstSquawk/status/2127806003198771305"
+        },
+        {
+          "name": "@DeItaone · {{time:chips}}",
+          "url": "https://x.com/DeItaone/status/2127804923488440764"
+        }
+      ],
+      "timeRefs": {
+        "oath": {
+          "at": "2026-12-01T17:38:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "deny": {
+          "at": "2026-12-01T14:51:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nyt": {
+          "at": "2026-12-01T18:39:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nyt2": {
+          "at": "2026-12-01T15:24:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rubio": {
+          "at": "2026-12-01T18:53:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rallynv": {
+          "at": "2026-12-01T21:27:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump": {
+          "at": "2026-12-01T16:39:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump2": {
+          "at": "2026-12-01T16:44:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "chips": {
+          "at": "2026-12-01T16:40:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "טראמפ אמר על התערבותו בעניין NVIDIA: ״עצרנו קריסת שוק״, והוסיף שצריך לתת להואנג לחזור לעסקיו אחרי הראיונות מול חברי הקונגרס, לפי wallstengine ב-{{time:trump}} ו-FirstSquawk ב-{{time:trump2}}.",
+          "טראמפ אמר שהואנג סיפר לו על שני שבבים ״בל ייאמנו״ בדרך, ושהואנג רוצה להיות מסוגל למכור שבבים לסין, לפי DeItaone ב-{{time:chips}}."
+        ],
+        "en": [
+          "Trump said of his NVIDIA intervention: \"We stopped a market collapse,\" adding that Jensen Huang should be allowed to get back to business after his interviews with lawmakers, per wallstengine at {{time:trump}} and FirstSquawk at {{time:trump2}}.",
+          "Trump said Huang told him about two \"unbelievable\" chips on the way, and that Huang wants to be able to sell chips to China, per DeItaone at {{time:chips}}."
+        ]
+      }
+    },
+    {
+      "id": "trump-iran-oil",
+      "section": "geopolitics",
+      "priority": 3,
+      "kicker": {
+        "he": "איראן · נפט מזנק",
+        "en": "Iran · oil jumps"
+      },
+      "headline": {
+        "he": "טראמפ: ארה״ב כבר לא מחפשת הסכם עם איראן בשום צורה; נפט WTI נסגר בזינוק של 4.87% ל-86.41 דולר",
+        "en": "Trump: the US is no longer looking for an agreement with Iran in any way; WTI settled up 4.87% at $86.41"
+      },
+      "summary": {
+        "he": "טראמפ אמר שארה״ב כבר לא מחפשת הסכם עם איראן ״בשום צורה״, כי איראן לא עמדה במחויבויות שלה, ושיהיה בסדר אם ההנהגה באיראן תתחלף, לפי LiveSquawk ב-{{time:trump}} ו-KobeissiLetter ב-{{time:trump2}}. נפט WTI נסגר ב-86.41 דולר לחבית, עלייה של 4.87%, וברנט נסגר ב-94.79 דולר, עלייה של 4.81%, לפי LiveSquawk ב-{{time:wti}} ו-FirstSquawk ב-{{time:brent}}.",
+        "en": "Trump said the US is no longer looking for an agreement with Iran \"in any way, shape, or form,\" because Iran has not lived up to what it was supposed to do, and that it would be fine if Iran's leadership changed, per LiveSquawk at {{time:trump}} and KobeissiLetter at {{time:trump2}}. WTI crude settled at $86.41 a barrel, up 4.87%, and Brent settled at $94.79, up 4.81%, per LiveSquawk at {{time:wti}} and FirstSquawk at {{time:brent}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:trump}}",
+        "url": "https://x.com/LiveSquawk/status/2127823783213810001"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:trump2}}",
+          "url": "https://x.com/KobeissiLetter/status/2127826193231536552"
+        },
+        {
+          "name": "@LiveSquawk · {{time:wti}}",
+          "url": "https://x.com/LiveSquawk/status/2127848145505685868"
+        },
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2127854028663161321"
+        },
+        {
+          "name": "@LiveSquawk · {{time:abc}}",
+          "url": "https://x.com/LiveSquawk/status/2127858162749333508"
+        }
+      ],
+      "timeRefs": {
+        "trump": {
+          "at": "2026-12-01T17:54:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump2": {
+          "at": "2026-12-01T18:04:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wti": {
+          "at": "2026-12-01T19:31:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-01T19:55:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "abc": {
+          "at": "2026-12-01T20:11:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "גורם אמריקאי אמר ל-ABC שלא נפגעו ספינות במיצרי הורמוז ב-24 השעות האחרונות, ושהצי האיראני טען זאת בשקר, לפי LiveSquawk ב-{{time:abc}}. זהו דיווח יחיד, והוא סותר טענות איראניות על פגיעות בטנקרים.",
+          "לפי AP, נתניהו ביקש השבוע אישור אמריקאי לתקיפה חדשה באיראן ונמנע ממנה אחרי שלא קיבל תמיכה מממשל טראמפ, כפי שדווח בסיכום הפתיחה."
+        ],
+        "en": [
+          "A US official told ABC that no ships were struck in the Strait of Hormuz in the last 24 hours and that the Iranian navy falsely claimed otherwise, per LiveSquawk at {{time:abc}}. This is a single report, and it contradicts Iranian claims of tanker strikes.",
+          "Per AP, Netanyahu this week sought US approval for a new strike on Iran and held back after not receiving support from the Trump administration, as reported in the open edition."
+        ]
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "מאקרו · ISM, JOLTS, תחזית צמיחה",
+        "en": "Macro · ISM, JOLTS, growth forecast"
+      },
+      "headline": {
+        "he": "תיקון לסיכום הפתיחה: ISM התעשייתי היה 55.4, מעל התחזית; ה-53.8 שפורסם בבוקר הוא מדד S&P Global, לא ISM",
+        "en": "Correction to the open digest: ISM manufacturing came in at 55.4, above forecast; the 53.8 published this morning is the S&P Global index, not ISM"
+      },
+      "summary": {
+        "he": "תיקון: בסיכום הפתיחה פורסם נתון PMI תעשייתי של 53.8 בלי שם המדד המדויק; מדובר במדד S&P Global Manufacturing PMI הסופי, ולא ב-ISM. מדד ISM התעשייתי עצמו לנובמבר עמד על 55.4, מעל התחזית של 55.0 ומעט מתחת לקודם של 55.5, ומחירים שולמו ירדו ל-70.2, לפי FirstSquawk ב-{{time:ism}} ו-LiveSquawk ב-{{time:ism2}}; לפי רויטרס דרך wallstengine ב-{{time:ism3}}, התעשייה נותרה קרוב לשיא של ארבע שנים. סקר JOLTS לאוקטובר הראה 7.74 מיליון משרות פנויות, מעל התחזית של 7.43 מיליון, לפי LiveSquawk ב-{{time:jolts}}. תחזית ה-GDPNow של הפד של אטלנטה לרבעון הרביעי זינקה ל-3.10% מ-1.89%, לפי LiveSquawk ב-{{time:gdpnow}}.",
+        "en": "Correction: the open digest published a manufacturing PMI of 53.8 without naming the exact index; it was the S&P Global Manufacturing PMI (final), not ISM. The ISM manufacturing index itself for November came in at 55.4, above the 55.0 estimate and just below the prior 55.5, with prices paid down to 70.2, per FirstSquawk at {{time:ism}} and LiveSquawk at {{time:ism2}}; per Reuters via wallstengine at {{time:ism3}}, manufacturing stayed near a four-year high. October JOLTS showed 7.74 million job openings, above the 7.43 million estimate, per LiveSquawk at {{time:jolts}}. The Atlanta Fed GDPNow forecast for Q4 jumped to 3.10% from 1.89%, per LiveSquawk at {{time:gdpnow}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:ism}}",
+        "url": "https://x.com/FirstSquawk/status/2127779870453399710"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:ism2}}",
+          "url": "https://x.com/LiveSquawk/status/2127780186339037602"
+        },
+        {
+          "name": "@wallstengine · {{time:ism3}}",
+          "url": "https://x.com/wallstengine/status/2127780687952699548"
+        },
+        {
+          "name": "@LiveSquawk · {{time:jolts}}",
+          "url": "https://x.com/LiveSquawk/status/2127780203019538580"
+        },
+        {
+          "name": "@LiveSquawk · {{time:gdpnow}}",
+          "url": "https://x.com/LiveSquawk/status/2127803348497867082"
+        }
+      ],
+      "timeRefs": {
+        "ism": {
+          "at": "2026-12-01T15:00:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ism2": {
+          "at": "2026-12-01T15:01:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ism3": {
+          "at": "2026-12-01T15:03:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jolts": {
+          "at": "2026-12-01T15:01:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gdpnow": {
+          "at": "2026-12-01T16:33:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "anthropic-record-run",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "Anthropic · ממשיכה לעלות",
+        "en": "Anthropic · rally continues"
+      },
+      "headline": {
+        "he": "Anthropic עלתה כ-5% במהלך היום ועברה את מחיר הפתיחה של ההנפקה; פחות מ-3% מהשיא - אין מחיר סגירה רשמי",
+        "en": "Anthropic rose about 5% during the day and passed its IPO opening price; less than 3% from the record - no official close price"
+      },
+      "summary": {
+        "he": "מניית Anthropic עלתה כ-4% בשעות המסחר אחרי זינוק של כמעט 16% אתמול, לפי DeItaone ב-{{time:up4}}, ובהמשך היום הגיעה לעלייה של כ-5% ל-111.8 דולר ועברה את מחיר הפתיחה של ההנפקה, 111.5 דולר, לפי DeItaone ב-{{time:up5}}. לפי KobeissiLetter ב-{{time:kob}}, המניה עלתה מעל 112 דולר, כ-51% מעל השפל של 25 בנובמבר, ורחוקה פחות מ-3% משיא חדש. טרם פורסם מחיר סגירה רשמי, ולכן הנתונים מתייחסים למהלך היום.",
+        "en": "Anthropic stock rose about 4% during trading after jumping nearly 16% yesterday, per DeItaone at {{time:up4}}, and later in the day was up about 5% at $111.8, passing its IPO opening price of $111.5, per DeItaone at {{time:up5}}. Per KobeissiLetter at {{time:kob}}, the stock rose above $112, about 51% off its November 25 low, and sits less than 3% from a new record. No official close price has been published, so these figures describe the session, not a close."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:up4}}",
+        "url": "https://x.com/DeItaone/status/2127795255697199330"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:up5}}",
+          "url": "https://x.com/DeItaone/status/2127821026671419876"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:kob}}",
+          "url": "https://x.com/KobeissiLetter/status/2127821586510094611"
+        },
+        {
+          "name": "@wallstengine · {{time:watch}}",
+          "url": "https://x.com/wallstengine/status/2127847218480927185"
+        }
+      ],
+      "timeRefs": {
+        "up4": {
+          "at": "2026-12-01T16:01:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "up5": {
+          "at": "2026-12-01T17:44:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kob": {
+          "at": "2026-12-01T17:46:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "watch": {
+          "at": "2026-12-01T19:28:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "Anthropic השיקה אפליקציית Claude ראשונה ל-Apple Watch שנפתחת ישירות במצב קולי, לפי wallstengine ב-{{time:watch}}."
+        ],
+        "en": [
+          "Anthropic released its first Claude app for the Apple Watch, opening directly into voice mode, per wallstengine at {{time:watch}}."
+        ]
+      }
+    },
+    {
+      "id": "amazon-ergo-amd",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "AI · אמזון ו-AMD",
+        "en": "AI · Amazon and AMD"
+      },
+      "headline": {
+        "he": "אמזון חשפה את Ergo, מודל פתוח של 1.1 טריליון פרמטרים, ושבבי Trainium חדשים; מנכ״לית הכספים של AMD צופה צמיחה של מעל 80% ב-2027",
+        "en": "Amazon unveiled Ergo, a 1.1-trillion-parameter open-weights model, and new Trainium chips; AMD's CFO sees over 80% revenue growth in 2027"
+      },
+      "summary": {
+        "he": "אמזון השיקה את Ergo, מודל AI פתוח-משקלים לפיתוח תוכנה ומשימות סוכנותיות, עם 1.1 טריליון פרמטרים ו-55 מיליארד פרמטרים פעילים, תמחור של דולר למיליון טוקנים קלט ו-3 דולר לפלט ב-Bedrock, ומשקלים זמינים חינם ב-Hugging Face, לפי DeItaone ב-{{time:ergo}}, LiveSquawk ב-{{time:ergo2}} ו-wallstengine ב-{{time:ergo3}}; ג׳ף בזוס פרסם על כך בעצמו, לפי StockMKTNewz ב-{{time:bezos}}. לפי אמזון, Ergo רץ במעל 400 טוקנים לשנייה, ובמצב Turbo מגיע ל-2,200 על שבב Trainium3 החדש, לפי FirstSquawk ב-{{time:turbo}}. לפי הבנצ׳מרקים שאמזון עצמה פרסמה, Ergo הוא מודל ה-open-weight האמריקאי המוביל בכל שבעה מבחני הקוד שדווחו, אם כי הוא עדיין מפגר אחרי Claude Opus 5.5 ו-GPT-6 Astra במבחן הקוד של אמזון עצמה, לפי wallstengine ב-{{time:bench}}.",
+        "en": "Amazon launched Ergo, an open-weights AI model for software engineering and agentic workflows, with 1.1 trillion parameters and 55 billion active, priced at $1 per million input tokens and $3 per million output on Bedrock, with weights free on Hugging Face, per DeItaone at {{time:ergo}}, LiveSquawk at {{time:ergo2}} and wallstengine at {{time:ergo3}}; Jeff Bezos posted about it himself, per StockMKTNewz at {{time:bezos}}. Per Amazon, Ergo runs at over 400 output tokens per second, reaching 2,200 in Turbo mode on its new Trainium3 chip, per FirstSquawk at {{time:turbo}}. On benchmarks Amazon itself reported, Ergo is the top US open-weight model on all seven coding tests disclosed, though it still trails Claude Opus 5.5 and GPT-6 Astra on Amazon's own coding test, per wallstengine at {{time:bench}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ergo}}",
+        "url": "https://x.com/DeItaone/status/2127821771420086568"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:ergo2}}",
+          "url": "https://x.com/LiveSquawk/status/2127822397856223377"
+        },
+        {
+          "name": "@wallstengine · {{time:ergo3}}",
+          "url": "https://x.com/wallstengine/status/2127823668269236662"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:bezos}}",
+          "url": "https://x.com/StockMKTNewz/status/2127839167124312347"
+        },
+        {
+          "name": "@FirstSquawk · {{time:turbo}}",
+          "url": "https://x.com/FirstSquawk/status/2127825833960390944"
+        },
+        {
+          "name": "@wallstengine · {{time:bench}}",
+          "url": "https://x.com/wallstengine/status/2127869578042859697"
+        },
+        {
+          "name": "@wallstengine · {{time:amd}}",
+          "url": "https://x.com/wallstengine/status/2127828687106240947"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:waymo}}",
+          "url": "https://x.com/StockMKTNewz/status/2127796806037721160"
+        },
+        {
+          "name": "@wallstengine · {{time:waymo2}}",
+          "url": "https://x.com/wallstengine/status/2127799661998272994"
+        }
+      ],
+      "timeRefs": {
+        "ergo": {
+          "at": "2026-12-01T17:46:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ergo2": {
+          "at": "2026-12-01T17:49:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ergo3": {
+          "at": "2026-12-01T17:54:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bezos": {
+          "at": "2026-12-01T18:56:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "turbo": {
+          "at": "2026-12-01T18:03:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bench": {
+          "at": "2026-12-01T20:56:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "amd": {
+          "at": "2026-12-01T18:14:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "waymo": {
+          "at": "2026-12-01T16:07:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "waymo2": {
+          "at": "2026-12-01T16:19:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מנכ״לית הכספים של AMD, ג׳ין יו, צופה צמיחת הכנסות של מעל 80% ב-2027, עם הכפלת עסקי השרתים, ומנהל הטכנולוגיות רואה ״לקוחות שמבקשים יותר, לא פחות״, לפי wallstengine ב-{{time:amd}}. בנוסף, AMD ו-Waymo של גוגל הכריזו על שותפות אסטרטגית רב-שנתית: Waymo בחרה בטכנולוגיות המחשוב המוטמע של AMD לפלטפורמת הנהיגה האוטונומית, לפי StockMKTNewz ב-{{time:waymo}} ו-wallstengine ב-{{time:waymo2}}."
+        ],
+        "en": [
+          "AMD CFO Jean Hu expects companywide revenue to grow more than 80% in 2027, with the server business doubling, and the CTO sees customers asking for more, not less, per wallstengine at {{time:amd}}. Separately, AMD and Google's Waymo announced a multiyear strategic partnership, with Waymo selecting AMD embedded computing technology for its autonomous driving platform, per StockMKTNewz at {{time:waymo}} and wallstengine at {{time:waymo2}}."
+        ]
+      }
+    },
+    {
+      "id": "after-bell",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "אחרי הסגירה · דוחות",
+        "en": "After the bell · earnings"
+      },
+      "headline": {
+        "he": "Marvell עם תחזית רבעונית מעל הצפי; NetApp ו-Okta גברו על התחזיות, אך המרווח הגולמי של NetApp אכזב",
+        "en": "Marvell guided next quarter above estimates; NetApp and Okta beat, but NetApp gross margin disappointed"
+      },
+      "summary": {
+        "he": "Marvell דיווחה אחרי הסגירה על הכנסות של 3.16 מיליארד דולר, בהתאם לתחזית, ורווח מתואם של 1.11 דולר למניה, והציגה תחזית לרבעון הבא של 3.9 מיליארד דולר, מעל התחזית של 3.75 מיליארד, עם רווח צפוי של כ-1.47 דולר מול 1.37, לפי wallstengine ב-{{time:mrvl}} ו-LiveSquawk ב-{{time:mrvl2}}. NetApp דיווחה הכנסות של 2.30 מיליארד דולר מול תחזית של 2.11 מיליארד ורווח מתואם של 2.84 דולר מול 2.60, אך המרווח הגולמי של 66.5% היה מתחת לתחזית של כ-67.5%, לפי wallstengine ב-{{time:ntap}} ו-FirstSquawk ב-{{time:ntap2}}. Okta דיווחה הכנסות של 834 מיליון דולר מול תחזית של 816 מיליון ורווח מתואם של 1.04 דולר מול 0.93, לפי wallstengine ב-{{time:okta}}.",
+        "en": "Marvell reported after the close with revenue of $3.16 billion, in line with estimates, and adjusted EPS of $1.11, and guided next quarter to $3.9 billion, above the $3.75 billion estimate, with expected EPS of about $1.47 versus $1.37, per wallstengine at {{time:mrvl}} and LiveSquawk at {{time:mrvl2}}. NetApp reported revenue of $2.30 billion versus $2.11 billion expected and adjusted EPS of $2.84 versus $2.60, but gross margin of 66.5% came in below the roughly 67.5% estimate, per wallstengine at {{time:ntap}} and FirstSquawk at {{time:ntap2}}. Okta reported revenue of $834 million versus $816 million expected and adjusted EPS of $1.04 versus $0.93, per wallstengine at {{time:okta}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:mrvl}}",
+        "url": "https://x.com/wallstengine/status/2127871715434766337"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:mrvl2}}",
+          "url": "https://x.com/LiveSquawk/status/2127873127950729706"
+        },
+        {
+          "name": "@wallstengine · {{time:ntap}}",
+          "url": "https://x.com/wallstengine/status/2127870757225062408"
+        },
+        {
+          "name": "@FirstSquawk · {{time:ntap2}}",
+          "url": "https://x.com/FirstSquawk/status/2127872298590076997"
+        },
+        {
+          "name": "@wallstengine · {{time:okta}}",
+          "url": "https://x.com/wallstengine/status/2127870705496637478"
+        },
+        {
+          "name": "@wallstengine · {{time:s4}}",
+          "url": "https://x.com/wallstengine/status/2127879621337313288"
+        }
+      ],
+      "timeRefs": {
+        "mrvl": {
+          "at": "2026-12-01T21:05:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mrvl2": {
+          "at": "2026-12-01T21:11:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ntap": {
+          "at": "2026-12-01T21:01:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ntap2": {
+          "at": "2026-12-01T21:07:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "okta": {
+          "at": "2026-12-01T21:01:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "s4": {
+          "at": "2026-12-01T21:36:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מה-S-4 של עסקת Marvell-Lumentum: Marvell תשלם 5.8 מיליארד דולר דמי ביטול אם הדירקטוריון או הבעלים ידחו את העסקה, ו-3.2 מיליארד אם הרגולטורים יחסמו אותה; Lumentum תשלם 2.9 מיליארד אם תסגוב, לפי wallstengine ב-{{time:s4}}."
+        ],
+        "en": [
+          "From the Marvell-Lumentum S-4: Marvell pays a $5.8 billion breakup fee if its board or shareholders reject the deal, and $3.2 billion if regulators block it; Lumentum pays $2.9 billion if it backs out, per wallstengine at {{time:s4}}."
+        ]
+      }
+    },
+    {
+      "id": "disney-streaming",
+      "section": "tech",
+      "priority": 8,
+      "kicker": {
+        "he": "מדיה · דיסני",
+        "en": "Media · Disney"
+      },
+      "headline": {
+        "he": "דיסני מיזגה באופן רשמי את Disney+ ו-Hulu לאפליקציה אחת; הכנסות הפרסום בסופרבול צפויות לשיא",
+        "en": "Disney officially merged Disney+ and Hulu into one app; Super Bowl ad revenue set for a record"
+      },
+      "summary": {
+        "he": "דיסני מיזגה באופן רשמי את Disney+ ו-Hulu לאפליקציית סטרימינג אחת, לפי wallstengine ב-{{time:merge}} ו-StockMKTNewz ב-{{time:merge2}}. בנוסף, החברה מסרה שהכנסות הפרסום שלה מהסופרבול יגיעו לשיא, ושהמשחק ישודר בכמה רשתות ובסטרימינג, לפי FirstSquawk ב-{{time:sb}} ו-LiveSquawk ב-{{time:sb2}}.",
+        "en": "Disney officially merged Disney+ and Hulu into a single streaming app, per wallstengine at {{time:merge}} and StockMKTNewz at {{time:merge2}}. The company also said its Super Bowl ad revenue will hit a record and that it will air the game across multiple networks and streaming, per FirstSquawk at {{time:sb}} and LiveSquawk at {{time:sb2}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:merge}}",
+        "url": "https://x.com/wallstengine/status/2127795322445496447"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:merge2}}",
+          "url": "https://x.com/StockMKTNewz/status/2127796454513410119"
+        },
+        {
+          "name": "@FirstSquawk · {{time:sb}}",
+          "url": "https://x.com/FirstSquawk/status/2127852534488559834"
+        },
+        {
+          "name": "@LiveSquawk · {{time:sb2}}",
+          "url": "https://x.com/LiveSquawk/status/2127851532146069902"
+        }
+      ],
+      "timeRefs": {
+        "merge": {
+          "at": "2026-12-01T16:01:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "merge2": {
+          "at": "2026-12-01T16:06:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sb": {
+          "at": "2026-12-01T19:49:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sb2": {
+          "at": "2026-12-01T19:45:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
