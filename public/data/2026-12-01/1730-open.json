@@ -1,0 +1,651 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 24,
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T17:30:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1730-open",
+  "editorialLead": {
+    "he": "פרה-מרקט ירוק: הואנג מכחיש בקפיטול, Semafor על אחזקה ממשלתית ב-NVIDIA, וטנקר שלישי ליד הורמוז",
+    "en": "Green premarket: Huang denies on Capitol Hill, Semafor on a US stake in NVIDIA, and a third tanker near Hormuz"
+  },
+  "topSummary": {
+    "he": "חוזי הנאסד״ק 100 עלו 1% לפני הפתיחה ב-1 בדצמבר. ג׳נסן הואנג הגיע לקפיטול והכחיש מכירת שבבים מוגבלים לסין, ו-Semafor דיווחה שטראמפ העלה רעיון של אחזקה ממשלתית ב-NVIDIA.",
+    "en": "Nasdaq 100 futures rose 1% before the December 1 open. Jensen Huang arrived on Capitol Hill and denied selling restricted chips to China, and Semafor reported that Trump floated a US government stake in NVIDIA."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^NDX",
+    "NVDA",
+    "ANT"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "premarket",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · לפני הפתיחה",
+        "en": "Wall Street · premarket"
+      },
+      "headline": {
+        "he": "חוזי הנאסד״ק 100 עלו 1% לשיא הסשן לפני הפתיחה; סגירות אתמול לפי CNBC - עדיין אין הדפסי פתיחה רשמיים",
+        "en": "Nasdaq 100 futures up 1% at a session high premarket; yesterday closes per CNBC - no official open prints yet"
+      },
+      "summary": {
+        "he": "לפני הפתיחה ב-1 בדצמבר, חוזי הנאסד״ק 100 עלו 1% לשיא הסשן, לפי FirstSquawk ב-{{time:ndx}}; מוקדם יותר חוזי ה-E-mini על ה-S&P עלו 0.36%, חוזי הנאסד״ק 0.31% וחוזי הדאו 0.3%, לפי FirstSquawk ב-{{time:fut}}. סגירות אתמול, לפי נתוני CNBC אחרי הסגירה: S&P 7,344.73, דאו 50,823.73 ונאסד״ק 24,479.21. בעת הפקת המהדורה עדיין לא פורסמו הדפסי פתיחה, רשמיים או לא רשמיים; כל הנתונים כאן הם פרה-מרקט או סגירות קודמות, עם חותמות הזמן המצוינות.",
+        "en": "Ahead of the open on December 1, Nasdaq 100 futures rose 1% to a session high, per FirstSquawk at {{time:ndx}}; earlier, S&P E-mini futures rose 0.36%, Nasdaq futures 0.31% and Dow futures 0.3%, per FirstSquawk at {{time:fut}}. Yesterday's closes, per CNBC after-bell data: S&P 7,344.73, Dow 50,823.73 and Nasdaq 24,479.21. At production time no opening prints, official or unofficial, had been published; all figures here are premarket or prior closes, at the timestamps shown."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:ndx}}",
+        "url": "https://x.com/FirstSquawk/status/2127728942228631642"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:fut}}",
+          "url": "https://x.com/FirstSquawk/status/2127693047970545999"
+        },
+        {
+          "name": "@DeItaone · {{time:ust}}",
+          "url": "https://x.com/DeItaone/status/2127751149767823652"
+        }
+      ],
+      "timeRefs": {
+        "ndx": {
+          "at": "2026-12-01T11:38:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fut": {
+          "at": "2026-12-01T09:15:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ust": {
+          "at": "2026-12-01T13:06:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "תשואת האג״ח האמריקאית ל-10 שנים חזרה מעל 5% ל-5.012%, לראשונה מאז 20 בנובמבר, ותשואת השנתיים עלתה ל-4.791%, לפי DeItaone ב-{{time:ust}}."
+        ],
+        "en": [
+          "The US 10-year Treasury yield moved back above 5% to 5.012%, its first time since November 20, and the 2-year yield rose to 4.791%, per DeItaone at {{time:ust}}."
+        ]
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "huang-capitol",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · הואנג בקפיטול",
+        "en": "NVIDIA · Huang on Capitol Hill"
+      },
+      "headline": {
+        "he": "הואנג בראיון סגור בקפיטול: מכחיש מכירת שבבים מוגבלים לסין ומסירת מידע לאליס הואנג, ומתנצל על טעויות",
+        "en": "Huang in a closed Capitol interview: denies selling restricted chips to China and giving sensitive info to Alice Huang, apologizes for mistakes"
+      },
+      "summary": {
+        "he": "מנכ״ל NVIDIA, ג׳נסן הואנג, הגיע לקפיטול היל לראיון סגור ומתועד מול ועדת החוץ של בית הנבחרים, וביום חמישי צפוי לעמוד בפני שאלות בסנאט, לפי wallstengine ב-{{time:hill}} ו-DeItaone ב-{{time:hill2}}. בהצהרה שהוכנה מראש הוא מכחיש ש-NVIDIA מכרה שבבים מוגבלים לסין, מכחיש שמסר מידע רגיש או סודי לאליס הואנג, ואומר: ״לא האמנתי שהיא סוכנת מודיעין סינית״, לפי DeItaone ב-{{time:deny}} ו-zerohedge ב-{{time:deny2}}. הואנג גם אמר: ״אני לוקח אחריות מלאה על טעויות ומצטער מאוד״, לפי DeItaone ב-{{time:sorry}}. מניית NVIDIA עלתה 5.3% במסחר המוקדם, לפי FirstSquawk ב-{{time:nvup}}; מוקדם יותר עלתה כ-3% לאחר דיווח Semafor על אחזקה ממשלתית אפשרית וההכרזה על פלטפורמת המחשוב בחלל, לפי wallstengine ב-{{time:nvup2}}.",
+        "en": "NVIDIA CEO Jensen Huang arrived on Capitol Hill for a closed-door, transcribed interview with the House Foreign Affairs Committee, with Senate questioning expected Thursday, per wallstengine at {{time:hill}} and DeItaone at {{time:hill2}}. In a prepared statement he denies that NVIDIA sold restricted chips to China, denies providing sensitive or confidential information to Alice Huang, and says: 'I did not believe she was a Chinese intelligence asset', per DeItaone at {{time:deny}} and zerohedge at {{time:deny2}}. Huang also said: 'I take full responsibility for mistakes and am deeply sorry', per DeItaone at {{time:sorry}}. NVIDIA stock rose 5.3% in premarket trading, per FirstSquawk at {{time:nvup}}; earlier it was up about 3% after the Semafor stake report and the space-computing announcement, per wallstengine at {{time:nvup2}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:hill}}",
+        "url": "https://x.com/wallstengine/status/2127758713289359453"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:hill2}}",
+          "url": "https://x.com/DeItaone/status/2127757406700814456"
+        },
+        {
+          "name": "@DeItaone · {{time:deny}}",
+          "url": "https://x.com/DeItaone/status/2127762409095881055"
+        },
+        {
+          "name": "@zerohedge · {{time:deny2}}",
+          "url": "https://x.com/zerohedge/status/2127762106757902595"
+        },
+        {
+          "name": "@DeItaone · {{time:sorry}}",
+          "url": "https://x.com/DeItaone/status/2127762832523476997"
+        },
+        {
+          "name": "@FirstSquawk · {{time:nvup}}",
+          "url": "https://x.com/FirstSquawk/status/2127730164314624027"
+        },
+        {
+          "name": "@wallstengine · {{time:nvup2}}",
+          "url": "https://x.com/wallstengine/status/2127706603424256148"
+        }
+      ],
+      "timeRefs": {
+        "hill": {
+          "at": "2026-12-01T13:36:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hill2": {
+          "at": "2026-12-01T13:31:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "deny": {
+          "at": "2026-12-01T13:51:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "deny2": {
+          "at": "2026-12-01T13:49:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sorry": {
+          "at": "2026-12-01T13:52:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvup": {
+          "at": "2026-12-01T11:42:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvup2": {
+          "at": "2026-12-01T10:09:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "trump-nvidia-stake",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "NVIDIA · אחזקה ממשלתית?",
+        "en": "NVIDIA · a government stake?"
+      },
+      "headline": {
+        "he": "Semafor: טראמפ העלה רעיון של אחזקה ממשלתית ב-NVIDIA; הבית הלבן: ״להתייחס לזה ברצינות״",
+        "en": "Semafor: Trump floated a US government stake in NVIDIA; the White House says to \"take it seriously\""
+      },
+      "summary": {
+        "he": "טראמפ העלה את הרעיון של רכישת אחזקה ממשלתית ב-NVIDIA, כך דיווחה Semafor לפי FirstSquawk ב-{{time:sem}} וב-{{time:sem2}}. בהמשך, הבית הלבן מסר שדברי טראמפ על אחזקה ממשלתית ב-NVIDIA ״צריכים להילקח ברצינות״, והוסיף שהנשיא מחפש ״הזדמנויות תיאורטיות להשיא תשואות לציבור משלמי המסים מעסקים פרטיים״ - כך לפי KobeissiLetter ב-{{time:wh}}. זהו דיווח של Semafor בתוספת תגובת בית לבן, לא החלטה ממשלתית.",
+        "en": "Trump raised the idea of the US government acquiring a stake in NVIDIA, Semafor reported per FirstSquawk at {{time:sem}} and {{time:sem2}}. The White House later said Trump's comments about a government equity stake in NVIDIA 'should be taken seriously', adding that the president looks for 'theoretical opportunities to get taxpayer returns from private businesses', per KobeissiLetter at {{time:wh}}. This is a Semafor report plus a White House comment, not a government decision."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:sem}}",
+        "url": "https://x.com/FirstSquawk/status/2127706900955537739"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:sem2}}",
+          "url": "https://x.com/FirstSquawk/status/2127707418935329100"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:wh}}",
+          "url": "https://x.com/KobeissiLetter/status/2127755910067933567"
+        }
+      ],
+      "timeRefs": {
+        "sem": {
+          "at": "2026-12-01T10:10:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sem2": {
+          "at": "2026-12-01T10:12:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wh": {
+          "at": "2026-12-01T13:25:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "reuters-china-chips",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "רויטרס · עסקאות שבבים לסין",
+        "en": "Reuters · chip deals tied to China"
+      },
+      "headline": {
+        "he": "רויטרס חושפת עסקאות שבבי NVIDIA בהיקף 13.3 מיליארד דולר הקשורות לסין, כולל עם חברת-בת של עליבאבא",
+        "en": "Reuters uncovers $13.3 billion in NVIDIA chip deals linked to China, including with an Alibaba subsidiary"
+      },
+      "summary": {
+        "he": "רשומות פנימיות שבדקה רויטרס חושפות עסקאות וחוזים בהיקף של 13.3 מיליארד דולר הכוללים את Megaspeed וחומרת AI מתקדמת של NVIDIA, כולל עסקאות עם חברת-בת של עליבאבא, לפי DeItaone ב-{{time:reuters}}. זהו תחקיר של רויטרס; NVIDIA מכחישה מכירת שבבים מוגבלים לסין, כפי שצוטט מהצהרת הואנג בסעיף הקפיטול.",
+        "en": "Internal records reviewed by Reuters reveal $13.3 billion in contracts and transactions involving Megaspeed and advanced NVIDIA AI hardware, including deals with an Alibaba subsidiary, per DeItaone at {{time:reuters}}. This is a Reuters investigation; NVIDIA denies selling restricted chips to China, as quoted from Huang's statement in the Capitol item."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:reuters}}",
+        "url": "https://x.com/DeItaone/status/2127676387167261118"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "reuters": {
+          "at": "2026-12-01T08:09:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nvidia-business",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "NVIDIA · תשתיות ו-AI",
+        "en": "NVIDIA · infrastructure and AI"
+      },
+      "headline": {
+        "he": "סמנכ״לית הכספים של NVIDIA: אין נתונים שהוצאות ה-AI יגיעו לשיא ב-2027-2028; פלטפורמת מחשוב בחלל עם SpaceX",
+        "en": "NVIDIA's CFO: no data showing AI spending peaks in 2027-2028; a space-computing platform with SpaceX"
+      },
+      "summary": {
+        "he": "סמנכ״לית הכספים של NVIDIA, קולט קרס, אמרה ש״באמת אין נתונים״ המצביעים שהוצאות ה-AI יגיעו לשיא ב-2027 או 2028, ציינה צורכי ביצוע של 2.5 טריליון דולר בשנים הקרובות, ואמרה ששינויי בקרות היצוא לא שינו את תחזית הצמיחה, לפי DeItaone ב-{{time:cfo}} ו-wallstengine ב-{{time:cfo2}}. NVIDIA הכריזה על פלטפורמת המחשוב בחלל Vera Rubin NVL72 בשותפות עם SpaceX, לפי StockMKTNewz ב-{{time:space}}. NVIDIA ושותפות שרשרת האספקה מתכננות לייצר תשתיות מחשוב בהיקף של עד 500 מיליארד דולר בארה״ב עד 2029, לפי FirstSquawk ב-{{time:infra}} ו-wallstengine ב-{{time:infra2}}.",
+        "en": "NVIDIA CFO Colette Kress said 'there's really no data' showing AI spending will peak in 2027 or 2028, cited $2.5 trillion in execution needs over the coming years, and said export-control changes have not altered the growth trajectory, per DeItaone at {{time:cfo}} and wallstengine at {{time:cfo2}}. NVIDIA unveiled the Vera Rubin NVL72 space-computing platform in partnership with SpaceX, per StockMKTNewz at {{time:space}}. NVIDIA and its supply-chain partners plan to produce up to $500 billion in US computing infrastructure by 2029, per FirstSquawk at {{time:infra}} and wallstengine at {{time:infra2}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:cfo}}",
+        "url": "https://x.com/DeItaone/status/2127774601790804143"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:cfo2}}",
+          "url": "https://x.com/wallstengine/status/2127774626621354353"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:space}}",
+          "url": "https://x.com/StockMKTNewz/status/2127748995942433167"
+        },
+        {
+          "name": "@FirstSquawk · {{time:infra}}",
+          "url": "https://x.com/FirstSquawk/status/2127707322625687885"
+        },
+        {
+          "name": "@wallstengine · {{time:infra2}}",
+          "url": "https://x.com/wallstengine/status/2127716515206275362"
+        },
+        {
+          "name": "@wallstengine · {{time:crwd}}",
+          "url": "https://x.com/wallstengine/status/2127725908522144215"
+        },
+        {
+          "name": "@FirstSquawk · {{time:siemens}}",
+          "url": "https://x.com/FirstSquawk/status/2127671524568297748"
+        }
+      ],
+      "timeRefs": {
+        "cfo": {
+          "at": "2026-12-01T14:39:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cfo2": {
+          "at": "2026-12-01T14:39:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "space": {
+          "at": "2026-12-01T12:57:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "infra": {
+          "at": "2026-12-01T10:12:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "infra2": {
+          "at": "2026-12-01T10:48:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "crwd": {
+          "at": "2026-12-01T11:26:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "siemens": {
+          "at": "2026-12-01T07:49:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "CrowdStrike ו-NVIDIA משתפות פעולה: מתג ה-AI Kill Switch של Falcon Guardian ישולב ב-OpenShell של NVIDIA לעצירת סוכני AI זדוניים בזמן אמת, לפי wallstengine ב-{{time:crwd}}.",
+          "Siemens, NVIDIA ו-Stulz משתפות פעולה בתכנית 100 מגה-וואט להרחבת מרכזי נתונים של AI, לפי FirstSquawk ב-{{time:siemens}}."
+        ],
+        "en": [
+          "CrowdStrike and NVIDIA are partnering: the Falcon Guardian 'AI Kill Switch' is coming to NVIDIA's OpenShell to stop rogue AI agents in real time, per wallstengine at {{time:crwd}}.",
+          "Siemens, NVIDIA and Stulz are collaborating on a 100MW blueprint to scale AI data centers, per FirstSquawk at {{time:siemens}}."
+        ]
+      }
+    },
+    {
+      "id": "anthropic-analysts",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "Anthropic · אנליסטים ו-AWS",
+        "en": "Anthropic · analysts and AWS"
+      },
+      "headline": {
+        "he": "Baird חוזרת על Outperform עם יעד 125 דולר; AWS תאפשר להריץ את Claude במרכזי הנתונים של הלקוחות",
+        "en": "Baird reiterates Outperform with a $125 target; AWS will let customers run Claude in their own data centers"
+      },
+      "summary": {
+        "he": "Baird חזרה על דירוג Outperform ל-Anthropic עם יעד מחיר של 125 דולר, כלומר פוטנציאל של כ-17% מסגירת יום שני, והעריכה שהסנטימנט סביב ה-AI הפך דובי מדי, לפי DeItaone ב-{{time:baird}}. Wedbush מעריכה שהעיכוב של שישה שבועות בפיתוח לא ישפיע מהותית על ההכנסות או על עלויות המחשוב, ושקשרי הלקוחות הארגוניים נשמרים, לפי DeItaone ב-{{time:wedbush}}. AWS תאפשר לחברות להריץ את מודלי Claude בתוך מרכזי הנתונים שלהן, כולל התקנה, תפעול ותחזוקה של התשתית במקום, לפי wallstengine ב-{{time:aws}}.",
+        "en": "Baird reiterated its Outperform rating on Anthropic with a $125 price target, about 17% above Monday's close, arguing AI sentiment has become too bearish, per DeItaone at {{time:baird}}. Wedbush expects the six-week frontier-AI delay to have no material impact on revenue or computing costs, with enterprise relationships intact, per DeItaone at {{time:wedbush}}. AWS will let companies run Claude models inside their own data centers, installing, operating and maintaining the infrastructure on-site, per wallstengine at {{time:aws}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:baird}}",
+        "url": "https://x.com/DeItaone/status/2127755673240789177"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:wedbush}}",
+          "url": "https://x.com/DeItaone/status/2127760399885824002"
+        },
+        {
+          "name": "@wallstengine · {{time:aws}}",
+          "url": "https://x.com/wallstengine/status/2127773256380039445"
+        }
+      ],
+      "timeRefs": {
+        "baird": {
+          "at": "2026-12-01T13:24:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wedbush": {
+          "at": "2026-12-01T13:43:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "aws": {
+          "at": "2026-12-01T14:34:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "מאקרו · אינפלציה, PMI, בנקים מרכזיים",
+        "en": "Macro · inflation, PMI, central banks"
+      },
+      "headline": {
+        "he": "אינפלציית גוש האירו 3.7%, מתחת לתחזית; PMI התעשייתי בארה״ב 53.8, מתחת לתחזית; ביפן צפויה העלאת ריבית",
+        "en": "Eurozone CPI 3.7%, below forecast; US manufacturing PMI 53.8, below forecast; Japan eyes a December hike"
+      },
+      "summary": {
+        "he": "מדד המחירים לצרכן בגוש האירו לנובמבר עלה 3.7% שנתי מול תחזית של 3.8%, והליבה 2.4%, לפי LiveSquawk ב-{{time:cpi}} ו-FirstSquawk ב-{{time:cpi2}}. מדד ה-PMI התעשייתי בארה״ב לנובמבר ירד ל-53.8 מול תחזית של 54.5, לפי LiveSquawk ב-{{time:pmi}} ו-FirstSquawk ב-{{time:pmi2}}. ביפן, בכירי בנק יפן רואים סיכוי גבוה להעלאת ריבית בדצמבר, לפי FirstSquawk ב-{{time:boj}}. בסין, הרשויות הזהירו קרנות ממכירות כבדות אחרי המפולת, לפי FirstSquawk ב-{{time:china}}.",
+        "en": "Eurozone November CPI rose 3.7% year over year against a 3.8% estimate, with core at 2.4%, per LiveSquawk at {{time:cpi}} and FirstSquawk at {{time:cpi2}}. The US manufacturing PMI for November fell to 53.8 against a 54.5 estimate, per LiveSquawk at {{time:pmi}} and FirstSquawk at {{time:pmi2}}. In Japan, BOJ officials are said to see a high chance of a December rate hike, per FirstSquawk at {{time:boj}}. In China, authorities warned funds against heavy selling after the stock rout, per FirstSquawk at {{time:china}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:cpi}}",
+        "url": "https://x.com/LiveSquawk/status/2127704413213008209"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:cpi2}}",
+          "url": "https://x.com/FirstSquawk/status/2127706951253692417"
+        },
+        {
+          "name": "@LiveSquawk · {{time:pmi}}",
+          "url": "https://x.com/LiveSquawk/status/2127776136478507176"
+        },
+        {
+          "name": "@FirstSquawk · {{time:pmi2}}",
+          "url": "https://x.com/FirstSquawk/status/2127776607402361104"
+        },
+        {
+          "name": "@FirstSquawk · {{time:boj}}",
+          "url": "https://x.com/FirstSquawk/status/2127670707379466418"
+        },
+        {
+          "name": "@FirstSquawk · {{time:china}}",
+          "url": "https://x.com/FirstSquawk/status/2127701295486353540"
+        },
+        {
+          "name": "@FirstSquawk · {{time:gold}}",
+          "url": "https://x.com/FirstSquawk/status/2127722284425371991"
+        }
+      ],
+      "timeRefs": {
+        "cpi": {
+          "at": "2026-12-01T10:00:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cpi2": {
+          "at": "2026-12-01T10:10:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pmi": {
+          "at": "2026-12-01T14:45:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pmi2": {
+          "at": "2026-12-01T14:47:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "boj": {
+          "at": "2026-12-01T07:46:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "china": {
+          "at": "2026-12-01T09:48:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold": {
+          "at": "2026-12-01T11:11:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הזהב עלה כמעט 1% ל-3,660.83 דולר לאונקיה, לפי FirstSquawk ב-{{time:gold}}. תשואת האג״ח ל-10 שנים חזרה מעל 5%, כמפורט בסעיף הפתיחה."
+        ],
+        "en": [
+          "Spot gold rose nearly 1% to $3,660.83 an ounce, per FirstSquawk at {{time:gold}}. The 10-year yield moved back above 5%, as detailed in the open item."
+        ]
+      }
+    },
+    {
+      "id": "iran-hormuz",
+      "section": "geopolitics",
+      "priority": 8,
+      "kicker": {
+        "he": "מפרץ · טנקר נוסף",
+        "en": "Gulf · another tanker"
+      },
+      "headline": {
+        "he": "IRIB: טנקר שלישי התפוצץ מפגיעה במוקש ליד הורמוז; משמרות המהפכה מדווחים על פיצוץ שני טנקרים מזרחית למוסנדם",
+        "en": "IRIB: a third tanker exploded after hitting a mine near Hormuz; the IRGC reports two tankers exploded east of Musandam"
+      },
+      "summary": {
+        "he": "טנקר שלישי התפוצץ אחרי שפגע במוקש ימי ליד הורמוז, כך דיווחה סוכנות הידיעות האיראנית הממלכתית IRIB, לפי FirstSquawk ב-{{time:mine}}. קודם, משמרות המהפכה מסרו בטלגרם שהתרחש פיצוץ של שני מכליות נפט מזרחית למוסנדם וצפונית לנמל ח׳סאב, לפי LiveSquawk ב-{{time:irgc}}. זהו דיווח של גופים איראניים ממלכתיים, והפרטים מיוחסים להם. הנפט מסוג ברנט התייקר ב-2 דולר ל-92.44 דולר לחבית, לפי FirstSquawk ב-{{time:brent}}.",
+        "en": "A third tanker exploded after hitting a mine near Hormuz, Iran's state news agency IRIB reported, per FirstSquawk at {{time:mine}}. Earlier, the IRGC said on Telegram that two oil tankers exploded east of Musandam and north of Khasab port, per LiveSquawk at {{time:irgc}}. These are Iranian state-media reports, and the details are attributed to them. Brent crude gained $2 to $92.44 a barrel, per FirstSquawk at {{time:brent}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:mine}}",
+        "url": "https://x.com/FirstSquawk/status/2127714916807434607"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:irgc}}",
+          "url": "https://x.com/LiveSquawk/status/2127660104241590274"
+        },
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2127649627302470076"
+        }
+      ],
+      "timeRefs": {
+        "mine": {
+          "at": "2026-12-01T10:42:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "irgc": {
+          "at": "2026-12-01T07:04:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-01T06:22:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-iran-strike",
+      "section": "israel",
+      "priority": 9,
+      "kicker": {
+        "he": "ישראל · דיווח AP",
+        "en": "Israel · AP report"
+      },
+      "headline": {
+        "he": "AP: נתניהו ביקש אישור אמריקאי לתקיפה חדשה באיראן השבוע ונרתע אחרי שלא קיבל תמיכה",
+        "en": "AP: Netanyahu sought US approval for a new Iran strike this week and backed off without support"
+      },
+      "summary": {
+        "he": "ראש הממשלה נתניהו ביקש אישור אמריקאי לתקיפה חדשה באיראן השבוע, אך הושתק על ידי ממשל טראמפ ונרתע, כך דיווחה סוכנות AP מפי גורמים אזוריים, לפי DeItaone ב-{{time:ap}} ו-LiveSquawk ב-{{time:ap2}}; FirstSquawk מסר ב-{{time:ap3}} שישראל סייגה לאחר הסירוב האמריקאי. זהו דיווח של AP, והפרטים מיוחסים לו.",
+        "en": "Prime Minister Netanyahu sought US approval for a new strike on Iran this week but was discouraged by the Trump administration and backed off, the Associated Press reported citing regional officials, per DeItaone at {{time:ap}} and LiveSquawk at {{time:ap2}}; FirstSquawk reported at {{time:ap3}} that Israel backed off after the US rebuff. This is an AP report, and the details are attributed to it."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ap}}",
+        "url": "https://x.com/DeItaone/status/2127743119814754691"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:ap2}}",
+          "url": "https://x.com/LiveSquawk/status/2127742168701755551"
+        },
+        {
+          "name": "@FirstSquawk · {{time:ap3}}",
+          "url": "https://x.com/FirstSquawk/status/2127740408327467482"
+        }
+      ],
+      "timeRefs": {
+        "ap": {
+          "at": "2026-12-01T12:34:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ap2": {
+          "at": "2026-12-01T12:30:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ap3": {
+          "at": "2026-12-01T12:23:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "corporate-briefs",
+      "section": "markets",
+      "priority": 10,
+      "kicker": {
+        "he": "חברות · תקציר",
+        "en": "Corporate · briefs"
+      },
+      "headline": {
+        "he": "Cyber Monday שיא: 15.6 מיליארד דולר; Ford תסיים ייצור רכב בקלן ב-2028; אמזון מציעה 13 מיליארד דולר באג״ח להמרה; בארי שורט על אפל וג׳י.פי.מורגן",
+        "en": "Record Cyber Monday at $15.6 billion; Ford to end Cologne carmaking in 2028; Amazon offers $13 billion in converts; Burry shorts Apple and JPMorgan"
+      },
+      "summary": {
+        "he": "ההוצאה המקוונת ב-Cyber Monday הגיעה לשיא של 15.6 מיליארד דולר, עלייה של 9.5% ביחס לשנה שעברה, וסך ההוצאה בחמישת ימי ה-Cyber Week הגיע ל-48.6 מיליארד דולר, לפי Adobe Analytics דרך DeItaone ב-{{time:cm}}. Ford תסיים את ייצור הרכב במפעל בקלן שבגרמניה ב-2028, לפי FirstSquawk ב-{{time:ford}}. אמזון מציעה אג״ח להמרה בהיקף 13 מיליארד דולר, לפי FirstSquawk ב-{{time:amzn}}. מייקל בארי הודיע שהוא שורט על אפל, קוקה-קולה, ג׳י.פי.מורגן וקוסטקו, וקרא להן ״מוערכות יתר״, לפי wallstengine ב-{{time:burry}}.",
+        "en": "Cyber Monday online spending hit a record $15.6 billion, up 9.5% year over year, with the five-day Cyber Week reaching $48.6 billion, per Adobe Analytics via DeItaone at {{time:cm}}. Ford will end carmaking at its Cologne plant in Germany in 2028, per FirstSquawk at {{time:ford}}. Amazon proposes a $13 billion convertible senior notes offering, per FirstSquawk at {{time:amzn}}. Michael Burry said he is shorting Apple, Coca-Cola, JPMorgan and Costco, calling them overvalued, per wallstengine at {{time:burry}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:cm}}",
+        "url": "https://x.com/DeItaone/status/2127742108177948842"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ford}}",
+          "url": "https://x.com/FirstSquawk/status/2127702758627422353"
+        },
+        {
+          "name": "@FirstSquawk · {{time:amzn}}",
+          "url": "https://x.com/FirstSquawk/status/2127735024749576687"
+        },
+        {
+          "name": "@wallstengine · {{time:burry}}",
+          "url": "https://x.com/wallstengine/status/2127774311402611004"
+        }
+      ],
+      "timeRefs": {
+        "cm": {
+          "at": "2026-12-01T12:30:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ford": {
+          "at": "2026-12-01T09:54:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "amzn": {
+          "at": "2026-12-01T12:02:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "burry": {
+          "at": "2026-12-01T14:38:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
