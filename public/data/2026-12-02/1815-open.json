@@ -1,0 +1,731 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 26,
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T18:15:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1815-open",
+  "editorialLead": {
+    "he": "וול סטריט נפרדת מוורן באפט; פתיחה מעורבת בצל ההדים מהעדות של הואנג ודיווחים על טסלה-אינטל",
+    "en": "Wall Street bids farewell to Warren Buffett; a mixed open amid the fallout from Huang's testimony and Tesla-Intel reports"
+  },
+  "topSummary": {
+    "he": "וורן באפט נפטר בגיל 96. המסחר נפתח מעורב: הנאסד״ק ירד 0.40% והדאו עלה 0.23%, לפי הדפסה לא רשמית; NVIDIA ירדה בפרימרקט אחרי שח״כ מיקס מסר שהואנג הודה בהסטת שבבים לסין.",
+    "en": "Warren Buffett has died at 96. Trading opened mixed: the Nasdaq fell 0.40% and the Dow rose 0.23%, per an unofficial print; NVIDIA fell premarket after Rep. Meeks said Huang acknowledged chip diversion to China."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "INTC",
+    "TSLA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "buffett-obit",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "אבל · וורן באפט 1929-2026",
+        "en": "Mourning · Warren Buffett 1929-2026"
+      },
+      "headline": {
+        "he": "וורן באפט, ״הנביא מאומהה״, נפטר בגיל 96; הבורסה בתל אביב, אפל ומשקיעים בעולם נפרדים ממנו",
+        "en": "Warren Buffett, the \"Oracle of Omaha,\" has died at 96; the Tel Aviv Stock Exchange, Apple and investors worldwide pay tribute"
+      },
+      "summary": {
+        "he": "וורן באפט נפטר בגיל 96, לפי כלכליסט ב-{{time:obit}}. הבורסה לניירות ערך בתל אביב נפרדה ממנו: ״האיש שחשב תמיד לטווח ארוך, ייזכר לנצח״, לפי TASE_IL ב-{{time:tase}}. אפל החליפה את דף הבית שלה במחווה לבאפט, לפי wallstengine ב-{{time:apple}}. ביל אקרמן אמר: ״אני בערך התאמנתי על וורן באפט, כמו שמודלי שפה מתאמנים על האינטרנט״, לפי wallstengine ב-{{time:ackman}}.",
+        "en": "Warren Buffett has died at 96, per Calcalist at {{time:obit}}. The Tel Aviv Stock Exchange paid tribute: \"The man who always thought long term will be remembered forever,\" per TASE_IL at {{time:tase}}. Apple replaced its homepage with a tribute to Buffett, per wallstengine at {{time:apple}}. Bill Ackman said: \"I sort of trained on Warren Buffett, the way LLMs train on the internet,\" per wallstengine at {{time:ackman}}."
+      },
+      "source": {
+        "name": "@calcalist · {{time:obit}}",
+        "url": "https://x.com/calcalist/status/2127994921701326882"
+      },
+      "secondarySources": [
+        {
+          "name": "@TASE_IL · {{time:tase}}",
+          "url": "https://x.com/TASE_IL/status/2128022270778155516"
+        },
+        {
+          "name": "@wallstengine · {{time:apple}}",
+          "url": "https://x.com/wallstengine/status/2128105126762287438"
+        },
+        {
+          "name": "@wallstengine · {{time:ackman}}",
+          "url": "https://x.com/wallstengine/status/2128114434375889328"
+        },
+        {
+          "name": "@unusual_whales · {{time:ft}}",
+          "url": "https://x.com/unusual_whales/status/2128126035590078785"
+        }
+      ],
+      "timeRefs": {
+        "obit": {
+          "at": "2026-12-02T05:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tase": {
+          "at": "2026-12-02T07:03:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "apple": {
+          "at": "2026-12-02T12:32:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ackman": {
+          "at": "2026-12-02T13:09:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ft": {
+          "at": "2026-12-02T13:56:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "רוצ׳יר שרמה כתב ב-FT שהמנטרא השתנתה מ-״לעולם אל תהמר נגד אמריקה״ ל-״תהמר רק על אמריקה״: כ-80% מהזרימות העולמיות למניות הלכו לארה״ב בשנה האחרונה, כפל מהממוצע, אף שארה״ב היא רק 28% מהכלכלה העולמית, לפי unusual_whales ב-{{time:ft}}."
+        ],
+        "en": [
+          "Ruchir Sharma wrote in the FT that the mantra has shifted from \"never bet against America\" to \"bet only on America\": about 80% of global equity flows went to the US in the past year, double the norm, though the US is just 28% of the world economy, per unusual_whales at {{time:ft}}."
+        ]
+      },
+      "isLead": true
+    },
+    {
+      "id": "market-open",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "פתיחה · מעורבת",
+        "en": "Open · mixed"
+      },
+      "headline": {
+        "he": "פתיחה מעורבת: הנאסד״ק ירד 0.40%, ה-S&P 0.08%, והדאו עלה 0.23% - הדפסת FirstSquawk לא רשמית, 16:31 שעון ישראל",
+        "en": "Mixed open: Nasdaq down 0.40%, S&P down 0.08%, Dow up 0.23% - unofficial FirstSquawk print, 4:31 PM Israel time"
+      },
+      "summary": {
+        "he": "המסחר בוול סטריט נפתח מעורב: הנאסד״ק ירד 98 נקודות, 0.40%, ל-24,701.57, ה-S&P 500 ירד 0.08% ל-7,397.95, והדאו עלה 118 נקודות, 0.23%, ל-51,053.05 - לפי הדפסת FirstSquawk הלא רשמית ב-{{time:open}}. בחוזים העתידיים לפני הפתיחה הנתונים השתנו לאורך הבוקר: ב-{{time:fut1}} חוזי הנאסד״ק ירדו 0.98% והדאו עלה 0.16%, וב-{{time:fut2}} חוזי ה-S&P עלו 0.17%, הנאסד״ק ירד 0.38% והדאו עלה 0.60%.",
+        "en": "Trading on Wall Street opened mixed: the Nasdaq fell 98 points, 0.40%, to 24,701.57, the S&P 500 slipped 0.08% to 7,397.95, and the Dow rose 118 points, 0.23%, to 51,053.05 - per FirstSquawk's unofficial print at {{time:open}}. Futures moved around through the morning: at {{time:fut1}} Nasdaq futures were down 0.98% and Dow futures up 0.16%, and at {{time:fut2}} S&P futures were up 0.17%, Nasdaq down 0.38% and Dow up 0.60%."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:open}}",
+        "url": "https://x.com/FirstSquawk/status/2128134990693347752"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:fut1}}",
+          "url": "https://x.com/FirstSquawk/status/2128053245147042014"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fut2}}",
+          "url": "https://x.com/FirstSquawk/status/2128119723653206190"
+        },
+        {
+          "name": "@FirstSquawk · {{time:nvda}}",
+          "url": "https://x.com/FirstSquawk/status/2128053305201000818"
+        }
+      ],
+      "timeRefs": {
+        "open": {
+          "at": "2026-12-02T14:31:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fut1": {
+          "at": "2026-12-02T09:06:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fut2": {
+          "at": "2026-12-02T13:30:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvda": {
+          "at": "2026-12-02T09:06:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מניית NVIDIA ירדה 2.1% במסחר המוקדם אחרי שלושה ימי עליות, לפי FirstSquawk ב-{{time:nvda}}."
+        ],
+        "en": [
+          "NVIDIA stock fell 2.1% premarket after three straight sessions of gains, per FirstSquawk at {{time:nvda}}."
+        ]
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "macro-adp-fed",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "מאקרו · ADP וציפיות הריבית",
+        "en": "Macro · ADP and rate expectations"
+      },
+      "headline": {
+        "he": "ADP: 76 אלף משרות בנובמבר, מתחת לתחזית; כל 93 הכלכלנים בסקר צופים העלאת ריבית ב-9 בדצמבר",
+        "en": "ADP: 76,000 jobs in November, below forecast; all 93 economists polled expect a rate hike on December 9"
+      },
+      "summary": {
+        "he": "סקטור התעסוקה הפרטי בארה״ב הוסיף 76 אלף משרות בנובמבר, מתחת לתחזית של 80 אלף; הנתון הקודם תוקן כלפי מטה ל-67 אלף, לפי LiveSquawk ב-{{time:adp}}. שכר הבסיס עלה 3.3% שנתי, לפי wallstengine ב-{{time:adp2}}. בסקר כלכלנים, כל 93 המשיבים צופים שהפד יעלה את הריבית ב-9 בדצמבר לטווח של 4.00%-4.25%, ו-52 מהם צופים שהריבית תגיע לשיא של 4.25%-4.50% במסלול הנוכחי, לפי FirstSquawk ב-{{time:fed}} וב-{{time:fed2}}.",
+        "en": "The US private sector added 76,000 jobs in November, below the 80,000 estimate; the prior reading was revised down to 67,000, per LiveSquawk at {{time:adp}}. Base pay rose 3.3% year over year, per wallstengine at {{time:adp2}}. In an economists poll, all 93 respondents expect the Fed to hike on December 9 to a 4.00%-4.25% range, and 52 of them see the rate peaking at 4.25%-4.50% in the current campaign, per FirstSquawk at {{time:fed}} and {{time:fed2}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:adp}}",
+        "url": "https://x.com/LiveSquawk/status/2128115833821880726"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:adp2}}",
+          "url": "https://x.com/wallstengine/status/2128116781038584152"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fed}}",
+          "url": "https://x.com/FirstSquawk/status/2128102607210283108"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fed2}}",
+          "url": "https://x.com/FirstSquawk/status/2128102623865934276"
+        },
+        {
+          "name": "@DeItaone · {{time:yields}}",
+          "url": "https://x.com/DeItaone/status/2128116966183326134"
+        }
+      ],
+      "timeRefs": {
+        "adp": {
+          "at": "2026-12-02T13:15:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "adp2": {
+          "at": "2026-12-02T13:19:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fed": {
+          "at": "2026-12-02T12:22:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fed2": {
+          "at": "2026-12-02T12:22:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yields": {
+          "at": "2026-12-02T13:19:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "אחרי הנתונים: תשואת השנתיים 4.843%, תשואת ה-10 שנים 5.046%, והעקום שטח, לפי DeItaone ב-{{time:yields}}."
+        ],
+        "en": [
+          "After the data: the 2-year yield at 4.843%, the 10-year at 5.046%, with the curve flattening, per DeItaone at {{time:yields}}."
+        ]
+      }
+    },
+    {
+      "id": "gold-silver",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "מתכות · זהב וכסף מזנקים",
+        "en": "Metals · gold and silver jump"
+      },
+      "headline": {
+        "he": "הזהב עלה כמעט 2% ל-3,676 דולר; הכסף זינק 4% והושלם ראלי של 18% מהשפל של 25 בנובמבר",
+        "en": "Gold rose nearly 2% to $3,676; silver jumped 4%, completing an 18% rally off its November 25 low"
+      },
+      "summary": {
+        "he": "מחיר הזהב עלה כמעט 1% ל-3,640 דולר לאונקיה אחרי נתון ה-ADP, לפי DeItaone ב-{{time:gold}} ו-FirstSquawk ב-{{time:gold2}}, ובהמשך התחזק לעלייה של כמעט 2%, 3,676 דולר, לפי FirstSquawk ב-{{time:gold3}}. הכסף זינק 4% והשלים עלייה של 18% מהשפל של 25 בנובמבר, כשהזהב מתקרב ל-3,700 דולר, לפי KobeissiLetter ב-{{time:silver}}.",
+        "en": "Spot gold rose nearly 1% to $3,640 an ounce after the ADP data, per DeItaone at {{time:gold}} and FirstSquawk at {{time:gold2}}, and later extended to nearly +2% at $3,676, per FirstSquawk at {{time:gold3}}. Silver jumped 4%, completing an 18% rally from its November 25 low, with gold nearing $3,700, per KobeissiLetter at {{time:silver}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:gold}}",
+        "url": "https://x.com/DeItaone/status/2128108679669170609"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:gold2}}",
+          "url": "https://x.com/FirstSquawk/status/2128117384427053405"
+        },
+        {
+          "name": "@FirstSquawk · {{time:gold3}}",
+          "url": "https://x.com/FirstSquawk/status/2128123813443616958"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:silver}}",
+          "url": "https://x.com/KobeissiLetter/status/2128125336286347715"
+        },
+        {
+          "name": "@unusual_whales · {{time:gs}}",
+          "url": "https://x.com/unusual_whales/status/2128131320547332424"
+        }
+      ],
+      "timeRefs": {
+        "gold": {
+          "at": "2026-12-02T12:47:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold2": {
+          "at": "2026-12-02T13:21:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold3": {
+          "at": "2026-12-02T13:47:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "silver": {
+          "at": "2026-12-02T13:53:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gs": {
+          "at": "2026-12-02T14:17:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "גולדמן זאקס צופה שהזהב יחזור לשיאים מעל 5,600 דולר עד סוף 2028, עם שתי העלאות ריבית נוספות בדצמבר ובמרץ לפני ארבע הורדות בין נובמבר 2027 לספטמבר 2028; היעד לסוף 2027: 4,650 דולר, לפי unusual_whales ב-{{time:gs}}."
+        ],
+        "en": [
+          "Goldman Sachs sees gold back at record highs above $5,600 by end-2028, with two more hikes in December and March before four cuts between November 2027 and September 2028; its end-2027 target is $4,650, per unusual_whales at {{time:gs}}."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-hearing",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "NVIDIA · הדיווחים מהשימוע",
+        "en": "NVIDIA · hearing fallout"
+      },
+      "headline": {
+        "he": "ח״כ מיקס: הואנג הודה תחת שבועה ששבבי AI של NVIDIA הוסטו לסין, אך לא ידע על הסטה הקשורה ל-Megaspeed",
+        "en": "Rep. Meeks: Huang acknowledged under oath that NVIDIA AI chips were diverted to China, but knew of no Megaspeed-linked diversion"
+      },
+      "summary": {
+        "he": "חבר הקונגרס גרגורי מיקס מסר שהואנג הודה תחת שבועה שחלק משבבי ה-AI של החברה הוסטו לסין, אך לא היה מודע להסטות הקשורות ספציפית ל-Megaspeed, לפי DeItaone ב-{{time:meeks}} ו-wallstengine ב-{{time:meeks2}}; לפי DeItaone, זו היפוך מדבריו הקודמים של הואנג. מיקס גם מסר שהואנג לא תבע חסינות מנהלית ולא סירב לענות בשם החוקה, שהדיונים הבאים יהיו פומביים, ושהוועדה תשווה בין עדותו של הואנג לעדות היועץ המשפטי טים טטר, לפי wallstengine ב-{{time:priv}} ו-FirstSquawk ב-{{time:public}} וב-{{time:compare}}. טטר הגיע היום לראיון סגור בקפיטול, לפי wallstengine ב-{{time:teter}}.",
+        "en": "Representative Gregory Meeks said Huang acknowledged under oath that some of the company's AI chips had been diverted to China, but was unaware of any diversions specifically involving Megaspeed, per DeItaone at {{time:meeks}} and wallstengine at {{time:meeks2}}; per DeItaone, this marks a reversal from Huang's earlier statements. Meeks also said Huang did not invoke executive privilege or plead the Fifth, that the next hearings will be public, and that the committee will compare Huang's testimony with that of general counsel Tim Teter, per wallstengine at {{time:priv}} and FirstSquawk at {{time:public}} and {{time:compare}}. Teter arrived on Capitol Hill today for a closed-door interview, per wallstengine at {{time:teter}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:meeks}}",
+        "url": "https://x.com/DeItaone/status/2128006113496838473"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:meeks2}}",
+          "url": "https://x.com/wallstengine/status/2128031786265698553"
+        },
+        {
+          "name": "@wallstengine · {{time:priv}}",
+          "url": "https://x.com/wallstengine/status/2128080059156385965"
+        },
+        {
+          "name": "@FirstSquawk · {{time:public}}",
+          "url": "https://x.com/FirstSquawk/status/2128134359471591661"
+        },
+        {
+          "name": "@FirstSquawk · {{time:compare}}",
+          "url": "https://x.com/FirstSquawk/status/2128134376445931570"
+        },
+        {
+          "name": "@wallstengine · {{time:teter}}",
+          "url": "https://x.com/wallstengine/status/2128122527918727547"
+        },
+        {
+          "name": "@DeItaone · {{time:mool}}",
+          "url": "https://x.com/DeItaone/status/2128124923944350069"
+        },
+        {
+          "name": "@DeItaone · {{time:mool2}}",
+          "url": "https://x.com/DeItaone/status/2128127012686729530"
+        },
+        {
+          "name": "@unusual_whales · {{time:cnn}}",
+          "url": "https://x.com/unusual_whales/status/2127995454550053088"
+        }
+      ],
+      "timeRefs": {
+        "meeks": {
+          "at": "2026-12-02T05:59:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "meeks2": {
+          "at": "2026-12-02T07:41:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "priv": {
+          "at": "2026-12-02T10:53:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "public": {
+          "at": "2026-12-02T14:29:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "compare": {
+          "at": "2026-12-02T14:29:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "teter": {
+          "at": "2026-12-02T13:42:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mool": {
+          "at": "2026-12-02T13:51:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mool2": {
+          "at": "2026-12-02T13:59:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cnn": {
+          "at": "2026-12-02T05:17:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "ח״כ מולנאר: הואנג ענה פעמים רבות ״אני לא יודע״, אמר שלא הייתה לו יכולת לדעת לאן השבבים מגיעים, ואימץ את רעיון בקרות היצוא; לדברי מולנאר, דירקטוריון NVIDIA יצטרך להחליט מי ינהיג את החברה, לפי DeItaone ב-{{time:mool}} וב-{{time:mool2}}.",
+          "CNN דיווחה שהואנג העיד שהבית הלבן ביקש תרומה של 25 מיליון דולר מ-NVIDIA לפרויקט האולם בבית הלבן, בזמן שהממשל בחן את מדיניות יצוא השבבים, לפי unusual_whales ב-{{time:cnn}}. זהו דיווח יחיד של CNN."
+        ],
+        "en": [
+          "Rep. Moolenaar: Huang frequently answered \"I don't know,\" said he had no visibility into where the chips end up, and embraced the idea of export controls; per Moolenaar, NVIDIA's board will have to decide who should lead the company, per DeItaone at {{time:mool}} and {{time:mool2}}.",
+          "CNN reported that Huang testified the White House solicited a $25 million donation from NVIDIA for a White House ballroom project while the administration was reviewing AI chip export policies, per unusual_whales at {{time:cnn}}. This is a single CNN report."
+        ]
+      }
+    },
+    {
+      "id": "tesla-intel-terafab",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "שבבים · טסלה, אינטל ו-Terafab",
+        "en": "Chips · Tesla, Intel and Terafab"
+      },
+      "headline": {
+        "he": "דיווחים: טסלה בשיחות עם אינטל על ייצור שבבי AI; פרויקט Terafab של מאסק נתקל בעיכובים - אינטל ירדה 4.3%",
+        "en": "Reports: Tesla in talks with Intel on AI chip manufacturing; Musk's Terafab project hits delays - Intel fell 4.3%"
+      },
+      "summary": {
+        "he": "טסלה ערכה שיחות עם אינטל על ייצור שבבי ה-AI המותאמים שלה במפעלי השבבים של אינטל, לפי The Information דרך DeItaone ב-{{time:info}} ו-FirstSquawk ב-{{time:info2}}, וגם לפי בלומברג דרך StockMKTNewz ב-{{time:bloom}}; לפי unusual_whales ב-{{time:uw}}, השיחות בשלב מוקדם ואין עסקה, והן תוכנית גיבוי לפרויקט Terafab של מאסק שנתקל בעיכובים. מניית אינטל ירדה 4.3%, לפי DeItaone ב-{{time:intc}}.",
+        "en": "Tesla has held talks with Intel about manufacturing its custom AI chips using Intel's foundry services, per The Information via DeItaone at {{time:info}} and FirstSquawk at {{time:info2}}, and per Bloomberg via StockMKTNewz at {{time:bloom}}; per unusual_whales at {{time:uw}}, the talks are early with no deal reached, serving as contingency planning as Musk's Terafab chip project faces delays. Intel stock fell 4.3%, per DeItaone at {{time:intc}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:info}}",
+        "url": "https://x.com/DeItaone/status/2128127802125762899"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:info2}}",
+          "url": "https://x.com/FirstSquawk/status/2128129083586551847"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:bloom}}",
+          "url": "https://x.com/StockMKTNewz/status/2128128380990267824"
+        },
+        {
+          "name": "@unusual_whales · {{time:uw}}",
+          "url": "https://x.com/unusual_whales/status/2128136857548427553"
+        },
+        {
+          "name": "@DeItaone · {{time:intc}}",
+          "url": "https://x.com/DeItaone/status/2128138655193546798"
+        },
+        {
+          "name": "@DeItaone · {{time:asml}}",
+          "url": "https://x.com/DeItaone/status/2128131062551433251"
+        },
+        {
+          "name": "@wallstengine · {{time:asml2}}",
+          "url": "https://x.com/wallstengine/status/2128131749788148139"
+        },
+        {
+          "name": "@wallstengine · {{time:cfo}}",
+          "url": "https://x.com/wallstengine/status/2128047245778129130"
+        }
+      ],
+      "timeRefs": {
+        "info": {
+          "at": "2026-12-02T14:03:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "info2": {
+          "at": "2026-12-02T14:08:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bloom": {
+          "at": "2026-12-02T14:05:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "uw": {
+          "at": "2026-12-02T14:39:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "intc": {
+          "at": "2026-12-02T14:46:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "asml": {
+          "at": "2026-12-02T14:15:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "asml2": {
+          "at": "2026-12-02T14:18:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cfo": {
+          "at": "2026-12-02T08:42:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "Terafab, פרויקט השבבים של מאסק, הזמין לפחות אחת ממכונות הליתוגרפיה המתקדמות של ASML אך האספקה נדחתה לתחילת 2027, והעריך מול ASML צורך ב-100 מכונות EUV בין 2027 ל-2030 במחיר של עד 400 מיליון דולר כל אחת - תוכניות ש-ASML רואה כשאפתניות מדי, לפי The Information דרך DeItaone ב-{{time:asml}} ו-wallstengine ב-{{time:asml2}}.",
+          "מנכ״לית הכספים של אינטל: עסקי הסיליקון המותאם גדלו מקצב של 200 מיליון דולר כשליפ-בו טאן הגיע ליותר מ-5 מיליארד דולר היום; לאינטל יש מעל 50 מיליארד דולר במזומן והיא לא זקוקה לגיוס מניות, לפי wallstengine ב-{{time:cfo}}."
+        ],
+        "en": [
+          "Terafab, Musk's chip project, ordered at least one of ASML's most advanced lithography machines but delivery slipped to early 2027, and told ASML it could need 100 EUV machines between 2027 and 2030 at up to $400 million each - plans ASML views as too ambitious, per The Information via DeItaone at {{time:asml}} and wallstengine at {{time:asml2}}.",
+          "Intel's CFO: the custom silicon business has grown from a $200 million run rate when Lip-Bu Tan arrived to more than $5 billion today; Intel has over $50 billion in cash and does not need an equity raise, per wallstengine at {{time:cfo}}."
+        ]
+      }
+    },
+    {
+      "id": "iran-hormuz",
+      "section": "geopolitics",
+      "priority": 7,
+      "kicker": {
+        "he": "איראן · הורמוז",
+        "en": "Iran · Hormuz"
+      },
+      "headline": {
+        "he": "משמרות המהפכה טוענים ששני טנקרים פגעו במוקשים מזרחית להורמוז; רמטכ״ל איראן מאיים על תשתיות באזור - דיווחי גופים איראניים",
+        "en": "Revolutionary Guards claim two tankers hit mines east of Hormuz; Iran's armed forces chief threatens regional infrastructure - Iranian outlets' reports"
+      },
+      "summary": {
+        "he": "משמרות המהפכה טענו ששני טנקרים פגעו במוקשים מזרחית למיצרי הורמוז וצפונית לח׳סאב שבעומאן, לפי תקשורת ממלכתית איראנית דרך FirstSquawk ב-{{time:irgc}}. רמטכ״ל איראן עבדולאי אמר שאם יפגעו במתקני הזיקוק של איראן, טהרן תשיב בתקיפת תשתיות אזוריות באופן שיהפוך את סגירת מיצרי הורמוז למיותרת, לפי סוכנות YJC דרך DeItaone ב-{{time:yjc}} ו-FirstSquawk ב-{{time:yjc2}}.",
+        "en": "The Revolutionary Guards claimed two tankers struck mines east of the Strait of Hormuz and north of Oman's Khasab, per Iranian state media via FirstSquawk at {{time:irgc}}. Iran's armed forces chief of staff Abdollahi said that if Iran's refineries are hit, Tehran will retaliate against regional infrastructure in a way that would make closing the Strait of Hormuz redundant, per the YJC agency via DeItaone at {{time:yjc}} and FirstSquawk at {{time:yjc2}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:irgc}}",
+        "url": "https://x.com/FirstSquawk/status/2128017865190322578"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:yjc}}",
+          "url": "https://x.com/DeItaone/status/2128090407158378937"
+        },
+        {
+          "name": "@FirstSquawk · {{time:yjc2}}",
+          "url": "https://x.com/FirstSquawk/status/2128090648985366578"
+        },
+        {
+          "name": "@FirstSquawk · {{time:rubio}}",
+          "url": "https://x.com/FirstSquawk/status/2128076417565098338"
+        }
+      ],
+      "timeRefs": {
+        "irgc": {
+          "at": "2026-12-02T06:46:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yjc": {
+          "at": "2026-12-02T11:34:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yjc2": {
+          "at": "2026-12-02T11:35:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rubio": {
+          "at": "2026-12-02T10:38:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מזכיר המדינה רוביו אמר שלארה״ב נשמרת הזכות לטפל בכל איום מיידי על כוחותיה באזור, לפי FirstSquawk ב-{{time:rubio}}."
+        ],
+        "en": [
+          "Secretary of State Rubio said the US retains the right to address any imminent threats to its forces in the region, per FirstSquawk at {{time:rubio}}."
+        ]
+      }
+    },
+    {
+      "id": "israel-arrow4",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · ניסוי חץ 4",
+        "en": "Israel · Arrow 4 test"
+      },
+      "headline": {
+        "he": "ישראל ביצעה ניסוי טיסה ראשון בטיל היירוט חץ 4",
+        "en": "Israel carried out the first flight test of the Arrow 4 interceptor"
+      },
+      "summary": {
+        "he": "משרד הביטחון והתעשייה האווירית חשפו הבוקר שנערך לאחרונה הניסוי הראשון במשגר החדש של מערכת חץ 4, לפי כלכליסט ב-{{time:cal}}; FirstSquawk מסר ב-{{time:fs}} שזהו ניסוי הטיסה הראשון של טיל ההגנה חץ 4.",
+        "en": "The Ministry of Defense and Israel Aerospace Industries revealed this morning that the first test of the new Arrow 4 interceptor was recently conducted, per Calcalist at {{time:cal}}; FirstSquawk reported at {{time:fs}} that this was the first flight test of the Arrow 4 missile defense system."
+      },
+      "source": {
+        "name": "@calcalist · {{time:cal}}",
+        "url": "https://x.com/calcalist/status/2128061009898491954"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:fs}}",
+          "url": "https://x.com/FirstSquawk/status/2128048195699871744"
+        }
+      ],
+      "timeRefs": {
+        "cal": {
+          "at": "2026-12-02T09:37:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fs": {
+          "at": "2026-12-02T08:46:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "sanders-ai",
+      "section": "tech",
+      "priority": 9,
+      "kicker": {
+        "he": "וושינגטון · סנדרס על AI",
+        "en": "Washington · Sanders on AI"
+      },
+      "headline": {
+        "he": "Axios: הסנטור סנדרס יכריז היום בסנאט על AI כחירום לאומי ויקרא להשהיית AI מתקדם",
+        "en": "Axios: Senator Sanders will declare AI a national emergency on the Senate floor today and call for a pause on advanced AI"
+      },
+      "summary": {
+        "he": "הסנטור ברני סנדרס יכריז היום בנואם בסנאט על בינה מלאכותית כעל חירום לאומי, ויקרא להשהיה מיידית של AI מתקדם, לאיסור קבוע על סופר-אינטליגנציה ולהקמת משרד ממשלתי ייעודי ל-AI, כך דיווחה Axios לפי unusual_whales ב-{{time:axios}}.",
+        "en": "Senator Bernie Sanders will declare AI a national emergency on the Senate floor today, calling for an immediate pause on advanced AI, a permanent ban on superintelligence and a new cabinet-level Department of AI, Axios reported per unusual_whales at {{time:axios}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:axios}}",
+        "url": "https://x.com/unusual_whales/status/2128132848255422468"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "axios": {
+          "at": "2026-12-02T14:23:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "movers-earnings",
+      "section": "markets",
+      "priority": 10,
+      "kicker": {
+        "he": "מניות · Marvell, Credo, Signet",
+        "en": "Stocks · Marvell, Credo, Signet"
+      },
+      "headline": {
+        "he": "Marvell ו-Credo ירדו גם אחרי דוחות חזקים; מנכ״ל Marvell: אין עוד שוק למתגי UALink ייעודיים; Signet צללה 10%",
+        "en": "Marvell and Credo fell despite earnings beats; Marvell CEO: no longer a market for dedicated UALink switches; Signet sank 10%"
+      },
+      "summary": {
+        "he": "מניות Marvell ו-Credo ירדו גם אחרי דוחות שגברו על התחזיות, לפי unusual_whales ב-{{time:down}}. מנכ״ל Marvell, מאט מרפי, אמר שלקוחות ה-AI המובילים של החברה עברו באופן מחייב ל-Ethernet לרשתות scale-up: ״אנחנו מאמינים שאין עוד שוק למתגי UALink ייעודיים... כמו שאומרים בעסקי הרשתות, Ethernet תמיד מנצח״, לפי wallstengine ב-{{time:ualink}}. Signet Jewelers צללה 10% אחרי שקיצצה את תחזית המכירות השנתית והזהירה מפולמוס בביקוש לטבעות אירוסין בעקבות קפיצת ריבית המשכנתאות ברבעון השלישי, לפי wallstengine ב-{{time:sig}}.",
+        "en": "Marvell and Credo shares fell even after both beat earnings estimates, per unusual_whales at {{time:down}}. Marvell CEO Matt Murphy said the company's leading AI customers have decisively shifted to Ethernet for scale-up networking: \"We believe there is no longer a market for dedicated UALink switches... as they say in the networking business, Ethernet always wins,\" per wallstengine at {{time:ualink}}. Signet Jewelers sank 10% after cutting its full-year same-store sales forecast and warning of a bridal slowdown following the Q3 spike in mortgage rates, per wallstengine at {{time:sig}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:down}}",
+        "url": "https://x.com/unusual_whales/status/2128135162894639567"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:ualink}}",
+          "url": "https://x.com/wallstengine/status/2128089787651535180"
+        },
+        {
+          "name": "@wallstengine · {{time:sig}}",
+          "url": "https://x.com/wallstengine/status/2128022462025928808"
+        }
+      ],
+      "timeRefs": {
+        "down": {
+          "at": "2026-12-02T14:32:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ualink": {
+          "at": "2026-12-02T11:31:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sig": {
+          "at": "2026-12-02T07:04:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
