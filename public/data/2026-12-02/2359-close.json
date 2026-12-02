@@ -1,0 +1,657 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 27,
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "סגירה מעורבת: הדאו שביעי ברציפות ביום, NVIDIA ירדה בצל דיווחי The Information ו-MS NOW, ודוחות Salesforce ו-Snowflake אחרי הסגירה",
+    "en": "Mixed close: the Dow up a seventh straight day, NVIDIA lower amid The Information and MS NOW reports, and Salesforce and Snowflake earnings after the bell"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה ב-2 בדצמבר מעורב: הדאו עלה 0.63% ביום שביעי ברציפות והנאסד״ק ירד 0.45%, לפי נתוני CNBC. NVIDIA ירדה 2.6% על רקע דיווח שהזמנות סיניות לשבבים חוקיים חצו 10 מיליון יחידות.",
+    "en": "Wall Street closed mixed on December 2: the Dow rose 0.63% for a seventh straight day and the Nasdaq fell 0.45%, per CNBC data. NVIDIA fell 2.6% on a report that Chinese orders for a legal chip topped 10 million units."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "CRM",
+    "SNOW"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "close-mixed",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה מעורבת",
+        "en": "Wall Street · mixed close"
+      },
+      "headline": {
+        "he": "סגירה מעורבת: הדאו עלה 0.63% ביום שביעי ברציפות, הנאסד״ק ירד 0.45% וה-S&P 0.04% - נתוני CNBC, ספק מידע ולא בורסה",
+        "en": "Mixed close: Dow up 0.63% for a seventh straight day, Nasdaq down 0.45%, S&P down 0.04% - CNBC data, a vendor not an exchange"
+      },
+      "summary": {
+        "he": "וול סטריט סגרה ב-2 בדצמבר מעורב, בלי כיוון ברור. לפי נתוני CNBC אחרי הסגירה, הדאו עלה 0.63% ל-51,257.32, הנאסד״ק ירד 0.45% ל-24,689.01, ה-S&P 500 ירד 0.04% ל-7,401.26, והנאסד״ק 100 ירד 0.57% ל-27,367.56. CNBC הוא ספק מידע ולא בורסה. ההדפסות הלא רשמיות של FirstSquawk ב-{{time:unofficial}} היו שונות במעט: דאו 51,292.57, נאסד״ק 24,694.55, S&P 7,403.96. הדאו השלים שבעה ימי עליות ברציפות, לפי KobeissiLetter ב-{{time:dow7}}. ה-VIX נסגר על 18.38, ירידה של 4.57%.",
+        "en": "Wall Street closed mixed on December 2 with no clear direction. Per CNBC after-bell data, the Dow rose 0.63% to 51,257.32, the Nasdaq fell 0.45% to 24,689.01, the S&P 500 slipped 0.04% to 7,401.26, and the Nasdaq 100 fell 0.57% to 27,367.56. CNBC is a data vendor, not an exchange. FirstSquawk's unofficial prints at {{time:unofficial}} differed slightly: Dow 51,292.57, Nasdaq 24,694.55, S&P 7,403.96. The Dow completed seven straight days of gains, per KobeissiLetter at {{time:dow7}}. The VIX closed at 18.38, down 4.57%."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:unofficial}}",
+        "url": "https://x.com/FirstSquawk/status/2128236325451202607"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:dow7}}",
+          "url": "https://x.com/KobeissiLetter/status/2128234480670544267"
+        }
+      ],
+      "timeRefs": {
+        "unofficial": {
+          "at": "2026-12-02T21:14:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow7": {
+          "at": "2026-12-02T21:06:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^DJI",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-congress",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · הלחץ נמשך",
+        "en": "NVIDIA · pressure continues"
+      },
+      "headline": {
+        "he": "NVIDIA ירדה 2.6%; רוביו הבטיח ״אחריות״ אם שבבים הגיעו לסין, והתביעה הכללית: DOJ לא חוקר את NVIDIA עצמה",
+        "en": "NVIDIA fell 2.6%; Rubio vowed \"accountability\" if chips reached China, while the AG says DOJ is not investigating NVIDIA itself"
+      },
+      "summary": {
+        "he": "מניית NVIDIA ירדה כ-2.6% במהלך היום, ובשלב מסוים הרחיבה את הירידה ל-3.8%, לפי unusual_whales ב-{{time:down}} ו-DeItaone ב-{{time:down2}}. מזכיר המדינה רוביו הבטיח ״אחריות״ אם יתברר ששבבי NVIDIA הגיעו לסין, לפי NBC דרך LiveSquawk ב-{{time:rubio}} ו-FirstSquawk ב-{{time:rubio2}}. התביע הכללי בלנץ׳ אמר שה-DOJ לא חוקר את NVIDIA עצמה, כינה אותה ״אזרח תאגידי טוב״ וציין שיש כמה חקירות על מכירות שבבים לא חוקיות, לפי FirstSquawk ב-{{time:blanche}} וב-{{time:blanche2}}. ה-DOJ שלח ל-NVIDIA צו זימון כעדה בחקירות הפליליות להברחת שבבים לסין, לפי בלומברג דרך unusual_whales ב-{{time:doj}}; מקור אמר לרויטרס שהחברה אינה המוקד.",
+        "en": "NVIDIA stock fell about 2.6% during the day, at one point extending losses to 3.8%, per unusual_whales at {{time:down}} and DeItaone at {{time:down2}}. Secretary of State Rubio vowed 'accountability' if NVIDIA chips reached China, per NBC via LiveSquawk at {{time:rubio}} and FirstSquawk at {{time:rubio2}}. Attorney General Blanche said the DOJ is not investigating NVIDIA itself, called it a 'good corporate citizen,' and noted multiple probes into illegal chip sales, per FirstSquawk at {{time:blanche}} and {{time:blanche2}}. The DOJ subpoenaed NVIDIA as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg via unusual_whales at {{time:doj}}; a source told Reuters the company is not the focus."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:down}}",
+        "url": "https://x.com/unusual_whales/status/2128214697925284323"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:down2}}",
+          "url": "https://x.com/DeItaone/status/2128150743446417489"
+        },
+        {
+          "name": "@LiveSquawk · {{time:rubio}}",
+          "url": "https://x.com/LiveSquawk/status/2128198067794911411"
+        },
+        {
+          "name": "@FirstSquawk · {{time:rubio2}}",
+          "url": "https://x.com/FirstSquawk/status/2128202272534597990"
+        },
+        {
+          "name": "@FirstSquawk · {{time:blanche}}",
+          "url": "https://x.com/FirstSquawk/status/2128202228028809476"
+        },
+        {
+          "name": "@FirstSquawk · {{time:blanche2}}",
+          "url": "https://x.com/FirstSquawk/status/2128215041325629757"
+        },
+        {
+          "name": "@unusual_whales · {{time:doj}}",
+          "url": "https://x.com/unusual_whales/status/2128186453977096616"
+        },
+        {
+          "name": "@unusual_whales · {{time:warren}}",
+          "url": "https://x.com/unusual_whales/status/2128209628328792475"
+        },
+        {
+          "name": "@DeItaone · {{time:warren2}}",
+          "url": "https://x.com/DeItaone/status/2128241498785501694"
+        },
+        {
+          "name": "@LiveSquawk · {{time:warren3}}",
+          "url": "https://x.com/LiveSquawk/status/2128238881170497625"
+        },
+        {
+          "name": "@unusual_whales · {{time:gop}}",
+          "url": "https://x.com/unusual_whales/status/2128150698365948377"
+        }
+      ],
+      "timeRefs": {
+        "down": {
+          "at": "2026-12-02T19:48:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "down2": {
+          "at": "2026-12-02T15:34:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rubio": {
+          "at": "2026-12-02T18:42:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rubio2": {
+          "at": "2026-12-02T18:58:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "blanche": {
+          "at": "2026-12-02T18:58:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "blanche2": {
+          "at": "2026-12-02T19:49:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "doj": {
+          "at": "2026-12-02T17:56:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "warren": {
+          "at": "2026-12-02T19:28:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "warren2": {
+          "at": "2026-12-02T21:34:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "warren3": {
+          "at": "2026-12-02T21:24:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gop": {
+          "at": "2026-12-02T15:34:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הסנטורים וורן ו-וויידן שואלים אם NVIDIA שינתה את דיווחי ההכנסות שלה כדי להסתיר מכירות חשודות: החברה החלה לדווח לפי מושב הלקוח ולא כתובת חיוב, וסינגפור נעלמה מהפילוח; ה-SEC בוחן את הנהלים, לפי unusual_whales ב-{{time:warren}}, בלומברג דרך DeItaone ב-{{time:warren2}} ו-LiveSquawk ב-{{time:warren3}}.",
+          "לפי רפובליקנים בבית הנבחרים, הואנג אמר לקונגרס שלא היה מודע לעניין של המודיעין הסיני בטכנולוגיה של NVIDIA, לאזהרות FBI פומביות ולשימוש של הצבא הסיני בשבבים, לפי unusual_whales ב-{{time:gop}}."
+        ],
+        "en": [
+          "Senators Warren and Wyden are questioning whether NVIDIA changed its revenue reporting to hide suspect chip sales: the company began reporting by customer HQ rather than billing address, erasing Singapore from the breakdown; the SEC is probing the practices, per unusual_whales at {{time:warren}}, Bloomberg via DeItaone at {{time:warren2}} and LiveSquawk at {{time:warren3}}.",
+          "Per House Republicans, Huang told Congress he was unaware of Chinese intelligence interest in NVIDIA technology, of public FBI warnings, or of the Chinese military using its chips, per unusual_whales at {{time:gop}}."
+        ]
+      }
+    },
+    {
+      "id": "rtx5500-china",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "NVIDIA · RTX PRO 5500 בסין",
+        "en": "NVIDIA · RTX PRO 5500 in China"
+      },
+      "headline": {
+        "he": "The Information: חברות סיניות הזמינו יותר מ-10 מיליון שבבי RTX PRO 5500; פרויקט שרת ייעודי של 256 שבבים בהמתנה",
+        "en": "The Information: Chinese firms ordered over 10 million RTX PRO 5500 chips; a dedicated 256-chip server project is on hold"
+      },
+      "summary": {
+        "he": "חברות סיניות, בהן ByteDance, הזמינו יותר מ-10 מיליון שבבי RTX PRO 5500 של NVIDIA אחרי שגילו שאפשר לאמן מודלים קטנים יותר על ידי חיבור שלהם יחד; השבב, שתוכנן לעמדות עבודה, חוקי למכירה לסין, כך דיווחה The Information לפי DeItaone ב-{{time:orders}} ו-wallstengine ב-{{time:orders2}}. NVIDIA פיתחה שרת ייעודי שיכיל 256 מהשבבים האלה ללקוחות סיניים, אך לאחרונה מסרה לספקים שהפרויקט מושהה, לפי The Information דרך DeItaone ב-{{time:hold}} ו-LiveSquawk ב-{{time:hold2}}.",
+        "en": "Chinese companies, including ByteDance, have ordered more than 10 million NVIDIA RTX PRO 5500 chips after finding they can train smaller AI models by linking them together; the desktop-designed chip is legal to sell to China, The Information reported per DeItaone at {{time:orders}} and wallstengine at {{time:orders2}}. NVIDIA was developing a dedicated server holding 256 of these chips for Chinese customers but recently told suppliers the project is on hold, per The Information via DeItaone at {{time:hold}} and LiveSquawk at {{time:hold2}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:orders}}",
+        "url": "https://x.com/DeItaone/status/2128165511129190753"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:orders2}}",
+          "url": "https://x.com/wallstengine/status/2128166699220561963"
+        },
+        {
+          "name": "@DeItaone · {{time:hold}}",
+          "url": "https://x.com/DeItaone/status/2128167071930278089"
+        },
+        {
+          "name": "@LiveSquawk · {{time:hold2}}",
+          "url": "https://x.com/LiveSquawk/status/2128165492313464984"
+        }
+      ],
+      "timeRefs": {
+        "orders": {
+          "at": "2026-12-02T16:32:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "orders2": {
+          "at": "2026-12-02T16:37:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hold": {
+          "at": "2026-12-02T16:39:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hold2": {
+          "at": "2026-12-02T16:32:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "huang-gtc",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · GTC וושינגטון",
+        "en": "NVIDIA · GTC Washington"
+      },
+      "headline": {
+        "he": "הואנג בהופעת הפתעה ב-GTC: ״נעדרתי כמה שבועות״; NVIDIA חשפה את Kyber Galaxy, מחשב-על למסלול עם SpaceX",
+        "en": "Huang in a surprise GTC appearance: \"I was gone for a couple of weeks\"; NVIDIA unveiled Kyber Galaxy, an orbital supercomputer with SpaceX"
+      },
+      "summary": {
+        "he": "ג׳נסן הואנג הופיע בהפתעה בכנס GTC של NVIDIA בוושינגטון, לפי Semafor דרך wallstengine ב-{{time:semafor}} ו-KobeissiLetter ב-{{time:stage}}. הוא אמר: ״נעדרתי כמה שבועות... עשיתם דברים מדהימים. יצאתם לחלל״, לפי wallstengine ב-{{time:quotes}}. הוא הוסיף של-NVIDIA יש הזדמנות לתעשת את החלל, וששותפות ממשל-תעשייה חשובה, לפי DeItaone ב-{{time:space}}. בכנס נחשף Kyber Galaxy, מחשב-על למסלול שתוכנן בשיתוף SpaceX וישוגר ב-2027, לפי wallstengine ב-{{time:kyber}}.",
+        "en": "Jensen Huang made a surprise appearance at NVIDIA's GTC conference in Washington, per Semafor via wallstengine at {{time:semafor}} and KobeissiLetter at {{time:stage}}. He said: \"I was gone for a couple of weeks... you guys did amazing things. You went to space,\" per wallstengine at {{time:quotes}}. He added that NVIDIA has an opportunity to industrialize space and that government-industry partnership matters, per DeItaone at {{time:space}}. The event unveiled Kyber Galaxy, an orbital supercomputer co-designed with SpaceX launching in 2027, per wallstengine at {{time:kyber}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:semafor}}",
+        "url": "https://x.com/wallstengine/status/2128145268000592125"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:stage}}",
+          "url": "https://x.com/KobeissiLetter/status/2128158183067877743"
+        },
+        {
+          "name": "@wallstengine · {{time:quotes}}",
+          "url": "https://x.com/wallstengine/status/2128158067766489563"
+        },
+        {
+          "name": "@DeItaone · {{time:space}}",
+          "url": "https://x.com/DeItaone/status/2128158362105782366"
+        },
+        {
+          "name": "@wallstengine · {{time:kyber}}",
+          "url": "https://x.com/wallstengine/status/2128162788166271465"
+        }
+      ],
+      "timeRefs": {
+        "semafor": {
+          "at": "2026-12-02T15:12:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "stage": {
+          "at": "2026-12-02T16:03:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "quotes": {
+          "at": "2026-12-02T16:03:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "space": {
+          "at": "2026-12-02T16:04:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kyber": {
+          "at": "2026-12-02T16:22:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "trump-huang-friday",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "NVIDIA · דיווחים סותרים על אריזונה",
+        "en": "NVIDIA · conflicting Arizona reports"
+      },
+      "headline": {
+        "he": "MS NOW: טראמפ והואנג שוקלים הופעה משותפת ביום שישי באריזונה; Semafor: אין תוכניות שהואנג יצטרף - הדיווחים סותרים",
+        "en": "MS NOW: Trump and Huang weigh a joint appearance Friday in Arizona; Semafor: no plans for Huang to join - the reports conflict"
+      },
+      "summary": {
+        "he": "MS NOW דיווח שטראמפ והואנג שוקלים הופעה משותפת ביום שישי בפיניקס, אריזונה, שם TSMC מתחילה בנייה בהרחבת מפעל השבבים שלה, לפי wallstengine ב-{{time:msnow}} ו-StockMKTNewz ב-{{time:msnow2}}; התוכניות עדיין לא סופיות ותלויות בשימוע של הואנג ביום חמישי, לפי FirstSquawk ב-{{time:msnow3}}. Semafor דיווח להפך, מגורם המכיר: אין תוכניות שהואנג יצטרף לנסיעת הנשיא, לפי wallstengine ב-{{time:sem}} ו-FirstSquawk ב-{{time:sem2}}. שני הדיווחים מוצגים זה לצד זה.",
+        "en": "MS NOW reported that Trump and Huang are weighing a joint appearance on Friday in Phoenix, Arizona, where TSMC is starting construction on its chip-plant expansion, per wallstengine at {{time:msnow}} and StockMKTNewz at {{time:msnow2}}; the plans are not final and depend on Huang's Thursday hearing, per FirstSquawk at {{time:msnow3}}. Semafor reported the opposite, citing a person familiar: there are no plans for Huang to join the president's trip, per wallstengine at {{time:sem}} and FirstSquawk at {{time:sem2}}. Both reports are presented side by side."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:msnow}}",
+        "url": "https://x.com/wallstengine/status/2128186207393997131"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:msnow2}}",
+          "url": "https://x.com/StockMKTNewz/status/2128186272347001096"
+        },
+        {
+          "name": "@FirstSquawk · {{time:msnow3}}",
+          "url": "https://x.com/FirstSquawk/status/2128188505901920642"
+        },
+        {
+          "name": "@wallstengine · {{time:sem}}",
+          "url": "https://x.com/wallstengine/status/2128213554335740081"
+        },
+        {
+          "name": "@FirstSquawk · {{time:sem2}}",
+          "url": "https://x.com/FirstSquawk/status/2128216889558266004"
+        },
+        {
+          "name": "@DeItaone · {{time:lut}}",
+          "url": "https://x.com/DeItaone/status/2128204349507588187"
+        },
+        {
+          "name": "@DeItaone · {{time:lut2}}",
+          "url": "https://x.com/DeItaone/status/2128164707790156073"
+        }
+      ],
+      "timeRefs": {
+        "msnow": {
+          "at": "2026-12-02T17:55:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "msnow2": {
+          "at": "2026-12-02T17:55:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "msnow3": {
+          "at": "2026-12-02T18:04:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sem": {
+          "at": "2026-12-02T19:43:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sem2": {
+          "at": "2026-12-02T19:57:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "lut": {
+          "at": "2026-12-02T19:07:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "lut2": {
+          "at": "2026-12-02T16:29:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מזכיר המסחר לוטניק יעיד תחת שבועה בדלתיים סגורות ב-17 בדצמבר בפני ועדת הבנקאות של הסנאט, לפי ה-WSJ דרך DeItaone ב-{{time:lut}}; סנטורים משני המפלגות דורשים תשובות. טראמפ אמר: ״הוא רוצה להעיד, הוא יעשה עבודה טובה מאוד״, לפי DeItaone ב-{{time:lut2}}."
+        ],
+        "en": [
+          "Commerce Secretary Lutnick will testify under oath behind closed doors on December 17 before the Senate Banking Committee, per the WSJ via DeItaone at {{time:lut}}; senators from both parties are demanding answers. Trump said: \"He wants to testify, he will do a very good job,\" per DeItaone at {{time:lut2}}."
+        ]
+      }
+    },
+    {
+      "id": "oil-iran-military",
+      "section": "geopolitics",
+      "priority": 6,
+      "kicker": {
+        "he": "נפט ואיראן · WTI 86.99",
+        "en": "Oil and Iran · WTI 86.99"
+      },
+      "headline": {
+        "he": "WTI נסגר ב-86.99 דולר (+0.67%) וברנט ב-95.33; NYT: איראן פוגעת בספינות ובמל״טים אמריקאים - דיווח יחיד הסותר את אתמול",
+        "en": "WTI settled at $86.99 (+0.67%) and Brent at $95.33; NYT: Iran is hitting ships and US drones - a single report contradicting yesterday"
+      },
+      "summary": {
+        "he": "נפט WTI נסגר ב-86.99 דולר לחבית, עלייה של 0.67%, וברנט נסגר ב-95.33 דולר, עלייה של 0.57%, לפי FirstSquawk ב-{{time:wti}} וב-{{time:brent}}. מלאי הנפט הגולמי בארה״ב עלה ב-3.29 מיליון חביות, מעל התחזית, לפי משרד האנרגיה דרך LiveSquawk ב-{{time:doe}}. הניו יורק טיימס דיווח שאיראן פוגעת בספינות ובמל״טים אמריקאים והלחימה בהורמוז מתעצמת, לפי LiveSquawk ב-{{time:nyt}}; זהו דיווח יחיד, ואתמול גורם אמריקאי אמר ל-ABC שלא נפגעו ספינות ביממה האחרונה.",
+        "en": "WTI crude settled at $86.99 a barrel, up 0.67%, and Brent settled at $95.33, up 0.57%, per FirstSquawk at {{time:wti}} and {{time:brent}}. US crude inventories rose by 3.29 million barrels, above estimates, per the DoE via LiveSquawk at {{time:doe}}. The New York Times reported that Iran is hitting ships and US drones as Hormuz fighting escalates, per LiveSquawk at {{time:nyt}}; this is a single report, and yesterday a US official told ABC no ships were struck in the prior 24 hours."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2128214236694519946"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2128216418214908119"
+        },
+        {
+          "name": "@LiveSquawk · {{time:doe}}",
+          "url": "https://x.com/LiveSquawk/status/2128149959207682065"
+        },
+        {
+          "name": "@LiveSquawk · {{time:nyt}}",
+          "url": "https://x.com/LiveSquawk/status/2128230084528033858"
+        },
+        {
+          "name": "@DeItaone · {{time:mil}}",
+          "url": "https://x.com/DeItaone/status/2128211726479004141"
+        },
+        {
+          "name": "@FirstSquawk · {{time:mil2}}",
+          "url": "https://x.com/FirstSquawk/status/2128215912398639400"
+        },
+        {
+          "name": "@DeItaone · {{time:kpler}}",
+          "url": "https://x.com/DeItaone/status/2128183681328001514"
+        },
+        {
+          "name": "@FirstSquawk · {{time:lane}}",
+          "url": "https://x.com/FirstSquawk/status/2128158896049303734"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-02T19:46:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-02T19:55:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "doe": {
+          "at": "2026-12-02T15:31:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nyt": {
+          "at": "2026-12-02T20:49:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mil": {
+          "at": "2026-12-02T19:36:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mil2": {
+          "at": "2026-12-02T19:53:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kpler": {
+          "at": "2026-12-02T17:45:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "lane": {
+          "at": "2026-12-02T16:06:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "טראמפ דרש מהקונגרס לאשר בקשת תקציב צבאי של 1.5 טריליון דולר, וטען שסין מוציאה יותר מ-4 טריליון דולר על הצבא שלה, לפי DeItaone ב-{{time:mil}} ו-FirstSquawk ב-{{time:mil2}}.",
+          "יבוא הנפט הימי של סין צפוי לעלות על 11.4 מיליון חביות ליום בנובמבר, הגבוה מאז פברואר, לפי Kpler דרך DeItaone ב-{{time:kpler}}. בנקאי ה-ECB ליין אמר שזהירות מצדיקה העלאת ריבית בפגישה הבאה אם לא יהיה שינוי מפתיע, לפי FirstSquawk ב-{{time:lane}}."
+        ],
+        "en": [
+          "Trump demanded that Congress approve a $1.5 trillion military funding request, claiming China spends more than $4 trillion on its military, per DeItaone at {{time:mil}} and FirstSquawk at {{time:mil2}}.",
+          "China's seaborne crude imports are expected to exceed 11.4 million barrels per day in November, the highest since February, per Kpler via DeItaone at {{time:kpler}}. The ECB's Lane said it is prudent to hike at the next meeting absent a surprising change, per FirstSquawk at {{time:lane}}."
+        ]
+      }
+    },
+    {
+      "id": "after-bell",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "אחרי הסגירה · Salesforce, Snowflake, קוסטקו",
+        "en": "After the bell · Salesforce, Snowflake, Costco"
+      },
+      "headline": {
+        "he": "Salesforce גברה על התחזיות אך הנחתה מתחת לצפי לרבעון הבא; Snowflake גברה בהכנסות ופספסה ברווח; קוסטקו עם צמיחה של 12.7%",
+        "en": "Salesforce beat but guided below estimates for next quarter; Snowflake beat on revenue and missed on EPS; Costco sales up 12.7%"
+      },
+      "summary": {
+        "he": "Salesforce דיווחה הכנסות של 11.63 מיליארד דולר מול תחזית של 11.46 ורווח מתואם של 4.14 דולר מול 3.45, אך תחזית הרבעון הבא נמוכה מהצפי, וסך ההתחייבויות פספס את התחזית, לפי unusual_whales ב-{{time:crm}} ו-FirstSquawk ב-{{time:crm2}}. Snowflake דיווחה הכנסות של 1.74 מיליארד דולר מול תחזית של 1.65 מיליארד, צמיחה של 43%, ורווח מתואם של 0.57 דולר מול תחזית של 0.60, והעלתה את התחזית השנתית להכנסות מוצר ל-6.23 מיליארד, לפי wallstengine ב-{{time:snow}}. קוסטקו דיווחה מכירות רבעוניות של 74.36 מיליארד דולר, עלייה של 12.7%, לפי FirstSquawk ב-{{time:cost}}.",
+        "en": "Salesforce reported revenue of $11.63 billion versus $11.46 billion expected and adjusted EPS of $4.14 versus $3.45, but next-quarter guidance fell below estimates and remaining performance obligations missed, per unusual_whales at {{time:crm}} and FirstSquawk at {{time:crm2}}. Snowflake reported revenue of $1.74 billion versus $1.65 billion expected, up 43%, and adjusted EPS of $0.57 versus $0.60 expected, while raising its full-year product-revenue guide to $6.23 billion, per wallstengine at {{time:snow}}. Costco reported quarterly net sales of $74.36 billion, up 12.7%, per FirstSquawk at {{time:cost}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:crm}}",
+        "url": "https://x.com/unusual_whales/status/2128233205820219429"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:crm2}}",
+          "url": "https://x.com/FirstSquawk/status/2128235027742011592"
+        },
+        {
+          "name": "@wallstengine · {{time:snow}}",
+          "url": "https://x.com/wallstengine/status/2128234151773900830"
+        },
+        {
+          "name": "@FirstSquawk · {{time:cost}}",
+          "url": "https://x.com/FirstSquawk/status/2128240269636370447"
+        },
+        {
+          "name": "@wallstengine · {{time:openai}}",
+          "url": "https://x.com/wallstengine/status/2128237315382521890"
+        }
+      ],
+      "timeRefs": {
+        "crm": {
+          "at": "2026-12-02T21:01:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "crm2": {
+          "at": "2026-12-02T21:09:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "snow": {
+          "at": "2026-12-02T21:05:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cost": {
+          "at": "2026-12-02T21:29:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "openai": {
+          "at": "2026-12-02T21:18:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "Salesforce ו-OpenAI מרחיבות את השותפות עם ״ChatGPTForce״, שמכניס את ה-CRM של Salesforce לתוך ChatGPT, לפי wallstengine ב-{{time:openai}}."
+        ],
+        "en": [
+          "Salesforce and OpenAI are expanding their partnership with \"ChatGPTForce,\" bringing Salesforce's CRM directly into ChatGPT, per wallstengine at {{time:openai}}."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-ecosystem",
+      "section": "tech",
+      "priority": 8,
+      "kicker": {
+        "he": "מערכת NVIDIA · CoreWeave, Nebius, Moderna",
+        "en": "NVIDIA ecosystem · CoreWeave, Nebius, Moderna"
+      },
+      "headline": {
+        "he": "CoreWeave קיבלה ביקוש של מעל 8 מיליארד דולר להלוואה בגיבוי שבבי NVIDIA; Nebius: הקשר עם NVIDIA אינו פיננסי; Moderna קונה שרתי NVIDIA",
+        "en": "CoreWeave drew over $8B in orders for a loan backed by NVIDIA chips; Nebius: the NVIDIA relationship is not financial; Moderna buys NVIDIA servers"
+      },
+      "summary": {
+        "he": "CoreWeave קיבלה הזמנות של מעל 8 מיליארד דולר להלוואה בדירוג השקעה של 4.3 מיליארד דולר בגיבוי שבבי NVIDIA הקשורים לחוזה עם מטא; התשואה הצפויה כ-7.6%, פחות ממחצית מתשואת אג״ח הזבל שלה, לפי בלומברג דרך wallstengine ב-{{time:crwv}}. Nebius מסרה על הקשר עם NVIDIA: ״אין ערבויות, בטחונות או חלוקת הכנסות... הוא תפעולי וטכנולוגי, לא פיננסי״, לפי wallstengine ב-{{time:nbis}}. Moderna קונה שוב שרתים מונעי-NVIDIA כדי לאמן מודלים פתוחים בבית, אחרי שהסתמכה על הענן, לפי wallstengine ב-{{time:mrna}}.",
+        "en": "CoreWeave received over $8 billion in orders for a $4.3 billion investment-grade loan backed by NVIDIA chips tied to a Meta contract; the loan is expected to yield about 7.6%, less than half the yield on its junk bonds, per Bloomberg via wallstengine at {{time:crwv}}. Nebius said of its NVIDIA ties: \"There are no guarantees, backstops, or revenue share... it is operational and technological, not financial,\" per wallstengine at {{time:nbis}}. Moderna is buying NVIDIA-powered servers again to post-train open-weight models in-house after mostly relying on the cloud, per wallstengine at {{time:mrna}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:crwv}}",
+        "url": "https://x.com/wallstengine/status/2128184024271401087"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:nbis}}",
+          "url": "https://x.com/wallstengine/status/2128181123251638319"
+        },
+        {
+          "name": "@wallstengine · {{time:mrna}}",
+          "url": "https://x.com/wallstengine/status/2128204683256950786"
+        }
+      ],
+      "timeRefs": {
+        "crwv": {
+          "at": "2026-12-02T17:46:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nbis": {
+          "at": "2026-12-02T17:34:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mrna": {
+          "at": "2026-12-02T19:08:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
