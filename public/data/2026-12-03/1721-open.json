@@ -1,0 +1,761 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 28,
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T17:21:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1721-open",
+  "editorialLead": {
+    "he": "קריסת קריפטו על אזהרת ההצפנה של ה-NSA וה-CISA; הסייבר מזנק, והואנג מעיד בסנאט",
+    "en": "Crypto crashed on the NSA/CISA encryption warning; cybersecurity surged, and Huang is testifying in the Senate"
+  },
+  "topSummary": {
+    "he": "הביטקוין קרס כ-13% לכ-51,100 דולר אחרי קריאת ה-NSA וה-CISA לעבור להצפנה עמידת-קוונטום; Cloudflare זינקה 15% לשיא. ג׳נסן הואנג מעיד עכשיו בסנאט, ו-NVIDIA ירדה 3.5% בפרימרקט.",
+    "en": "Bitcoin crashed about 13% to roughly $51,100 after the NSA and CISA urged a shift to post-quantum encryption; Cloudflare jumped 15% to a record. Jensen Huang is testifying in the Senate now, and NVIDIA fell 3.5% premarket."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "BTC-USD",
+    "NET",
+    "NVDA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "BTC-USD",
+      "range": "1d",
+      "label": {
+        "he": "ביטקוין",
+        "en": "Bitcoin"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "crypto-crash",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "קריפטו · קריסה על אזהרת הצפנה",
+        "en": "Crypto · crash on encryption warning"
+      },
+      "headline": {
+        "he": "הביטקוין קרס כ-13% לכ-51,100 דולר, היום הגרוע מאז קריסת FTX, אחרי שה-NSA וה-CISA קראו לעבור להצפנה עמידת-קוונטום",
+        "en": "Bitcoin crashed about 13% to about $51,100, its worst day since the FTX collapse, after the NSA and CISA urged a shift to post-quantum encryption"
+      },
+      "summary": {
+        "he": "ה-NSA וה-CISA קראו לעבור להצפנה עמידת-קוונטום על רקע חששות אבטחה הקשורים ל-AI, ואפל, Anthropic, גוגל, מייקרוסופט ו-OpenAI הצטרפו להמלצה, לפי DeItaone ב-{{time:nsa}} ו-KobeissiLetter ב-{{time:nsa2}}. הביטקוין נפל 13.66% לכ-51,085 דולר, מתחת ל-52,000 לראשונה מאז אוגוסט 2024 והירידה היומית החדה מאז קריסת FTX בנובמבר 2022, לפי DeItaone ב-{{time:btc}} ו-wallstengine ב-{{time:btc2}}. כ-190 מיליארד דולר נמחקו משווי שוק הקריפטו תוך יממה, מתחת ל-2 טריליון דולר, לפי CoinMarketCap דרך DeItaone ב-{{time:cap}}.",
+        "en": "The NSA and CISA urged a shift to post-quantum encryption amid AI-related security concerns, and Apple, Anthropic, Google, Microsoft and OpenAI joined the recommendation, per DeItaone at {{time:nsa}} and KobeissiLetter at {{time:nsa2}}. Bitcoin fell 13.66% to about $51,085, below $52,000 for the first time since August 2024, its worst daily drop since the FTX collapse in November 2022, per DeItaone at {{time:btc}} and wallstengine at {{time:btc2}}. About $190 billion of crypto market value was erased in 24 hours, below $2 trillion, per CoinMarketCap via DeItaone at {{time:cap}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:nsa}}",
+        "url": "https://x.com/DeItaone/status/2128424774632169520"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:nsa2}}",
+          "url": "https://x.com/KobeissiLetter/status/2128453161405100350"
+        },
+        {
+          "name": "@DeItaone · {{time:btc}}",
+          "url": "https://x.com/DeItaone/status/2128479998142988696"
+        },
+        {
+          "name": "@wallstengine · {{time:btc2}}",
+          "url": "https://x.com/wallstengine/status/2128463418734809228"
+        },
+        {
+          "name": "@DeItaone · {{time:cap}}",
+          "url": "https://x.com/DeItaone/status/2128493298377498629"
+        },
+        {
+          "name": "@DeItaone · {{time:mstr}}",
+          "url": "https://x.com/DeItaone/status/2128463054627115334"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:mstr2}}",
+          "url": "https://x.com/KobeissiLetter/status/2128492198392221942"
+        },
+        {
+          "name": "@charliebilello · {{time:bilello}}",
+          "url": "https://x.com/charliebilello/status/2128496773387964811"
+        },
+        {
+          "name": "@DeItaone · {{time:binance}}",
+          "url": "https://x.com/DeItaone/status/2128504493599797469"
+        }
+      ],
+      "timeRefs": {
+        "nsa": {
+          "at": "2026-12-03T09:43:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nsa2": {
+          "at": "2026-12-03T11:35:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "btc": {
+          "at": "2026-12-03T13:22:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "btc2": {
+          "at": "2026-12-03T12:16:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cap": {
+          "at": "2026-12-03T14:15:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mstr": {
+          "at": "2026-12-03T12:15:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mstr2": {
+          "at": "2026-12-03T14:11:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bilello": {
+          "at": "2026-12-03T14:29:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "binance": {
+          "at": "2026-12-03T14:59:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מניית Strategy צללה כ-19% בפרימרקט ובהמשך כ-20%, השפל מאז פברואר 2024 ומינוס 88% מהשיא, לפי DeItaone ב-{{time:mstr}} ו-KobeissiLetter ב-{{time:mstr2}}. הביטקוין נמצא 60% מתחת לשיא של אוקטובר 2025, התיקון הארוך ביותר משיא לשפל אי פעם, 423 ימים, לפי charliebilello ב-{{time:bilello}}.",
+          "בינאנס הרגיעה: אין ראיה שההצפנה של הבלוקצ׳יין נפרצה, נכסי המשתמשים בטוחים ואין צורך בפעולה מיידית, לפי DeItaone ב-{{time:binance}}."
+        ],
+        "en": [
+          "Strategy stock sank about 19% premarket and later about 20%, its lowest since February 2024 and 88% off its record, per DeItaone at {{time:mstr}} and KobeissiLetter at {{time:mstr2}}. Bitcoin sits 60% below its October 2025 peak, the longest peak-to-trough correction ever at 423 days, per charliebilello at {{time:bilello}}.",
+          "Binance reassured: there is no evidence blockchain cryptography is broken, user assets are safe and no immediate action is required, per DeItaone at {{time:binance}}."
+        ]
+      },
+      "isLead": true
+    },
+    {
+      "id": "cyber-quantum",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "סייבר · מניית היום",
+        "en": "Cybersecurity · rally"
+      },
+      "headline": {
+        "he": "כסף רץ לסייבר ולקוונטום: Cloudflare זינקה 15% לשיא כל הזמנים, Palo Alto, CrowdStrike, Okta ו-Fortinet קופצות",
+        "en": "Money rushed into cyber and quantum: Cloudflare jumped 15% to an all-time high; Palo Alto, CrowdStrike, Okta and Fortinet surged"
+      },
+      "summary": {
+        "he": "מניות הסייבר הובילו את השוק: בפרימרקט Cloudflare עלתה 11%, Lattice 9.8%, Palo Alto 8.6%, CrowdStrike 7.1%, Okta 6.0% ו-Fortinet 5.5%, לפי wallstengine ב-{{time:pre}}. Cloudflare זינקה 15% לשיא כל הזמנים, עלייה של 30% בשבוע, והודיעה שתהיה ״קוונטית במלואה״ עד 2027, לפי KobeissiLetter ב-{{time:net}}. מנכ״ל החברה מת׳יו פרינס אמר שהחברה קיבלה תדריך על איום הצפנה משמעותי וקרא לעבור להצפנה עמידת-קוונטום עכשיו, לפי unusual_whales ב-{{time:prince}}.",
+        "en": "Cybersecurity stocks led the market: premarket, Cloudflare rose 11%, Lattice 9.8%, Palo Alto 8.6%, CrowdStrike 7.1%, Okta 6.0% and Fortinet 5.5%, per wallstengine at {{time:pre}}. Cloudflare jumped 15% to an all-time high, up 30% over the week, and said it will be \"fully post-quantum\" by 2027, per KobeissiLetter at {{time:net}}. CEO Matthew Prince said the company was briefed on a major encryption threat and urged everyone to switch to post-quantum encryption now, per unusual_whales at {{time:prince}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:pre}}",
+        "url": "https://x.com/wallstengine/status/2128449046172020864"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:net}}",
+          "url": "https://x.com/KobeissiLetter/status/2128501530097488321"
+        },
+        {
+          "name": "@unusual_whales · {{time:prince}}",
+          "url": "https://x.com/unusual_whales/status/2128364859750560071"
+        },
+        {
+          "name": "@eWhispers · {{time:ew}}",
+          "url": "https://x.com/eWhispers/status/2128492090774405287"
+        },
+        {
+          "name": "@wallstengine · {{time:bcg}}",
+          "url": "https://x.com/wallstengine/status/2128469789425471733"
+        }
+      ],
+      "timeRefs": {
+        "pre": {
+          "at": "2026-12-03T11:19:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "net": {
+          "at": "2026-12-03T14:48:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "prince": {
+          "at": "2026-12-03T05:45:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ew": {
+          "at": "2026-12-03T14:10:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bcg": {
+          "at": "2026-12-03T12:41:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "כמעט כל מניות הסייבר עלו בפרימרקט למרות שוק יורד, והקבוצה מובילה מאז עונת הדוחות, לפי eWhispers ב-{{time:ew}}.",
+          "BCG מעריכה שהשדרוג להצפנה עמידת-AI וקוונטום יעלה לחברות 2.5%-5% מתקציב ה-IT השנתי, פרוס על כמה שנים, לפי wallstengine ב-{{time:bcg}}."
+        ],
+        "en": [
+          "Nearly every cybersecurity stock rose premarket despite a lower market, and the group has been the clear leader since earnings season, per eWhispers at {{time:ew}}.",
+          "BCG estimates upgrading to AI- and quantum-proof encryption will cost companies 2.5%-5% of a year's IT budget, spread over several years, per wallstengine at {{time:bcg}}."
+        ]
+      }
+    },
+    {
+      "id": "market-open",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "פתיחה · ירידות",
+        "en": "Open · lower"
+      },
+      "headline": {
+        "he": "פתיחה אדומה: S&P ירד 0.46%, הנאסד״ק 0.36% והדאו 0.59% ב-17:12 שעון ישראל; החוזים כוונו מטה עוד קודם",
+        "en": "Red open: S&P down 0.46%, Nasdaq 0.36%, Dow 0.59% as of 5:12 PM Israel time; futures pointed lower earlier"
+      },
+      "summary": {
+        "he": "המסחר נפתח בירידות אחרי שבעה ימי עליות בדאו: בסביבות 17:11-17:13 שעון ישראל ה-S&P 500 ירד 0.46% ל-7,367.56, הנאסד״ק ירד 0.36% ל-24,599.19 והדאו ירד 0.59% ל-50,957.32, לפי נתוני CNBC בסריקת האספן; CNBC הוא ספק מידע ולא בורסה. עוד לפני הפתיחה, ב-{{time:fut}}, חוזי ה-S&P והדאו ירדו 1.2% וחוזי הנאסד״ק 100 ירדו 1.3%, לפי DeItaone. ה-VIX קפץ 7.4% ל-19.75. סגירות אתמול, אושרו הבוקר כסופיות לפי CNBC: S&P 7,401.26, נאסד״ק 24,689.01, דאו 51,257.32.",
+        "en": "Trading opened lower after seven straight Dow gains: around 5:11-5:13 PM Israel time the S&P 500 was down 0.46% at 7,367.56, the Nasdaq down 0.36% at 24,599.19 and the Dow down 0.59% at 50,957.32, per CNBC data read in the collector scan; CNBC is a data vendor, not an exchange. Earlier, at {{time:fut}}, S&P and Dow futures were down 1.2% and Nasdaq 100 futures down 1.3%, per DeItaone. The VIX jumped 7.4% to 19.75. Yesterday's closes were confirmed final this morning per CNBC: S&P 7,401.26, Nasdaq 24,689.01, Dow 51,257.32."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:fut}}",
+        "url": "https://x.com/DeItaone/status/2128467363213476099"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "fut": {
+          "at": "2026-12-03T12:32:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הזהב עלה כמעט 3% לכ-3,786 דולר, נפט WTI ירד 2.6% לכ-84.7 דולר, ומדד הדולר עמד על 105.0, לפי נתוני CNBC בסריקת האספן ב-17:11-17:13 שעון ישראל."
+        ],
+        "en": [
+          "Gold rose nearly 3% to about $3,786, WTI crude fell 2.6% to about $84.7, and the dollar index stood at 105.0, per CNBC data in the collector scan at 5:11-5:13 PM Israel time."
+        ]
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "huang-senate",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · עדות בסנאט",
+        "en": "NVIDIA · Senate testimony"
+      },
+      "headline": {
+        "he": "הואנג מעיד עכשיו בוועדת הבנקאות של הסנאט; בעדות הכתובה: ״איני מאמין ש-NVIDIA מכרה שבבים מוגבלים ללקוח שייעדם לסין״",
+        "en": "Huang is testifying now before the Senate Banking Committee; in written testimony: \"I do not believe NVIDIA sold restricted chips to a customer it believed was destined for China\""
+      },
+      "summary": {
+        "he": "ג׳נסן הואנג מעיד בשעות אלה בפני ועדת הבנקאות של הסנאט, בשידור חי לפי LiveSquawk ב-{{time:live}}. בעדותו הכתובה הוא אמר: ״אני מאמין ש-NVIDIA לא מכרה שבבים מוגבלים ללקוח שלדעתה הסיטה או תסיט שבבים לסין״, שהביטחון הלאומי של ארה״ב קודם, ושהוא רוצה להגיע לשורש הדיווחים על Megaspeed, לפי wallstengine ב-{{time:written}}. יו״ר הוועדה סקוט אמר: ״אנחנו כאן כי הביטחון הלאומי שלנו סוכן״, לפי DeItaone ב-{{time:scott}}. הסנטורית וורן העלתה חששות אנטיטרסט ואמרה ״אולי נרצה לפרק אותם״, ושתפעל לסגור פרצות ביצוא השבבים, לפי DeItaone ב-{{time:warren}} וב-{{time:warren2}}. מניית NVIDIA ירדה כ-3.5% בפרימרקט לקראת העדות, לפי DeItaone ב-{{time:nvda}}.",
+        "en": "Jensen Huang is testifying now before the Senate Banking Committee, live per LiveSquawk at {{time:live}}. In his written testimony he said: \"It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,\" that America's national security comes first, and that he wants to get to the bottom of the Megaspeed reports, per wallstengine at {{time:written}}. Committee chair Scott said: \"We are here because our national security was jeopardized,\" per DeItaone at {{time:scott}}. Senator Warren raised antitrust concerns, said \"maybe we'd like to see these guys broken up,\" and will push to tighten chip-export loopholes, per DeItaone at {{time:warren}} and {{time:warren2}}. NVIDIA stock fell about 3.5% premarket ahead of the testimony, per DeItaone at {{time:nvda}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:live}}",
+        "url": "https://x.com/LiveSquawk/status/2128505349586223104"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:written}}",
+          "url": "https://x.com/wallstengine/status/2128466854490628386"
+        },
+        {
+          "name": "@DeItaone · {{time:scott}}",
+          "url": "https://x.com/DeItaone/status/2128505785298874749"
+        },
+        {
+          "name": "@DeItaone · {{time:warren}}",
+          "url": "https://x.com/DeItaone/status/2128489338971517208"
+        },
+        {
+          "name": "@DeItaone · {{time:warren2}}",
+          "url": "https://x.com/DeItaone/status/2128489338971517208"
+        },
+        {
+          "name": "@DeItaone · {{time:nvda}}",
+          "url": "https://x.com/DeItaone/status/2128463326363725993"
+        },
+        {
+          "name": "@DeItaone · {{time:pol}}",
+          "url": "https://x.com/DeItaone/status/2128491499222368566"
+        },
+        {
+          "name": "@DeItaone · {{time:cramer}}",
+          "url": "https://x.com/DeItaone/status/2128490905233404111"
+        },
+        {
+          "name": "@DeItaone · {{time:cnbc}}",
+          "url": "https://x.com/DeItaone/status/2128445292974309629"
+        },
+        {
+          "name": "@DeItaone · {{time:mast}}",
+          "url": "https://x.com/DeItaone/status/2128458566801502563"
+        },
+        {
+          "name": "@TheMarker · {{time:marker}}",
+          "url": "https://x.com/TheMarker/status/2128504654271029335"
+        }
+      ],
+      "timeRefs": {
+        "live": {
+          "at": "2026-12-03T15:03:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "written": {
+          "at": "2026-12-03T12:30:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "scott": {
+          "at": "2026-12-03T15:04:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "warren": {
+          "at": "2026-12-03T13:59:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "warren2": {
+          "at": "2026-12-03T13:59:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvda": {
+          "at": "2026-12-03T12:16:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pol": {
+          "at": "2026-12-03T14:08:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cramer": {
+          "at": "2026-12-03T14:05:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cnbc": {
+          "at": "2026-12-03T11:04:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mast": {
+          "at": "2026-12-03T11:57:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "marker": {
+          "at": "2026-12-03T15:00:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "לפי פוליטיקו, דמוקרטים בסנאט בוחנים שינויים בין העדות הכתובה שהוגשה לבית הנבחרים לזו שהוגשה לסנאט, לפי DeItaone ב-{{time:pol}}. ג׳ים קריימר קרא להואנג לתת תשובות ישירות וביקר את תשובות ה-״אני לא יודע״, לפי DeItaone ב-{{time:cramer}}.",
+          "לפי מסמכים שבידי CNBC, שבבי NVIDIA A800 שימשו לאימון AI עבור רשת לוויינים סינית הקשורה לתקיפות איראניות על בסיסים אמריקאיים, לפי DeItaone ב-{{time:cnbc}}. לפי Axios, ח״כ בריאן מאסט אמר שהסערה סביב NVIDIA וסין משתרעת לתוך ממשל טראמפ, לפי DeItaone ב-{{time:mast}}; זהו דיווח יחיד. דה מרקר דיווח שחברי קונגרס אומרים שעדות היועץ המשפטי של NVIDIA סותרת את דברי הואנג, לפי TheMarker ב-{{time:marker}}."
+        ],
+        "en": [
+          "Per Politico, Senate Democrats are scrutinizing changes between the prepared testimony submitted to the House and the Senate versions, per DeItaone at {{time:pol}}. Jim Cramer urged Huang to give direct answers and criticized the \"I don't know\" responses, per DeItaone at {{time:cramer}}.",
+          "Per documents reviewed by CNBC, NVIDIA A800 chips were used to train AI for a Chinese satellite network linked to Iranian attacks on US bases, per DeItaone at {{time:cnbc}}. Per Axios, Rep. Brian Mast said the Nvidia-China controversy extends into the Trump administration, per DeItaone at {{time:mast}}; this is a single-source report. TheMarker reported that members of Congress say NVIDIA's general counsel's testimony contradicts Huang's statements, per TheMarker at {{time:marker}}."
+        ]
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "מאקרו · ISM שירותים, אבטלה, צ׳לנג׳ר",
+        "en": "Macro · ISM services, jobless claims, Challenger"
+      },
+      "headline": {
+        "he": "ISM השירותים עלה ל-55.8 מעל התחזית; תביעות האבטלה 181 אלף, הנמוך מאז 1969; צ׳לנג׳ר: 75,321 פיטורים, שיא נובמבר מאז 2022",
+        "en": "ISM services rose to 55.8, above forecast; jobless claims at 181K, the lowest since 1969; Challenger: 75,321 layoffs, a November high since 2022"
+      },
+      "summary": {
+        "he": "מדד ISM השירותים לנובמבר עלה ל-55.8, מעל התחזית של כ-54.5, עם פעילות עסקית של 59.4 והזמנות חדשות של 61.9, לפי LiveSquawk ב-{{time:ism}} ו-DeItaone ב-{{time:ism2}}; מדד S&P Global השירותים הסופי, סקר נפרד, עמד על 53.8, לפי LiveSquawk ב-{{time:spg}}. תביעות האבטלה השבועיות ירדו ל-181 אלף, מתחת לתחזית והנמוך מאז מאי 1969, לפי LiveSquawk ב-{{time:claims}} ו-unusual_whales ב-{{time:claims2}}. הזמנות המפעלים לאוקטובר עלו 1.0%, כפול מהתחזית, לפי LiveSquawk ב-{{time:factory}}. לפי צ׳לנג׳ר, בנובמבר הוכרזו 75,321 פיטורים, שיא לנובמבר מאז 2022, ו-AI הוזכר ב-28% מפיטורי נובמבר וב-21% מכלל הפיטורים ב-2026, לפי wallstengine ב-{{time:chal}}.",
+        "en": "The ISM services index for November rose to 55.8, above the roughly 54.5 estimate, with business activity at 59.4 and new orders at 61.9, per LiveSquawk at {{time:ism}} and DeItaone at {{time:ism2}}; the separate S&P Global services final came in at 53.8, per LiveSquawk at {{time:spg}}. Weekly jobless claims fell to 181K, below estimates and the lowest since May 1969, per LiveSquawk at {{time:claims}} and unusual_whales at {{time:claims2}}. October factory orders rose 1.0%, double the estimate, per LiveSquawk at {{time:factory}}. Per Challenger, 75,321 job cuts were announced in November, the highest for a November since 2022, with AI cited in 28% of November cuts and 21% of all 2026 cuts, per wallstengine at {{time:chal}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:ism}}",
+        "url": "https://x.com/LiveSquawk/status/2128504846286197124"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:ism2}}",
+          "url": "https://x.com/DeItaone/status/2128504819560133038"
+        },
+        {
+          "name": "@LiveSquawk · {{time:spg}}",
+          "url": "https://x.com/LiveSquawk/status/2128500916693139819"
+        },
+        {
+          "name": "@LiveSquawk · {{time:claims}}",
+          "url": "https://x.com/LiveSquawk/status/2128482170041709036"
+        },
+        {
+          "name": "@unusual_whales · {{time:claims2}}",
+          "url": "https://x.com/unusual_whales/status/2128506347604074640"
+        },
+        {
+          "name": "@LiveSquawk · {{time:factory}}",
+          "url": "https://x.com/LiveSquawk/status/2128504963441799178"
+        },
+        {
+          "name": "@wallstengine · {{time:chal}}",
+          "url": "https://x.com/wallstengine/status/2128438284942753799"
+        },
+        {
+          "name": "@unusual_whales · {{time:ecb}}",
+          "url": "https://x.com/unusual_whales/status/2128503774956171512"
+        }
+      ],
+      "timeRefs": {
+        "ism": {
+          "at": "2026-12-03T15:01:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ism2": {
+          "at": "2026-12-03T15:01:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spg": {
+          "at": "2026-12-03T14:45:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "claims": {
+          "at": "2026-12-03T13:31:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "claims2": {
+          "at": "2026-12-03T15:07:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "factory": {
+          "at": "2026-12-03T15:01:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "chal": {
+          "at": "2026-12-03T10:36:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ecb": {
+          "at": "2026-12-03T14:57:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "ה-ECB מזהיר שבינג ההלוואות של ה-AI נושא ״מקבילות היסטוריות״ לבועת הסאבפריים, ושביג טק מחזיק מעל 4 טריליון דולר במחויבויות AI מחוץ למאזן, לפי unusual_whales ב-{{time:ecb}}."
+        ],
+        "en": [
+          "The ECB warns the AI borrowing binge has \"historic parallels\" with the subprime bubble, and that Big Tech holds over $4 trillion in off-balance-sheet AI commitments, per unusual_whales at {{time:ecb}}."
+        ]
+      }
+    },
+    {
+      "id": "anthropic-record",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "Anthropic · שיא חדש",
+        "en": "Anthropic · new record"
+      },
+      "headline": {
+        "he": "Anthropic עלתה 4.3% בפרימרקט ל-116.57 דולר, מעל שיא ההנפקה; תפתח מעבדת AI בהודו עד תחילת 2027",
+        "en": "Anthropic rose 4.3% premarket to $116.57, above its post-IPO peak; it will open an applied AI lab in India by early 2027"
+      },
+      "summary": {
+        "he": "מניית Anthropic עלתה 4.3% בפרימרקט ל-116.57 דולר, מעבר לשיא שלאחר ההנפקה, לפי DeItaone ב-{{time:ant}}. החברה תפתח מעבדת AI יישומית בהודו עד תחילת 2027, לפי wallstengine ב-{{time:india}}.",
+        "en": "Anthropic stock rose 4.3% premarket to $116.57, surpassing its post-IPO peak, per DeItaone at {{time:ant}}. The company will open an applied AI lab in India by early 2027, per wallstengine at {{time:india}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ant}}",
+        "url": "https://x.com/DeItaone/status/2128485613095510385"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:india}}",
+          "url": "https://x.com/wallstengine/status/2128464186636169584"
+        }
+      ],
+      "timeRefs": {
+        "ant": {
+          "at": "2026-12-03T13:44:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "india": {
+          "at": "2026-12-03T12:19:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "deals-earnings",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "דילים ודוחות · הרשי, קמעונאות, מיקרון",
+        "en": "Deals and earnings · Hershey, retail, Micron"
+      },
+      "headline": {
+        "he": "הרשי קונה את יצרנית חטיפי החלבון Built ב-2.8 מיליארד דולר במזומן; Dollar General ו-Kroger גברו על הציפיות; גולדמן שדרג מיקרון לקנייה",
+        "en": "Hershey is buying protein-bar maker Built for $2.8B in cash; Dollar General and Kroger beat; Goldman upgraded Micron to Buy"
+      },
+      "summary": {
+        "he": "הרשי תרכוש את Built, יצרנית חטיפי החלבון, ב-2.8 מיליארד דולר במזומן, לפי ה-WSJ דרך LiveSquawk ב-{{time:hershey}} ו-StockMKTNewz ב-{{time:hershey2}}. Dollar General דיווחה רווח של 1.49 דולר למניה מול תחזית של כ-1.41 והעלתה את תחזית המכירות השנתית, לפי LiveSquawk ב-{{time:dg}}. Kroger גברה על התחזיות עם רווח מתואם של 1.23 דולר, העלתה תחזית והכריזה על רכישה חוזרת של 2 מיליארד דולר, לפי LiveSquawk ב-{{time:kroger}}. גולדמן זאקס שדרג את מיקרון לקנייה עם יעד מחיר של 1,100 דולר, לפי StockMKTNewz ב-{{time:micron}}.",
+        "en": "Hershey will acquire protein-bar maker Built for $2.8 billion in cash, per the WSJ via LiveSquawk at {{time:hershey}} and StockMKTNewz at {{time:hershey2}}. Dollar General reported EPS of $1.49 versus about $1.41 expected and raised its full-year comparable-sales guide, per LiveSquawk at {{time:dg}}. Kroger beat with adjusted EPS of $1.23, raised guidance and announced a $2 billion buyback, per LiveSquawk at {{time:kroger}}. Goldman Sachs upgraded Micron to Buy with a $1,100 price target, per StockMKTNewz at {{time:micron}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:hershey}}",
+        "url": "https://x.com/LiveSquawk/status/2128452311622246562"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:hershey2}}",
+          "url": "https://x.com/StockMKTNewz/status/2128455158124401008"
+        },
+        {
+          "name": "@LiveSquawk · {{time:dg}}",
+          "url": "https://x.com/LiveSquawk/status/2128457446305988868"
+        },
+        {
+          "name": "@LiveSquawk · {{time:kroger}}",
+          "url": "https://x.com/LiveSquawk/status/2128456130518978812"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:micron}}",
+          "url": "https://x.com/StockMKTNewz/status/2128442574243541396"
+        },
+        {
+          "name": "@wallstengine · {{time:bab}}",
+          "url": "https://x.com/wallstengine/status/2128455645246435386"
+        },
+        {
+          "name": "@DeItaone · {{time:citi}}",
+          "url": "https://x.com/DeItaone/status/2128490422016102444"
+        }
+      ],
+      "timeRefs": {
+        "hershey": {
+          "at": "2026-12-03T11:32:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hershey2": {
+          "at": "2026-12-03T11:43:49+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dg": {
+          "at": "2026-12-03T11:52:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kroger": {
+          "at": "2026-12-03T11:47:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "micron": {
+          "at": "2026-12-03T10:53:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bab": {
+          "at": "2026-12-03T11:45:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "citi": {
+          "at": "2026-12-03T14:03:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "Build-A-Bear פספסה ברבעון וקיצצה את תחזית ההכנסות השנתית ל-475-490 מיליון דולר, לפי wallstengine ב-{{time:bab}}.",
+          "סיטי קבע יעד של 8,300 נקודות ל-S&P 500 לסוף 2027, עם תרחיש שורי של 8,800 ודובי של 6,900, לפי DeItaone ב-{{time:citi}}."
+        ],
+        "en": [
+          "Build-A-Bear missed in the quarter and cut its FY26 revenue guidance to $475-490 million, per wallstengine at {{time:bab}}.",
+          "Citi set an 8,300 year-end 2027 target for the S&P 500, with a bull case of 8,800 and a bear case of 6,900, per DeItaone at {{time:citi}}."
+        ]
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · שיא בבורסה",
+        "en": "Israel · TASE record"
+      },
+      "headline": {
+        "he": "שיא בתל אביב: שווי שוק המניות חצה 3.1 טריליון ש״ח לראשונה; הרקע - התקדמות ממשלת בנט-אייזנקוט, והשקל מתחזק",
+        "en": "Tel Aviv record: stock market cap crossed 3.1 trillion shekels for the first time, on Bennett-Eisenkot government momentum and a stronger shekel"
+      },
+      "summary": {
+        "he": "שווי השוק של הבורסה לניירות ערך בתל אביב חצה לראשונה 3.1 טריליון ש״ח, על רקע הערכות זהירות לגבי ישימות הרכבת קואליציה, לפי TASE_IL ב-{{time:tase}}. במסחר חצי היום ת״א 125 עלה 2.5%, הביטוח 4.9%, הבנקים 2.2% והביטחון 2.1%, לפי TASE_IL ב-{{time:tase2}}. שישה שותפים של בנט עזבו את מפלגת ״ביחד״ להקמת ממשלה עם אייזנקוט, לפי דה מרקר ב-{{time:pol}}, והשקל התחזק מתחת ל-3.26 לדולר בעקבות הפיצול, לפי אותו דיווח.",
+        "en": "The Tel Aviv Stock Exchange's market capitalization crossed 3.1 trillion shekels for the first time, on cautious assessments of coalition feasibility, per TASE_IL at {{time:tase}}. At midday the TA-125 rose 2.5%, insurance 4.9%, banks 2.2% and defense 2.1%, per TASE_IL at {{time:tase2}}. Six of Bennett's allies left the \"Together\" party to form a government with Eisenkot, per TheMarker at {{time:pol}}, and the shekel strengthened below 3.26 per dollar following the split, per the same report."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2128434912130695511"
+      },
+      "secondarySources": [
+        {
+          "name": "@TASE_IL · {{time:tase2}}",
+          "url": "https://x.com/TASE_IL/status/2128425541594390613"
+        },
+        {
+          "name": "@TheMarker · {{time:pol}}",
+          "url": "https://x.com/TheMarker/status/2128400818470605198"
+        },
+        {
+          "name": "@globesnews · {{time:mcd}}",
+          "url": "https://x.com/globesnews/status/2128430829386830027"
+        },
+        {
+          "name": "@TheMarker · {{time:mcd2}}",
+          "url": "https://x.com/TheMarker/status/2128429406725001704"
+        },
+        {
+          "name": "@calcalist · {{time:elec}}",
+          "url": "https://x.com/calcalist/status/2128498619007562149"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-03T10:23:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tase2": {
+          "at": "2026-12-03T09:46:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pol": {
+          "at": "2026-12-03T08:07:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mcd": {
+          "at": "2026-12-03T10:07:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mcd2": {
+          "at": "2026-12-03T10:01:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "elec": {
+          "at": "2026-12-03T14:36:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "אסף רפפורט רכש את זכיינות מקדונלד׳ס ישראל, לפי גלובס ב-{{time:mcd}} ודה מרקר ב-{{time:mcd2}}.",
+          "מחיר החשמל יתייקר ב-2.17% בינואר, כ-10 ש״ח לחודש למשק בית, לפי כלכליסט ב-{{time:elec}}."
+        ],
+        "en": [
+          "Asaf Rappaport acquired the McDonald's Israel franchise, per Globes at {{time:mcd}} and TheMarker at {{time:mcd2}}.",
+          "Electricity prices will rise 2.17% in January, about 10 shekels a month per household, per Calcalist at {{time:elec}}."
+        ]
+      }
+    },
+    {
+      "id": "briefs",
+      "section": "geopolitics",
+      "priority": 9,
+      "kicker": {
+        "he": "קצרים · איראן, ין",
+        "en": "Briefs · Iran, yen"
+      },
+      "headline": {
+        "he": "טראמפ: יכול לסיים את מלחמת איראן מהר מאוד; בסנט ושר האוצר של יפן שוחחו על הין",
+        "en": "Trump: I could end the Iran war very quickly; Bessent and Japan's finance minister discussed the yen"
+      },
+      "summary": {
+        "he": "טראמפ אמר שוב שהוא יכול לסיים את מלחמת איראן מהר מאוד, לפי DeItaone ב-{{time:iran}}. מזכיר האוצר בסנט שוחח עם שר האוצר של יפן קטאיאמה על תחזית הין ושווקי המט״ח, וקטאיאמה אמר שישתף פעולה עם ארה״ב בדחיפות, לפי DeItaone ב-{{time:yen}}.",
+        "en": "Trump reiterated he could end the Iran war very quickly, per DeItaone at {{time:iran}}. Treasury Secretary Bessent spoke with Japan's finance minister Katayama about the yen outlook and FX markets, and Katayama said he will cooperate with the US urgently, per DeItaone at {{time:yen}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:iran}}",
+        "url": "https://x.com/DeItaone/status/2128477170188288308"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:yen}}",
+          "url": "https://x.com/DeItaone/status/2128503489563418912"
+        }
+      ],
+      "timeRefs": {
+        "iran": {
+          "at": "2026-12-03T13:11:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yen": {
+          "at": "2026-12-03T14:55:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
