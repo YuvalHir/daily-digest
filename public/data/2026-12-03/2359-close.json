@@ -1,0 +1,683 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 29,
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "יום של היפוך: השוק מחק את ירידות הבוקר כשהעדות של הואנג נפתחה; טראמפ גיבה, והקריפטו נשאר בבוץ",
+    "en": "A reversal day: the market erased its morning losses as Huang's testimony began; Trump backed him, and crypto stayed in the mud"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה ב-3 בדצמבר מעורב אחרי היפוך: ה-S&P עלה 0.06% והדאו ירד 0.20%, לפי נתוני CNBC. הואנג הודה תחת שבועה שמחשבים עם שבבי NVIDIA מוברחים, וטען שהדליפות לא מ-NVIDIA.",
+    "en": "Wall Street closed mixed on December 3 after a reversal: the S&P rose 0.06% and the Dow fell 0.20%, per CNBC data. Huang admitted under oath that computers with NVIDIA chips are being smuggled, while saying the leakages were not from NVIDIA."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "BTC-USD",
+    "TSLA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "reversal-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · יום של היפוך",
+        "en": "Wall Street · a reversal day"
+      },
+      "headline": {
+        "he": "יום של היפוך: אחרי חוזים במינוס 1.2% בבוקר, ה-S&P והנאסד״ק סיימו בעלייה קלה והדאו במינוס קטן - נתוני CNBC, ספק מידע ולא בורסה",
+        "en": "A reversal day: after futures were down 1.2% in the morning, the S&P and Nasdaq finished slightly higher and the Dow slightly lower - CNBC data, a vendor not an exchange"
+      },
+      "summary": {
+        "he": "החוזים העתידיים ירדו כ-1.2% בבוקר על בהלת ההצפנה, והמדדים מחקו את כל הירידות אחרי שעדותו של ג׳נסן הואנג בסנאט נפתחה. לפי נתוני CNBC אחרי הסגירה, ה-S&P 500 עלה 0.06% ל-7,405.98, הנאסד״ק עלה 0.34% ל-24,773.02, הנאסד״ק 100 עלה 0.89% ל-27,610.99, והדאו ירד 0.20% ל-51,156.87. CNBC הוא ספק מידע ולא בורסה, וחותמות הזמן על הציטוטים הן 16:39-16:57 שעון ניו יורק, כך שתיקון קטן עדיין אפשרי; ההדפסות הלא רשמיות של FirstSquawk ב-{{time:unofficial}} תואמות בפער של נקודות בודדות.",
+        "en": "Futures were down about 1.2% in the morning on the encryption panic, and the indices erased all losses after Jensen Huang's Senate testimony began. Per CNBC after-bell data, the S&P 500 rose 0.06% to 7,405.98, the Nasdaq rose 0.34% to 24,773.02, the Nasdaq 100 rose 0.89% to 27,610.99, and the Dow fell 0.20% to 51,156.87. CNBC is a data vendor, not an exchange, and its quote timestamps are 4:39-4:57 PM New York time, so a small revision is still possible; FirstSquawk's unofficial prints at {{time:unofficial}} match within a few points."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:unofficial}}",
+        "url": "https://x.com/FirstSquawk/status/2128596471834685567"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:wti}}",
+          "url": "https://x.com/FirstSquawk/status/2128573123482272101"
+        },
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2128577085061161382"
+        }
+      ],
+      "timeRefs": {
+        "unofficial": {
+          "at": "2026-12-03T21:05:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wti": {
+          "at": "2026-12-03T19:32:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-03T19:48:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הזהב עלה 2.1% ל-3,757 דולר, נפט WTI נסגר בירידה של 3.0% ל-84.36 דולר לחבית וברנט ירד 2.5% ל-92.94, ומדד הדולר עמד על 105.05, לפי CNBC ו-FirstSquawk ב-{{time:wti}} וב-{{time:brent}}."
+        ],
+        "en": [
+          "Gold rose 2.1% to $3,757, WTI settled down 3.0% at $84.36 a barrel and Brent fell 2.5% to $92.94, and the dollar index stood at 105.05, per CNBC and FirstSquawk at {{time:wti}} and {{time:brent}}."
+        ]
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "huang-testimony-day",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · העדות בסנאט",
+        "en": "NVIDIA · the Senate testimony"
+      },
+      "headline": {
+        "he": "הואנג תחת שבועה: ״מחשבים מוברחים עם השבבים שלנו, אבל הדליפות לא קרו מ-NVIDIA״; הודה שהפר קוד התנהגות והגיש התפטרות, והדירקטוריון לא ביקש שיעזוב",
+        "en": "Huang under oath: \"computers are being smuggled with our chips, but the leakages did not happen from NVIDIA\"; he admitted a code-of-conduct violation and submitted his resignation, and the board did not ask him to leave"
+      },
+      "summary": {
+        "he": "בעדותו בוועדת הבנקאות של הסנאט אמר הואנג תחת שבועה: ״לצערי, אני מאמין שמחשבים מוברחים עם השבבים שלנו בתוכם... הדליפות לא קרו מ-NVIDIA״, לפי wallstengine ב-{{time:oath}} וב-{{time:oath2}}. הוא גם אמר: ״הפרתי את קוד ההתנהגות. לקחתי את זה ברצינות רבה. הגשתי את התפטרותי. הדירקטוריון לא ביקש ממני לעזוב״, לפי wallstengine ב-{{time:resign}}. על Megaspeed הוא אמר: ״אגיע לשורש העניין״, לפי wallstengine ב-{{time:mega}}. NVIDIA שינתה את דיווח ההכנסות מסינגפור כדי להראות לאן השבבים נשלחו, והואנג הסכים למסור לסנאט נתוני הכנסות ומכירות מדרום-מזרח אסיה, לפי wallstengine ב-{{time:sg}}.",
+        "en": "In his Senate Banking Committee testimony, Huang said under oath: 'Regretfully, I do believe that computers are being smuggled with our chips in it... the leakages did not happen from NVIDIA,' per wallstengine at {{time:oath}} and {{time:oath2}}. He also said: 'I violated the code of conduct. I took it very seriously. I submitted my resignation. The board did not ask me to leave,' per wallstengine at {{time:resign}}. On Megaspeed he said: 'I will get to the bottom of this,' per wallstengine at {{time:mega}}. NVIDIA changed its Singapore revenue reporting to show where chips were shipped, and Huang agreed to give the Senate Southeast Asia revenue and chip-sales data, per wallstengine at {{time:sg}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:oath}}",
+        "url": "https://x.com/wallstengine/status/2128512312634142803"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:oath2}}",
+          "url": "https://x.com/wallstengine/status/2128512312634142803"
+        },
+        {
+          "name": "@wallstengine · {{time:resign}}",
+          "url": "https://x.com/wallstengine/status/2128525527795511429"
+        },
+        {
+          "name": "@wallstengine · {{time:mega}}",
+          "url": "https://x.com/wallstengine/status/2128516543638368614"
+        },
+        {
+          "name": "@wallstengine · {{time:sg}}",
+          "url": "https://x.com/wallstengine/status/2128513292645831111"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:green}}",
+          "url": "https://x.com/KobeissiLetter/status/2128521977589854444"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:spx}}",
+          "url": "https://x.com/KobeissiLetter/status/2128521977589854444"
+        }
+      ],
+      "timeRefs": {
+        "oath": {
+          "at": "2026-12-03T15:30:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oath2": {
+          "at": "2026-12-03T15:30:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "resign": {
+          "at": "2026-12-03T16:23:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mega": {
+          "at": "2026-12-03T15:47:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sg": {
+          "at": "2026-12-03T15:34:49+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "green": {
+          "at": "2026-12-03T16:09:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spx": {
+          "at": "2026-12-03T16:09:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מניית NVIDIA מחקה את כל הירידות והפכה לירוקה באמצע העדות, תוספת של כ-80 מיליארד דולר לשווי מתחילת העדות, וגם ה-S&P 500 מחק את הירידות באותה שעה, לפי KobeissiLetter ב-{{time:green}} וב-{{time:spx}}; בהמשך היא דעכה ונסגרה בירידה של 0.76% ל-150.57 דולר."
+        ],
+        "en": [
+          "NVIDIA stock erased all losses and turned green mid-testimony, adding about $80 billion in market value from the testimony's start, and the S&P 500 erased its losses in the same hour, per KobeissiLetter at {{time:green}} and {{time:spx}}; it later faded to close down 0.76% at $150.57."
+        ]
+      }
+    },
+    {
+      "id": "testimony-fallout",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "NVIDIA · ההדים",
+        "en": "NVIDIA · fallout"
+      },
+      "headline": {
+        "he": "טראמפ: ״חייבים לאפשר״ להואנג להוביל אם לא יימצא דבר חשוב; CBS: לוטניק וסגניו בלמו עשרות חקירות הברחה במשרד המסחר",
+        "en": "Trump: Huang \"must be allowed\" to lead if nothing important is found; CBS: Lutnick and his deputies impeded dozens of Commerce smuggling probes"
+      },
+      "summary": {
+        "he": "טראמפ אמר שיש ״לאפשר״ להואנג להמשיך להוביל את NVIDIA אם לא יימצא דבר חשוב, ושהחקירה צריכה להיות ״חזקה, קשוחה ותמציתית״, לפי KobeissiLetter ב-{{time:trump}} ו-wallstengine ב-{{time:trump2}}. לניו יורק טיימס הוא אמר שרפובליקנים חופשיים לחקור את NVIDIA ואת הואנג, לפי unusual_whales ב-{{time:nyt}}. ח״כ שרמן ביקש מראש המודיעין הלאומי לשלול את הסיווג הביטחוני של הואנג, במכתב מיום חמישי, לפי FirstSquawk ב-{{time:sherman}}.",
+        "en": "Trump said Huang \"must be allowed\" to keep leading NVIDIA if nothing important is found, and that the investigation should be \"strong, tough, and concise,\" per KobeissiLetter at {{time:trump}} and wallstengine at {{time:trump2}}. He told the New York Times that Republicans should feel free to investigate NVIDIA and Huang, per unusual_whales at {{time:nyt}}. Rep. Sherman asked the Director of National Intelligence to revoke Huang's security clearance, in a letter dated Thursday, per FirstSquawk at {{time:sherman}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:trump}}",
+        "url": "https://x.com/KobeissiLetter/status/2128527171966693655"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:trump2}}",
+          "url": "https://x.com/wallstengine/status/2128526685666722003"
+        },
+        {
+          "name": "@unusual_whales · {{time:nyt}}",
+          "url": "https://x.com/unusual_whales/status/2128606954549604432"
+        },
+        {
+          "name": "@FirstSquawk · {{time:sherman}}",
+          "url": "https://x.com/FirstSquawk/status/2128596750592303340"
+        },
+        {
+          "name": "@wallstengine · {{time:cbs}}",
+          "url": "https://x.com/wallstengine/status/2128519077119615211"
+        },
+        {
+          "name": "@wallstengine · {{time:cbs2}}",
+          "url": "https://x.com/wallstengine/status/2128519077119615211"
+        },
+        {
+          "name": "@unusual_whales · {{time:hold}}",
+          "url": "https://x.com/unusual_whales/status/2128559642922098866"
+        },
+        {
+          "name": "@DeItaone · {{time:hold2}}",
+          "url": "https://x.com/DeItaone/status/2128555272960377015"
+        }
+      ],
+      "timeRefs": {
+        "trump": {
+          "at": "2026-12-03T16:29:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump2": {
+          "at": "2026-12-03T16:28:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nyt": {
+          "at": "2026-12-03T21:47:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sherman": {
+          "at": "2026-12-03T21:06:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cbs": {
+          "at": "2026-12-03T15:57:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cbs2": {
+          "at": "2026-12-03T15:57:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hold": {
+          "at": "2026-12-03T18:39:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hold2": {
+          "at": "2026-12-03T18:21:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מקורות של CBS News: מזכיר המסחר לוטניק וסגניו בלמו חקירות של משרד המסחר בהברחת שבבים של NVIDIA - ״50 עד 60 חקירות״ שנחתכו; לוטניק אישר שהשימוע שלו ב-17 בדצמבר יהיה פומבי, לפי wallstengine ב-{{time:cbs}} וב-{{time:cbs2}}.",
+          "טראמפ אמר שהוא ממשיך לתמוך בהואנג; לפי גילויי ההון שלו, הוא רכש מאז ינואר 2025 עד 80.5 מיליון דולר במניות ובאג״ח של NVIDIA, לפי unusual_whales ב-{{time:hold}} ו-DeItaone ב-{{time:hold2}}."
+        ],
+        "en": [
+          "CBS News insiders: Commerce Secretary Lutnick and his deputies impeded Commerce Department probes into NVIDIA chip smuggling - \"50 to 60 investigations\" cut down; Lutnick confirmed his December 17 hearing will be public, per wallstengine at {{time:cbs}} and {{time:cbs2}}.",
+          "Trump said he continues to support Huang; per his financial disclosures he has bought up to $80.5 million in NVIDIA stock and debt since January 2025, per unusual_whales at {{time:hold}} and DeItaone at {{time:hold2}}."
+        ]
+      }
+    },
+    {
+      "id": "crypto-aftermath",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "קריפטו · היום שאחרי הבהלה",
+        "en": "Crypto · after the panic"
+      },
+      "headline": {
+        "he": "הביטקוין נפל עד 14% לשפל מאז אוגוסט 2024; ה-FT: ממצאי OpenAI ו-Anthropic לא שברו את RSA-2048, אך הם שהובילו לאזהרת ה-NSA",
+        "en": "Bitcoin fell as much as 14% to its lowest since August 2024; the FT: OpenAI and Anthropic findings did not break RSA-2048 but triggered the NSA warning"
+      },
+      "summary": {
+        "he": "הביטקוין נפל עד 14% במהלך היום לכ-52,859 דולר, השפל מאז אוגוסט 2024, לפי unusual_whales ב-{{time:btc}}. ב-24 השעות האחרונות בוצעו ליקווידציות של 2.64 מיליארד דולר אצל כ-309 אלף סוחרים, לפי Coinglass דרך unusual_whales ב-{{time:liq}}. לפי ה-FT, הממצאים של OpenAI ו-Anthropic לא שברו את הצפנת RSA-2048, אבל הם אלו שהובילו לאזהרת ה-NSA השבוע, לפי FirstSquawk ב-{{time:ft}}. מניית Strategy נסגרה בירידה של 15.5%.",
+        "en": "Bitcoin fell as much as 14% during the day to about $52,859, its lowest since August 2024, per unusual_whales at {{time:btc}}. Over 24 hours, $2.64 billion of positions were liquidated across about 309,000 traders, per Coinglass via unusual_whales at {{time:liq}}. Per the FT, OpenAI and Anthropic's AI discoveries did not break RSA-2048 encryption, but they triggered this week's NSA warning, per FirstSquawk at {{time:ft}}. Strategy stock closed down 15.5%."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:btc}}",
+        "url": "https://x.com/unusual_whales/status/2128567192405020731"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:liq}}",
+          "url": "https://x.com/unusual_whales/status/2128570715586617571"
+        },
+        {
+          "name": "@FirstSquawk · {{time:ft}}",
+          "url": "https://x.com/FirstSquawk/status/2128591739334344903"
+        },
+        {
+          "name": "@unusual_whales · {{time:poly}}",
+          "url": "https://x.com/unusual_whales/status/2128574803963785449"
+        }
+      ],
+      "timeRefs": {
+        "btc": {
+          "at": "2026-12-03T19:09:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "liq": {
+          "at": "2026-12-03T19:23:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ft": {
+          "at": "2026-12-03T20:46:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "poly": {
+          "at": "2026-12-03T19:39:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מורגן סטנלי: הקריפטו ״פצוע, לא שבור״. בחוזי Polymarket מתומחר סיכוי של 17% שמחשוב קוונטי ישבור את הביטקוין עד סוף 2027, לפי unusual_whales ב-{{time:poly}}; אלה חוזי תחזית ולא עובדה."
+        ],
+        "en": [
+          "Morgan Stanley: crypto is \"bruised, not broken.\" Polymarket contracts price a 17% chance that quantum computing breaks Bitcoin by end-2027, per unusual_whales at {{time:poly}}; these are prediction contracts, not fact."
+        ]
+      }
+    },
+    {
+      "id": "fed-rates",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "ריבית · תמחור העלאה",
+        "en": "Rates · hike pricing"
+      },
+      "headline": {
+        "he": "הסוחרים מתמחרים 93.5% סיכוי להעלאת ריבית ב-9.12, אחרי תביעות האבטלה הנמוכות מאז 1969; טראמפ: ארה״ב צריכה ריבית נמוכה יותר",
+        "en": "Traders price a 93.5% chance of a December 9 hike after the lowest jobless claims since 1969; Trump: the US should pay lower rates"
+      },
+      "summary": {
+        "he": "הסוחרים מתמחרים סיכוי של 93.5% להעלאת ריבית של הפד, אחרי שתביעות האבטלה ירדו לשפל מאז 1969, לפי FirstSquawk ב-{{time:odds}}. טראמפ אמר שארה״ב צריכה לשלם ריבית נמוכה יותר, וסיפר שנשיא הפד וורש התקשר אליו הבוקר ושיבח את הכלכלה האמריקאית, לפי FirstSquawk ב-{{time:trump}}.",
+        "en": "Traders are pricing a 93.5% chance of a Fed rate hike after jobless claims fell to their lowest since 1969, per FirstSquawk at {{time:odds}}. Trump said the US should be paying lower interest rates, and said Fed president Warsh called him this morning and praised the US economy, per FirstSquawk at {{time:trump}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:odds}}",
+        "url": "https://x.com/FirstSquawk/status/2128593865288585262"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:trump}}",
+          "url": "https://x.com/FirstSquawk/status/2128580269787750531"
+        }
+      ],
+      "timeRefs": {
+        "odds": {
+          "at": "2026-12-03T20:54:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump": {
+          "at": "2026-12-03T20:00:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "tesla-spacex",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "טסלה-SpaceX · שיחות מיזוג",
+        "en": "Tesla-SpaceX · merger talks"
+      },
+      "headline": {
+        "he": "CNBC: טסלה ו-SpaceX ״ממהרות״ לסגור מיזוג במניות עד חג המולד, חברה של מעל 3.5 טריליון דולר; יו״רית טסלה: עוד לא הגענו להסכם",
+        "en": "CNBC: Tesla and SpaceX are \"rushing\" to close an all-stock merger by Christmas, a company worth over $3.5 trillion; Tesla's chair: we have not reached agreement"
+      },
+      "summary": {
+        "he": "טסלה ו-SpaceX ״ממהרות״ לסכם תנאים למיזוג במניות עד חג המולד, בשווי משולב של מעל 3.5 טריליון דולר, הגדול בהיסטוריה, כך דיווחה CNBC לפי KobeissiLetter ב-{{time:cnbc}}, unusual_whales ב-{{time:cnbc2}} ו-FirstSquawk ב-{{time:cnbc3}}; לא נחתם הסכם. יו״רית טסלה רובין דנהולם אמרה באסיפה השנתית: ״עוד לא הגענו להסכם. ואי אפשר להבטיח שנגיע. לא נתייחס לנושא היום״, לפי wallstengine ב-{{time:denholm}}. בחוזי Kalshi מתומחר סיכוי של 85% למיזוג עד 16 בינואר, לפי wallstengine ב-{{time:kalshi}}; אלה חוזי תחזית.",
+        "en": "Tesla and SpaceX are \"rushing\" to agree terms on an all-stock merger before Christmas, at a combined value over $3.5 trillion, the largest in history, CNBC reported per KobeissiLetter at {{time:cnbc}}, unusual_whales at {{time:cnbc2}} and FirstSquawk at {{time:cnbc3}}; no agreement has been signed. Tesla chair Robyn Denholm said at the annual meeting: \"We have not yet reached agreement. And we cannot guarantee that we will. We will not be addressing this topic today,\" per wallstengine at {{time:denholm}}. Kalshi contracts price an 85% chance of a merger by January 16, per wallstengine at {{time:kalshi}}; these are prediction contracts."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:cnbc}}",
+        "url": "https://x.com/KobeissiLetter/status/2128577481846219103"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:cnbc2}}",
+          "url": "https://x.com/unusual_whales/status/2128580279107522657"
+        },
+        {
+          "name": "@FirstSquawk · {{time:cnbc3}}",
+          "url": "https://x.com/FirstSquawk/status/2128576178361651695"
+        },
+        {
+          "name": "@wallstengine · {{time:denholm}}",
+          "url": "https://x.com/wallstengine/status/2128597228386492607"
+        },
+        {
+          "name": "@wallstengine · {{time:kalshi}}",
+          "url": "https://x.com/wallstengine/status/2128534562649309349"
+        },
+        {
+          "name": "@wallstengine · {{time:pay}}",
+          "url": "https://x.com/wallstengine/status/2128599618946777510"
+        },
+        {
+          "name": "@unusual_whales · {{time:pay2}}",
+          "url": "https://x.com/unusual_whales/status/2128599885092094153"
+        }
+      ],
+      "timeRefs": {
+        "cnbc": {
+          "at": "2026-12-03T19:49:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cnbc2": {
+          "at": "2026-12-03T20:01:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cnbc3": {
+          "at": "2026-12-03T19:44:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "denholm": {
+          "at": "2026-12-03T21:08:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kalshi": {
+          "at": "2026-12-03T16:59:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pay": {
+          "at": "2026-12-03T21:17:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pay2": {
+          "at": "2026-12-03T21:18:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "בעלי מניות טסלה אישרו בהצבעה מייעצת לא מחייבת את חבילת השכר של מאסק ל-2025, 158.4 מיליארד דולר לפי הפרוקסי, לפי wallstengine ב-{{time:pay}} ו-unusual_whales ב-{{time:pay2}}. טסלה נסגרה שטוחה (+0.04%)."
+        ],
+        "en": [
+          "Tesla shareholders approved Musk's 2025 pay package, $158.4 billion per the proxy, in a non-binding advisory vote, per wallstengine at {{time:pay}} and unusual_whales at {{time:pay2}}. Tesla closed flat (+0.04%)."
+        ]
+      }
+    },
+    {
+      "id": "cyber-ai-winners",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "סייבר ו-AI · המנצחים",
+        "en": "Cyber and AI · the winners"
+      },
+      "headline": {
+        "he": "Cloudflare נסגרה בזינוק של 13.2% לאזור שיא; Anthropic עלתה 7% לשיא והשלימה 62% מהשפל של 25 בנובמבר",
+        "en": "Cloudflare closed up 13.2% in record territory; Anthropic rose 7% to a record, completing a 62% run off its November 25 low"
+      },
+      "summary": {
+        "he": "Cloudflare נסגרה בעלייה של 13.2% ל-373.65 דולר, באזור שיא, והשלימה עלייה של 30% בשבוע, לפי KobeissiLetter ב-{{time:net}}. Anthropic עלתה 7% במהלך היום לשיא, 62% מעל השפל של 25 בנובמבר, לפי KobeissiLetter ב-{{time:ant}}.",
+        "en": "Cloudflare closed up 13.2% at $373.65, in record territory, completing a 30% weekly gain, per KobeissiLetter at {{time:net}}. Anthropic rose 7% during the day to a record, 62% off its November 25 low, per KobeissiLetter at {{time:ant}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:net}}",
+        "url": "https://x.com/KobeissiLetter/status/2128503466175922676"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:ant}}",
+          "url": "https://x.com/KobeissiLetter/status/2128498356489974269"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:ew}}",
+          "url": "https://x.com/KobeissiLetter/status/2128593241419452556"
+        }
+      ],
+      "timeRefs": {
+        "net": {
+          "at": "2026-12-03T14:55:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ant": {
+          "at": "2026-12-03T14:35:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ew": {
+          "at": "2026-12-03T20:52:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מדד ה-S&P 500 השווה-משקל עולה על המדד הרגיל ב-4.2 נקודות אחוז במחצית השנייה של 2026, הפער החצי-שנתי הגדול מאז 2009, לפי KobeissiLetter ב-{{time:ew}}.",
+          "מטא שוקלת מכשיר דמוי-סמארטפון סביב סוכן ה-Muse AI שלה, לפי בלומברג דרך wallstengine. הסינית MiniMax חשפה את M4, מודל של 2.74 טריליון פרמטרים שרץ על שבבי Huawei Ascend, לפי wallstengine."
+        ],
+        "en": [
+          "The equal-weight S&P 500 is outperforming the cap-weighted index by 4.2 percentage points in H2 2026, the largest semi-annual gap since 2009, per KobeissiLetter at {{time:ew}}.",
+          "Meta is considering a smartphone-like device around its Muse AI agent, per Bloomberg via wallstengine. China's MiniMax unveiled M4, a 2.74-trillion-parameter model running on Huawei Ascend chips, per wallstengine."
+        ]
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · זינוק בבורסה",
+        "en": "Israel · TASE surges"
+      },
+      "headline": {
+        "he": "בורסת תל אביב זינקה: ת״א 35 עלה 3.37% ות״א 125 עלה 3.30%, ושווי השוק מתקרב ל-3.2 טריליון ש״ח; הרקע - ההיתכנות הפוליטית",
+        "en": "The Tel Aviv Stock Exchange surged: TA-35 up 3.37% and TA-125 up 3.30%, with market cap nearing 3.2 trillion shekels, on the political momentum"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב נסגרה בזינוק על רקע היתכנות הרכבת קואליציה: ת״א 35 עלה 3.37% ות״א 125 עלה 3.30%, בהובלת הביטוח והפיננסיים, ושווי השוק בשיא ומתקרב ל-3.2 טריליון ש״ח, לפי TASE_IL ב-{{time:tase}}. שער גלובס: מנהלי עסקים בכירים מזהירים את הממשלה הבאה מסנקציות על כלכלת ישראל, לפי globesnews ב-{{time:globes}}.",
+        "en": "The Tel Aviv exchange closed sharply higher on coalition-formation feasibility: the TA-35 rose 3.37% and the TA-125 3.30%, led by insurance and financials, with market cap at a record and approaching 3.2 trillion shekels, per TASE_IL at {{time:tase}}. The Globes front page: top business leaders are urgently warning the next government of sanctions threatening Israel's economy, per globesnews at {{time:globes}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2128525777868128596"
+      },
+      "secondarySources": [
+        {
+          "name": "@globesnews · {{time:globes}}",
+          "url": "https://x.com/globesnews/status/2128550952349188279"
+        },
+        {
+          "name": "@calcalist · {{time:il}}",
+          "url": "https://x.com/calcalist/status/2128559565944008745"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-03T16:24:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "globes": {
+          "at": "2026-12-03T18:04:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "il": {
+          "at": "2026-12-03T18:38:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הואנג אמר בשימוע שהמרכז הישראלי של NVIDIA גדל מ-2,500 עובדי מלאנוקס בעת הרכישה ל-7,000 עובדים היום, לפי כלכליסט ב-{{time:il}}."
+        ],
+        "en": [
+          "Huang said at the hearing that NVIDIA's Israeli center grew from 2,500 Mellanox employees at acquisition to 7,000 today, per Calcalist at {{time:il}}."
+        ]
+      }
+    },
+    {
+      "id": "policy-briefs",
+      "section": "geopolitics",
+      "priority": 9,
+      "kicker": {
+        "he": "וושינגטון · הסכם רכב סיני, חנינות, אוסקר",
+        "en": "Washington · Chinese-car ban, pardons, Oscars"
+      },
+      "headline": {
+        "he": "הסכם דו-מפלגתי לאסור כלי רכב סיניים בארה״ב עד 2042 לפחות; טראמפ צפוי להוציא מעל 60 חנינות; YouTube רכשה את האוסקר ב-415 מיליון דולר",
+        "en": "Bipartisan deal to ban Chinese vehicles in the US until at least 2042; Trump expected to issue over 60 pardons; YouTube bought the Oscars for $415 million"
+      },
+      "summary": {
+        "he": "הושג הסכם דו-מפלגתי ודו-ביתי לאסור כלי רכב סיניים בארה״ב עד 2042 לפחות, לפי FirstSquawk ב-{{time:cars}} ו-unusual_whales ב-{{time:cars2}}. טראמפ צפוי להוציא יותר מ-60 חנינות וקיצוצי עונש, לפי CBS דרך FirstSquawk ב-{{time:pardon}}. YouTube תשלם 415 מיליון דולר על חמש שנים החל מ-2029 על זכויות בלעדיות עולמיות לטקס האוסקר, אחרי יותר מ-50 שנה ב-ABC, לפי ה-WSJ דרך FirstSquawk ב-{{time:oscars}} ו-unusual_whales ב-{{time:oscars2}}.",
+        "en": "A bipartisan, bicameral deal was reached to ban Chinese vehicles from the US until at least 2042, per FirstSquawk at {{time:cars}} and unusual_whales at {{time:cars2}}. Trump is expected to issue more than 60 pardons and commutations, per CBS via FirstSquawk at {{time:pardon}}. YouTube will pay $415 million over five years from 2029 for exclusive worldwide Oscars rights, after more than 50 years on ABC, per the WSJ via FirstSquawk at {{time:oscars}} and unusual_whales at {{time:oscars2}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:cars}}",
+        "url": "https://x.com/FirstSquawk/status/2128596707281903811"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:cars2}}",
+          "url": "https://x.com/unusual_whales/status/2128597054339604776"
+        },
+        {
+          "name": "@FirstSquawk · {{time:pardon}}",
+          "url": "https://x.com/FirstSquawk/status/2128567102189748586"
+        },
+        {
+          "name": "@FirstSquawk · {{time:oscars}}",
+          "url": "https://x.com/FirstSquawk/status/2128562247098351676"
+        },
+        {
+          "name": "@unusual_whales · {{time:oscars2}}",
+          "url": "https://x.com/unusual_whales/status/2128563620942696911"
+        }
+      ],
+      "timeRefs": {
+        "cars": {
+          "at": "2026-12-03T21:06:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cars2": {
+          "at": "2026-12-03T21:07:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pardon": {
+          "at": "2026-12-03T19:08:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oscars": {
+          "at": "2026-12-03T18:49:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oscars2": {
+          "at": "2026-12-03T18:54:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "אחרי הסגירה: Samsara גברה על התחזיות והעלתה את התחזית השנתית מעל הצפי, וגם Veeva גברה, לפי wallstengine."
+        ],
+        "en": [
+          "After the bell: Samsara beat and guided the year above estimates, and Veeva also beat, per wallstengine."
+        ]
+      }
+    }
+  ]
+}
