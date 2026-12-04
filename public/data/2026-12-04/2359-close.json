@@ -1,0 +1,433 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 31,
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "NVIDIA חשפה חולשות מהותיות אחרי הסגירה, ווול סטריט סגרה בירידות חדות",
+    "en": "NVIDIA disclosed material weaknesses after the close, and Wall Street closed sharply lower"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה בירידה של 1.47% ב-S&P ו-2.37% בנאסד״ק, אך השבוע נסגר כמעט שטוח. אחרי הסגירה NVIDIA דחתה את הדו״ח הרבעוני וחשפה חולשות מהותיות בבקרות הפנימיות.",
+    "en": "Wall Street closed down 1.47% on the S&P and 2.37% on the Nasdaq, yet the week ended nearly flat. After the close NVIDIA delayed its quarterly filing and disclosed material weaknesses in internal controls."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "BTC-USD"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "nvidia-10q",
+      "section": "tech",
+      "priority": 1,
+      "kicker": {
+        "he": "NVIDIA · אחרי הסגירה",
+        "en": "NVIDIA · after the close"
+      },
+      "headline": {
+        "he": "NVIDIA לא הגישה את הדו״ח הרבעוני במועד וחשפה חולשות מהותיות בבקרות הפנימיות",
+        "en": "NVIDIA missed its quarterly filing deadline and disclosed material weaknesses in internal controls"
+      },
+      "summary": {
+        "he": "אחרי הסגירה נמסר ש-NVIDIA לא הספיקה להגיש את דו״ח ה-10-Q עד המועד האחרון, 17:30 שעון ניו יורק, וצפויה להגיש אותו בתוך ההארכה הרגילה של חמישה ימים, עד 9 בדצמבר, יום החלטת הריבית, לפי KobeissiLetter ב-{{time:delay}} ו-wallstengine ב-{{time:delay2}}. בדיווח ל-SEC נחשפו חולשות מהותיות בבקרות הפנימיות על הדיווח הכספי, כולל שההנהלה הבכירה לא קבעה טון הולם מלמעלה ולא גילתה קשרים כנדרש, לפי wallstengine ב-{{time:weak}} ו-KobeissiLetter ב-{{time:weak2}}. לא זוהו טעויות בדוחות שכבר פורסמו. חקירת הדירקטוריון כוללת גם את מנהל המכירות לשעבר אג׳אי פורי, בקשר לקשר עם בכירת מכירות לשעבר בסופר מיקרו, לפי wallstengine ב-{{time:puri}}.",
+        "en": "After the close it emerged that NVIDIA could not file its 10-Q by the 5:30 PM New York deadline and expects to file within the standard five-day extension, by December 9, the day of the Fed decision, per KobeissiLetter at {{time:delay}} and wallstengine at {{time:delay2}}. The SEC filing disclosed material weaknesses in internal controls over financial reporting, including that senior management failed to set an appropriate tone at the top and did not disclose relationships as required, per wallstengine at {{time:weak}} and KobeissiLetter at {{time:weak2}}. No misstatements of previously issued financial statements were identified. The board investigation also covers former sales chief Ajay Puri over a relationship with a former sales leader at Super Micro Computer, per wallstengine at {{time:puri}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:delay}}",
+        "url": "https://x.com/KobeissiLetter/status/2128971250064388556"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:delay2}}",
+          "url": "https://x.com/wallstengine/status/2128970480057237956"
+        },
+        {
+          "name": "@wallstengine · {{time:weak}}",
+          "url": "https://x.com/wallstengine/status/2128969812609290667"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:weak2}}",
+          "url": "https://x.com/KobeissiLetter/status/2128972322115584353"
+        },
+        {
+          "name": "@wallstengine · {{time:puri}}",
+          "url": "https://x.com/wallstengine/status/2128972110504890739"
+        },
+        {
+          "name": "@DeItaone · {{time:huang}}",
+          "url": "https://x.com/DeItaone/status/2128911922594562492"
+        },
+        {
+          "name": "@DeItaone · {{time:cbs}}",
+          "url": "https://x.com/DeItaone/status/2128882519919530422"
+        }
+      ],
+      "timeRefs": {
+        "delay": {
+          "at": "2026-12-04T21:54:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "delay2": {
+          "at": "2026-12-04T21:51:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "weak": {
+          "at": "2026-12-04T21:48:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "weak2": {
+          "at": "2026-12-04T21:58:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "puri": {
+          "at": "2026-12-04T21:58:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "huang": {
+          "at": "2026-12-04T17:58:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cbs": {
+          "at": "2026-12-04T16:02:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מוקדם יותר ביום דיווח ה-NYT, דרך DeItaone, שהסיווג הביטחוני של ג׳נסן הואנג בוטל בעקבות התפטרותו הזמנית בנובמבר, וחקירת CBS הצביעה על כך שמפיצה מרכזית של NVIDIA בדרום-מזרח אסיה, VSTECS, בבעלות חלקית של חברה סינית בשליטת המדינה, לפי DeItaone ב-{{time:huang}} וב-{{time:cbs}}."
+        ],
+        "en": [
+          "Earlier in the day the NYT reported, via DeItaone, that Jensen Huang's US security clearance was deactivated following his temporary resignation in November, and a CBS investigation found that a core NVIDIA distributor in Southeast Asia, VSTECS, is partly owned by a Chinese state-controlled company, per DeItaone at {{time:huang}} and {{time:cbs}}."
+        ]
+      },
+      "isLead": true
+    },
+    {
+      "id": "market-close",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט סגרה בירידות חדות: נאסד״ק ירד 2.37% ו-S&P 1.47%, אך השבוע נסגר כמעט ללא שינוי",
+        "en": "Wall Street closed sharply lower: Nasdaq fell 2.37% and the S&P 1.47%, yet the week ended nearly flat"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC שנקראו בסריקת האספן, ה-S&P 500 סגר על 7,297.07 (ירידה של 1.47%), הנאסד״ק על 24,186.78 (ירידה של 2.37%), הדאו על 50,760.79 (ירידה של 0.77%) והנאסד״ק 100 על 26,895.39 (ירידה של 2.59%). ה-VIX עלה 17.4% ל-21.67, והזהב עלה 1.2% ל-3,816 דולר. המספרים של CNBC מאוחרים יותר מההדפסות הלא-רשמיות הראשונות, וייתכנו תיקונים קטנים. שבועית, ה-S&P ירד 0.01%, הנאסד״ק עלה 0.24% והדאו ירד 0.03%, ״כמעט אפס תנועה נטו אחרי אחד השבועות העמוסים בשנה״, לפי KobeissiLetter ב-{{time:week}}. נפט WTI נסגר על 83.15 דולר לחבית, ירידה של 1.4%, לפי FirstSquawk ב-{{time:wti}}.",
+        "en": "Per CNBC data read in the collector scan, the S&P 500 closed at 7,297.07 (down 1.47%), the Nasdaq at 24,186.78 (down 2.37%), the Dow at 50,760.79 (down 0.77%) and the Nasdaq 100 at 26,895.39 (down 2.59%). The VIX rose 17.4% to 21.67 and gold rose 1.2% to $3,816. The CNBC numbers are later than the first unofficial prints, and small revisions are possible. For the week, the S&P fell 0.01%, the Nasdaq rose 0.24% and the Dow fell 0.03%, \"effectively zero net movement after one of the most eventful weeks of the year,\" per KobeissiLetter at {{time:week}}. WTI crude settled at $83.15 a barrel, down 1.4%, per FirstSquawk at {{time:wti}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:week}}",
+        "url": "https://x.com/KobeissiLetter/status/2128959465185571311"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:wti}}",
+          "url": "https://x.com/FirstSquawk/status/2128938615556432340"
+        },
+        {
+          "name": "@FirstSquawk · {{time:recap}}",
+          "url": "https://x.com/FirstSquawk/status/2128966570772975662"
+        }
+      ],
+      "timeRefs": {
+        "week": {
+          "at": "2026-12-04T21:07:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wti": {
+          "at": "2026-12-04T19:44:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "recap": {
+          "at": "2026-12-04T21:35:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "ה-VIX ונתוני הזהב הם נתוני ספק (CNBC) ולא נתוני בורסה."
+        ],
+        "en": [
+          "The VIX and gold figures are vendor (CNBC) data, not exchange data."
+        ]
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "day-recap",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "היום · תעסוקה והריבית",
+        "en": "The day · jobs and the Fed"
+      },
+      "headline": {
+        "he": "דו״ח התעסוקה השלילי וההשפעה של NVIDIA הכבידו על השוק, אך התמחור של העלאת ריבית ב-9.12 נשאר",
+        "en": "The negative jobs report and NVIDIA weighed on the market, yet pricing for a December 9 hike held"
+      },
+      "summary": {
+        "he": "התשואות ירדו וציפיות העלאת הריבית התמתנו אחרי דו״ח התעסוקה, אבל השוק עדיין מתמחר העלאה של 25 נקודות בסיס בשבוע הבא, ואורקל ירדה 9.4% ביום, לפי FirstSquawk ב-{{time:recap2}}. טראמפ אמר שהצמיחה יכולה להגיע ל-20% אם הפד יוריד ריבית, לפי wallstengine ב-{{time:trump}}.",
+        "en": "Yields eased and rate-hike expectations moderated after the jobs report, but the market still prices a 25 basis point hike next week, and Oracle fell 9.4% on the day, per FirstSquawk at {{time:recap2}}. Trump said growth could reach 20% if the Fed cut rates, per wallstengine at {{time:trump}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:recap2}}",
+        "url": "https://x.com/FirstSquawk/status/2128969314879635506"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:trump}}",
+          "url": "https://x.com/wallstengine/status/2128949373950406742"
+        }
+      ],
+      "timeRefs": {
+        "recap2": {
+          "at": "2026-12-04T21:46:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump": {
+          "at": "2026-12-04T20:27:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "crypto-slide",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "קריפטו · מתחת ל-50 אלף",
+        "en": "Crypto · below $50K"
+      },
+      "headline": {
+        "he": "הביטקוין ירד מתחת ל-50 אלף דולר לראשונה מאז אוגוסט 2024, ושווי שוק הקריפטו נמחק ב-2.5 טריליון דולר מהשיא",
+        "en": "Bitcoin fell below $50,000 for the first time since August 2024, and the crypto market has erased $2.5 trillion from its peak"
+      },
+      "summary": {
+        "he": "הביטקוין ירד מתחת ל-50 אלף דולר לראשונה מאז אוגוסט 2024, ושוויו ירד מתחת לטריליון דולר, כ-975 מיליארד, לפי KobeissiLetter ב-{{time:btc}} ו-unusual_whales ב-{{time:btc2}}. מדד ה-RSI היומי שלו על 14, הנמוך ביותר מאז נובמבר 2018, לפי KobeissiLetter ב-{{time:rsi}}. שוק הקריפטו כולו איבד כ-2.5 טריליון דולר, 59%, מהשיא של אוקטובר 2025, לפי KobeissiLetter ב-{{time:cap}}. מניית MSTR ירדה כ-10%, עם הפסדים לא ממומשים של כ-23 מיליארד דולר על אחזקות הביטקוין, לפי KobeissiLetter ב-{{time:mstr}}. Gemini מסרה שהיא בטוחה שהקריפטוגרפיה של העקומה האליפטית לא נשברה, לפי DeItaone ב-{{time:gem}}.",
+        "en": "Bitcoin fell below $50,000 for the first time since August 2024 and its market cap dropped below $1 trillion, about $975 billion, per KobeissiLetter at {{time:btc}} and unusual_whales at {{time:btc2}}. Its daily RSI is at 14, the lowest since November 2018, per KobeissiLetter at {{time:rsi}}. The whole crypto market has lost about $2.5 trillion, 59%, from its October 2025 high, per KobeissiLetter at {{time:cap}}. MSTR fell about 10%, with unrealized losses of about $23 billion on its bitcoin holdings, per KobeissiLetter at {{time:mstr}}. Gemini said it is confident that elliptic curve cryptography is not broken, per DeItaone at {{time:gem}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:btc}}",
+        "url": "https://x.com/KobeissiLetter/status/2128913150842159309"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:btc2}}",
+          "url": "https://x.com/unusual_whales/status/2128965258916286700"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:rsi}}",
+          "url": "https://x.com/KobeissiLetter/status/2128967505230094362"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:cap}}",
+          "url": "https://x.com/KobeissiLetter/status/2128914383111942193"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:mstr}}",
+          "url": "https://x.com/KobeissiLetter/status/2128930687721877601"
+        },
+        {
+          "name": "@DeItaone · {{time:gem}}",
+          "url": "https://x.com/DeItaone/status/2128903441556832596"
+        }
+      ],
+      "timeRefs": {
+        "btc": {
+          "at": "2026-12-04T18:03:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "btc2": {
+          "at": "2026-12-04T21:30:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rsi": {
+          "at": "2026-12-04T21:39:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cap": {
+          "at": "2026-12-04T18:08:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mstr": {
+          "at": "2026-12-04T19:13:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gem": {
+          "at": "2026-12-04T17:25:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ai-trade",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "AI · מימון וארגון",
+        "en": "AI · financing and structure"
+      },
+      "headline": {
+        "he": "OpenAI נערכת לפעול כחברה ציבורית, ו-SpaceX הגדילה עסקת מימון GPU עם אפולו ל-51.3 מיליארד דולר",
+        "en": "OpenAI is preparing to operate as a public company, and SpaceX enlarged its GPU financing deal with Apollo to $51.3 billion"
+      },
+      "summary": {
+        "he": "לפי CNBC, דרך unusual_whales ב-{{time:oai}}, OpenAI אמרה לעובדים להתכונן לפעול כחברה ציבורית ולהתמקד בהכנסות. SpaceX סגרה עסקת מימון GPU מוגדלת עם אפולו: ישות בניהול אפולו קונה עד 51.3 מיליארד דולר של מערכי GPU ומשכירה אותם ל-SpaceX, כאשר 43.6 מיליארד מומנו, לעומת 40 מיליארד קודם, לפי wallstengine ב-{{time:spx}}.",
+        "en": "Per CNBC, via unusual_whales at {{time:oai}}, OpenAI told staff to prepare to operate as a public company and focus on revenue. SpaceX finalized a larger GPU financing deal with Apollo: an Apollo-managed entity buys up to $51.3 billion of GPU pods and leases them to SpaceX, with $43.6 billion financed, up from $40 billion, per wallstengine at {{time:spx}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:oai}}",
+        "url": "https://x.com/unusual_whales/status/2128945355668726177"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:spx}}",
+          "url": "https://x.com/wallstengine/status/2128962789381443619"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:mmf}}",
+          "url": "https://x.com/KobeissiLetter/status/2128915487631225258"
+        },
+        {
+          "name": "@wallstengine · {{time:scale}}",
+          "url": "https://x.com/wallstengine/status/2128963297919811976"
+        }
+      ],
+      "timeRefs": {
+        "oai": {
+          "at": "2026-12-04T20:11:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spx": {
+          "at": "2026-12-04T21:20:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mmf": {
+          "at": "2026-12-04T18:13:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "scale": {
+          "at": "2026-12-04T21:22:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "קרנות הכסף בארה״ב הוסיפו 94 מיליארד דולר בשבוע שהסתיים ב-1.12 ובשיא של 8.5 טריליון דולר, לפי KobeissiLetter ב-{{time:mmf}}.",
+          "Scale AI מפטרת עשרות עובדים בצוות נתוני הגבול ועוברת ל-AI מותאם, לפי wallstengine ב-{{time:scale}}."
+        ],
+        "en": [
+          "US money market funds added $94 billion in the week to December 1, to a record $8.5 trillion, per KobeissiLetter at {{time:mmf}}.",
+          "Scale AI is laying off dozens on its frontier data team and shifting to custom AI, per wallstengine at {{time:scale}}."
+        ]
+      }
+    },
+    {
+      "id": "geo-briefs",
+      "section": "geopolitics",
+      "priority": 6,
+      "kicker": {
+        "he": "עולם · קצרים",
+        "en": "World · briefs"
+      },
+      "headline": {
+        "he": "ה-NYT: סין ככל הנראה מאחורי הפריצות האחרונות לגופי ממשל אמריקאים; ונס נפגש עם בכירים מקטאר ומהאמירויות בנושא איראן",
+        "en": "NYT: China is likely behind the recent hacks of US government agencies; Vance met Qatari and UAE officials on Iran"
+      },
+      "summary": {
+        "he": "לפי ה-NYT, דרך unusual_whales ב-{{time:hack}} ו-LiveSquawk ב-{{time:hack2}}, סין ככל הנראה אחראית לפריצות האחרונות למספר גופי ממשל אמריקאים. לפי Axios, דרך FirstSquawk ב-{{time:vance}}, סגן הנשיא ונס נפגש עם בכירים מקטאר ומהאמירויות כדי לתאם מהלך דיפלומטי מול איראן. האיחוד האירופי מתכוון לצמצם בחדות את היצוא של מינרלים קריטיים ופסולת מתכת כדי להפחית את התלות בסין, לפי Politico דרך FirstSquawk ב-{{time:eu}}.",
+        "en": "Per the NYT, via unusual_whales at {{time:hack}} and LiveSquawk at {{time:hack2}}, China is likely responsible for the recent hacks of several US government agencies. Per Axios, via FirstSquawk at {{time:vance}}, Vice President Vance met Qatari and UAE officials to coordinate diplomatic outreach to Iran. The EU plans to sharply cut exports of critical minerals and scrap metal to reduce dependence on China, per Politico via FirstSquawk at {{time:eu}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:hack}}",
+        "url": "https://x.com/unusual_whales/status/2128950034263937269"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:hack2}}",
+          "url": "https://x.com/LiveSquawk/status/2128948838128058521"
+        },
+        {
+          "name": "@FirstSquawk · {{time:vance}}",
+          "url": "https://x.com/FirstSquawk/status/2128926824403206544"
+        },
+        {
+          "name": "@FirstSquawk · {{time:eu}}",
+          "url": "https://x.com/FirstSquawk/status/2128912268780007446"
+        }
+      ],
+      "timeRefs": {
+        "hack": {
+          "at": "2026-12-04T20:30:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hack2": {
+          "at": "2026-12-04T20:25:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vance": {
+          "at": "2026-12-04T18:58:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "eu": {
+          "at": "2026-12-04T18:00:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
