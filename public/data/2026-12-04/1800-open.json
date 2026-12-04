@@ -1,0 +1,649 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 30,
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "דו״ח תעסוקה שלילי, תמחור הריבית לא זז, ו-NVIDIA צוללת על דיווח Semafor",
+    "en": "A negative jobs report, rate pricing unmoved, and NVIDIA sinking on the Semafor report"
+  },
+  "topSummary": {
+    "he": "הכלכלה האמריקאית איבדה 6,000 משרות בנובמבר מול ציפייה לתוספת, אך סיכויי העלאת הריבית נשארו 95%. NVIDIA צללה 8.3% על דיווח שהיא תדחה את דו״ח ה-10-Q שלה.",
+    "en": "The US economy lost 6,000 jobs in November against expectations for gains, yet hike odds held at 95%. NVIDIA sank 8.3% on a report it will delay its 10-Q filing."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "BTC-USD",
+    "TSLA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "jobs-report",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "תעסוקה · דו״ח הפוך",
+        "en": "Jobs · a shock report"
+      },
+      "headline": {
+        "he": "דו״ח התעסוקה ההפוך: הכלכלה איבדה 6,000 משרות בנובמבר מול ציפייה לתוספת של כ-90 אלף",
+        "en": "The shock jobs report: the economy lost 6,000 jobs in November against expectations for about 90,000 added"
+      },
+      "summary": {
+        "he": "דו״ח התעסוקה לנובמבר הראה איבוד של 6,000 משרות מול קונצנזוס של תוספת 88-92 אלף, לפי LiveSquawk ב-{{time:nfp}} ו-DeItaone ב-{{time:nfp2}}. אוקטובר תוקן מטה ל-144 אלף וספטמבר ל-3,000, תיקונים משולבים של מינוס 78 אלף. התעסוקה הפרטית הוסיפה 6,000 בלבד והממשלתית איבדה 12,000, לפי LiveSquawk ב-{{time:private}}. זו הפעם השלישית השנה עם מספר שלילי, לפי StockMKTNewz ב-{{time:third}}.",
+        "en": "The November jobs report showed a loss of 6,000 jobs against a consensus of 88-92 thousand added, per LiveSquawk at {{time:nfp}} and DeItaone at {{time:nfp2}}. October was revised down to 144K and September to 3K, combined revisions of minus 78K. Private payrolls added just 6K and government lost 12K, per LiveSquawk at {{time:private}}. This is the third negative print this year, per StockMKTNewz at {{time:third}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:nfp}}",
+        "url": "https://x.com/LiveSquawk/status/2128845622132535748"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:nfp2}}",
+          "url": "https://x.com/DeItaone/status/2128844598336188571"
+        },
+        {
+          "name": "@LiveSquawk · {{time:private}}",
+          "url": "https://x.com/LiveSquawk/status/2128845642071978119"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:third}}",
+          "url": "https://x.com/StockMKTNewz/status/2128848598276411646"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:gold}}",
+          "url": "https://x.com/KobeissiLetter/status/2128845448265990201"
+        },
+        {
+          "name": "@DeItaone · {{time:gold2}}",
+          "url": "https://x.com/DeItaone/status/2128844769849983130"
+        },
+        {
+          "name": "@LiveSquawk · {{time:umich}}",
+          "url": "https://x.com/LiveSquawk/status/2128867209170522270"
+        },
+        {
+          "name": "@DeItaone · {{time:umich2}}",
+          "url": "https://x.com/DeItaone/status/2128867067382128810"
+        }
+      ],
+      "timeRefs": {
+        "nfp": {
+          "at": "2026-12-04T13:35:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nfp2": {
+          "at": "2026-12-04T13:31:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "private": {
+          "at": "2026-12-04T13:35:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "third": {
+          "at": "2026-12-04T13:47:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold": {
+          "at": "2026-12-04T13:34:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold2": {
+          "at": "2026-12-04T13:31:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "umich": {
+          "at": "2026-12-04T15:01:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "umich2": {
+          "at": "2026-12-04T15:00:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "הזהב והכסף עלו בתגובה לנתון, והזהב צמצם ירידות ל-0.8% סביב 3,705 דולר, לפי KobeissiLetter ב-{{time:gold}} ו-DeItaone ב-{{time:gold2}}.",
+          "סנטימנט הצרכנים של מישיגן לדצמבר קפץ ל-55.7, הגבוה מאז פברואר, וציפיות האינפלציה לשנה ירדו ל-3.5%, הנמוך בסקר, לפי LiveSquawk ב-{{time:umich}} ו-DeItaone ב-{{time:umich2}}."
+        ],
+        "en": [
+          "Gold and silver rose in response to the data, with spot gold paring losses to -0.8% around $3,705, per KobeissiLetter at {{time:gold}} and DeItaone at {{time:gold2}}.",
+          "Preliminary December Michigan consumer sentiment jumped to 55.7, the highest since February, and one-year inflation expectations fell to 3.5%, per LiveSquawk at {{time:umich}} and DeItaone at {{time:umich2}}."
+        ]
+      },
+      "isLead": true
+    },
+    {
+      "id": "market-open",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "המסחר כעת · ירידות חדות",
+        "en": "Trading now · sharp losses"
+      },
+      "headline": {
+        "he": "ב-17:14 שעון ישראל: הנאסד״ק ירד 2.37%, ה-S&P ירד 1.10%, הדאו שטוח, וה-VIX קפץ 16% - נתוני CNBC, ספק מידע",
+        "en": "As of 5:14 PM Israel time: the Nasdaq fell 2.37%, the S&P 1.10%, the Dow was flat, and the VIX jumped 16% - CNBC data, a vendor"
+      },
+      "summary": {
+        "he": "בסביבות 17:10-17:14 שעון ישראל הנאסד״ק ירד 2.37% ל-24,186.25, ה-S&P 500 ירד 1.10% ל-7,324.25, והדאו ירד 0.03% ל-51,142.43, לפי נתוני CNBC בסריקת האספן; CNBC הוא ספק מידע ולא בורסה. ה-VIX קפץ 16% ל-21.44. החוזים העתידיים אותתו לירידות עוד לפני הפתיחה, עם חוזי הנאסד״ק 100 במינוס 1.74% ב-{{time:fut}}, לפי DeItaone. סגירות אתמול אושרו הבוקר כסופיות לפי CNBC: S&P 7,405.98, נאסד״ק 24,773.02, דאו 51,156.87.",
+        "en": "Around 5:10-5:14 PM Israel time the Nasdaq was down 2.37% at 24,186.25, the S&P 500 down 1.10% at 7,324.25, and the Dow down 0.03% at 51,142.43, per CNBC data in the collector scan; CNBC is a data vendor, not an exchange. The VIX jumped 16% to 21.44. Futures signaled the losses before the open, with Nasdaq 100 futures down 1.74% at {{time:fut}}, per DeItaone. Yesterday's closes were confirmed final this morning per CNBC: S&P 7,405.98, Nasdaq 24,773.02, Dow 51,156.87."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:fut}}",
+        "url": "https://x.com/DeItaone/status/2128852455735910432"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "fut": {
+          "at": "2026-12-04T14:02:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "fed-odds",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "ריבית · התמחור לא זז",
+        "en": "Rates · pricing unmoved"
+      },
+      "headline": {
+        "he": "סיכויי העלאת הריבית נשארו על 95% למרות דו״ח התעסוקה: ב-Kalshi מסבירים שהאינפלציה, לא התעסוקה, היא הבעיה",
+        "en": "Hike odds held at 95% despite the jobs report: Kalshi traders reason that inflation, not jobs, is the problem"
+      },
+      "summary": {
+        "he": "סיכויי העלאת הריבית של הפד נשארו על 95% גם אחרי דו״ח התעסוקה החלש, לפי DeItaone ב-{{time:odds}}. בחוזי Kalshi מתומחר סיכוי של 95% להעלאה של 25 נקודות בסיס בשבוע הבא, והנימוק: מדד ה-PCE הבסיסי על 3.3%, והאינפלציה היא היעד שסטה, לפי wallstengine ב-{{time:kalshi}}; אלה חוזי תחזית ולא החלטת פד. charliebilello כתב ב-{{time:bilello}} שהפד יעלה 25 נקודות בסיס בשבוע הבא לטווח 4.00%-4.25%.",
+        "en": "Fed hike odds held at 95% even after the weak jobs report, per DeItaone at {{time:odds}}. Kalshi contracts price a 95% chance of a 25-basis-point hike next week, with the reasoning that core PCE is at 3.3% and inflation is the off-target mandate, per wallstengine at {{time:kalshi}}; these are prediction contracts, not a Fed decision. charliebilello wrote at {{time:bilello}} that the Fed will hike 25 basis points next week to a 4.00%-4.25% range."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:odds}}",
+        "url": "https://x.com/DeItaone/status/2128846766728524095"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:kalshi}}",
+          "url": "https://x.com/wallstengine/status/2128851818377789521"
+        },
+        {
+          "name": "@charliebilello · {{time:bilello}}",
+          "url": "https://x.com/charliebilello/status/2128849168248824084"
+        }
+      ],
+      "timeRefs": {
+        "odds": {
+          "at": "2026-12-04T13:39:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kalshi": {
+          "at": "2026-12-04T14:00:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bilello": {
+          "at": "2026-12-04T13:49:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nvidia-10q",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · דיווח Semafor על דחיית ה-10-Q",
+        "en": "NVIDIA · Semafor 10-Q delay report"
+      },
+      "headline": {
+        "he": "Semafor: NVIDIA צפויה לדחות את הגשת הדו״ח הרבעוני שהמועד האחרון לו היום, והסיבה לא ידועה; המניה צללה 8.3%",
+        "en": "Semafor: NVIDIA is expected to delay its quarterly 10-Q filing whose deadline is today, reason unknown; the stock sank 8.3%"
+      },
+      "summary": {
+        "he": "NVIDIA צפויה לדחות את הגשת דו״ח ה-10-Q הרבעוני שלה, שהמועד האחרון להגשתו הוא היום ב-17:30 שעון ניו יורק, והסיבה אינה ידועה, כך דיווחה Semafor לפי DeItaone ב-{{time:sem}}, KobeissiLetter ב-{{time:sem2}} ו-wallstengine ב-{{time:sem3}}. המניה ירדה 7% בפרימרקט ובהמשך צללה 8.3% ל-138.04 דולר ב-17:14 שעון ישראל, לפי DeItaone ב-{{time:pre}} ונתוני CNBC בסריקה; החוזים הרחיבו ירידות על הדיווח, עם חוזי הנאסד״ק 100 במינוס 1.74%, לפי DeItaone ב-{{time:fut}}.",
+        "en": "NVIDIA is expected to delay its quarterly 10-Q filing, whose deadline is today at 5:30 PM New York time, with the reason unknown, Semafor reported per DeItaone at {{time:sem}}, KobeissiLetter at {{time:sem2}} and wallstengine at {{time:sem3}}. The stock fell 7% premarket and later sank 8.3% to $138.04 at 5:14 PM Israel time, per DeItaone at {{time:pre}} and CNBC scan data; futures extended losses on the report, with Nasdaq 100 futures down 1.74%, per DeItaone at {{time:fut}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:sem}}",
+        "url": "https://x.com/DeItaone/status/2128851857514598654"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:sem2}}",
+          "url": "https://x.com/KobeissiLetter/status/2128852615861879020"
+        },
+        {
+          "name": "@wallstengine · {{time:sem3}}",
+          "url": "https://x.com/wallstengine/status/2128852211769933961"
+        },
+        {
+          "name": "@DeItaone · {{time:pre}}",
+          "url": "https://x.com/DeItaone/status/2128852455735910432"
+        },
+        {
+          "name": "@DeItaone · {{time:fut}}",
+          "url": "https://x.com/DeItaone/status/2128852455735910432"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:trump}}",
+          "url": "https://x.com/KobeissiLetter/status/2128847271483830404"
+        },
+        {
+          "name": "@DeItaone · {{time:trump2}}",
+          "url": "https://x.com/DeItaone/status/2128845023907401924"
+        },
+        {
+          "name": "@DeItaone · {{time:trump3}}",
+          "url": "https://x.com/DeItaone/status/2128845023907401924"
+        }
+      ],
+      "timeRefs": {
+        "sem": {
+          "at": "2026-12-04T14:00:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sem2": {
+          "at": "2026-12-04T14:03:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sem3": {
+          "at": "2026-12-04T14:01:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pre": {
+          "at": "2026-12-04T14:02:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fut": {
+          "at": "2026-12-04T14:02:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump": {
+          "at": "2026-12-04T13:41:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump2": {
+          "at": "2026-12-04T13:33:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump3": {
+          "at": "2026-12-04T13:33:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "טראמפ הבוקר על הואנג: ״לא ראיתי שום דבר פלילי״, ״הוא יצטרך לעבור את זה עוד קצת״, ״אישית אני לא רוצה לאבד אותו״ ו״הוא עדיין צריך לנהל את החברה״; הוא אמר לרפובליקנים ״עשו מה שאתם רוצים״ וקרא לקונגרס לסיים את השימועים, לפי KobeissiLetter ב-{{time:trump}} ו-DeItaone ב-{{time:trump2}} וב-{{time:trump3}}."
+        ],
+        "en": [
+          "Trump on Huang this morning: \"saw nothing criminal,\" \"going to have to go through this for a little while,\" \"personally don't want to lose him,\" and \"should still be running company\"; he told Republicans \"do what you want to do\" and urged Congress to conclude the hearings, per KobeissiLetter at {{time:trump}} and DeItaone at {{time:trump2}} and {{time:trump3}}."
+        ]
+      }
+    },
+    {
+      "id": "ai-cloud-selloff",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "ענן AI · מכירה",
+        "en": "AI cloud · selloff"
+      },
+      "headline": {
+        "he": "WSJ: OpenAI בפיגור של כ-20% מתחת ליעד ההכנסות הפנימי לרבעון; נביוס ו-CoreWeave צללו 11.2%, אורקל מתחת ל-100 דולר",
+        "en": "WSJ: OpenAI is tracking about 20% below its internal quarterly revenue outlook; Nebius and CoreWeave sank 11.2%, Oracle below $100"
+      },
+      "summary": {
+        "he": "OpenAI נמצאת בפיגור של כ-20% מתחת ליעד ההכנסות הפנימי שלה לרבעון הרביעי, וסיימה את נובמבר עם הכנסה שנתית ממודדת של כ-50 מיליארד דולר, ללא שינוי בקירוב מלפני חודשיים, כך דיווח ה-WSJ לפי StockMKTNewz ב-{{time:wsj}}. מניות ענן ה-AI צללו: נביוס ו-CoreWeave ירדו 11.2%, IREN ירדה 9.1% ו-Terawulf ירדה 9.0%, ואורקל ירדה 6.9% ונסחרה מתחת ל-100 דולר לראשונה מאז דצמבר 2023, לפי wallstengine ב-{{time:cloud}} וב-{{time:orcl}}.",
+        "en": "OpenAI is tracking about 20% below its internal Q4 revenue outlook and ended November at roughly $50 billion of annualized revenue, approximately flat versus two months earlier, the WSJ reported per StockMKTNewz at {{time:wsj}}. AI cloud stocks sank: Nebius and CoreWeave fell 11.2%, IREN fell 9.1% and Terawulf 9.0%, and Oracle fell 6.9% to trade below $100 for the first time since December 2023, per wallstengine at {{time:cloud}} and {{time:orcl}}."
+      },
+      "source": {
+        "name": "@StockMKTNewz · {{time:wsj}}",
+        "url": "https://x.com/StockMKTNewz/status/2128833876025831765"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:cloud}}",
+          "url": "https://x.com/wallstengine/status/2128865988343161272"
+        },
+        {
+          "name": "@wallstengine · {{time:orcl}}",
+          "url": "https://x.com/wallstengine/status/2128865988343161272"
+        }
+      ],
+      "timeRefs": {
+        "wsj": {
+          "at": "2026-12-04T12:48:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cloud": {
+          "at": "2026-12-04T14:56:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "orcl": {
+          "at": "2026-12-04T14:56:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "נביוס גם מתמודדת עם תביעה ייצוגית בגין 62 גנרטורי גז במרכז הנתונים שלה בניו ג׳רזי, לפי wallstengine."
+        ],
+        "en": [
+          "Nebius also faces a class action over 62 gas generators at its New Jersey data center, per wallstengine."
+        ]
+      }
+    },
+    {
+      "id": "crypto-follow",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "קריפטו · המשך הירידות",
+        "en": "Crypto · follow-through"
+      },
+      "headline": {
+        "he": "הביטקוין מתחת למחיר העלות הממוצע של המחזיקים לראשונה מאז 2023; מאסק מרגיע: ״אין סיכון מיידי״ לחשבון הבנק או לקריפטו",
+        "en": "Bitcoin fell below holders' estimated average cost basis for the first time since 2023; Musk reassures: \"no immediate risk\" to your bank account or crypto"
+      },
+      "summary": {
+        "he": "הביטקוין ירד מתחת למחיר העלות הממוצע המוערך של המחזיקים, כ-52,470 דולר, והפסדים עולים על רווחים על הנייר לראשונה מאז 2023, לפי StockMKTNewz ב-{{time:cost}}. הוא נמצא מעל 60% מתחת לשיא של אוקטובר 2025, התיקון הארוך ביותר משיא לשפל אי פעם, 424 ימים, לפי charliebilello ב-{{time:bilello}}. BCA Research כתבה שהממשל המבוזר של הביטקוין עלול לסבך את המעבר להצפנה עמידת-קוונטום, לפי DeItaone ב-{{time:bca}}. אלון מאסק הרגיע שהפגיעות הקריפטוגרפית הגוברת מ-AI ״לא מהווה סיכון מיידי״ לחשבון הבנק או לקריפטו של הציבור, לפי KobeissiLetter ב-{{time:musk}}.",
+        "en": "Bitcoin fell below holders' estimated average cost basis, about $52,470, with losses outweighing paper profits for the first time since 2023, per StockMKTNewz at {{time:cost}}. It sits over 60% below its October 2025 peak, the longest peak-to-trough correction ever at 424 days, per charliebilello at {{time:bilello}}. BCA Research wrote that Bitcoin's decentralized governance could complicate its transition to post-quantum cryptography, per DeItaone at {{time:bca}}. Elon Musk reassured that the increased cryptography vulnerability from AI poses \"no immediate risk\" to the public's bank accounts or crypto, per KobeissiLetter at {{time:musk}}."
+      },
+      "source": {
+        "name": "@StockMKTNewz · {{time:cost}}",
+        "url": "https://x.com/StockMKTNewz/status/2128869059965980837"
+      },
+      "secondarySources": [
+        {
+          "name": "@charliebilello · {{time:bilello}}",
+          "url": "https://x.com/charliebilello/status/2128851047166996592"
+        },
+        {
+          "name": "@DeItaone · {{time:bca}}",
+          "url": "https://x.com/DeItaone/status/2128862649500700809"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:musk}}",
+          "url": "https://x.com/KobeissiLetter/status/2128802730378449027"
+        }
+      ],
+      "timeRefs": {
+        "cost": {
+          "at": "2026-12-04T15:08:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bilello": {
+          "at": "2026-12-04T13:56:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bca": {
+          "at": "2026-12-04T14:43:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "musk": {
+          "at": "2026-12-04T10:44:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "tesla-spacex",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "טסלה · מיזוג ואישורים",
+        "en": "Tesla · merger and approvals"
+      },
+      "headline": {
+        "he": "יו״רית טסלה חוזרת: טסלה ו-SpaceX עוד לא הגיעו להסכם מיזוג; בינתיים - אישור חלקי בסין והצבעה אירופית ב-15.12",
+        "en": "Tesla's chair reiterates: Tesla and SpaceX have yet to reach a merger agreement; meanwhile, partial China approval and a December 15 European vote"
+      },
+      "summary": {
+        "he": "יו״רית טסלה חזרה על דבריה שטסלה ו-SpaceX עוד לא הגיעו להסכם מיזוג, ומניית SpaceX ירדה 2%, לפי DeItaone ב-{{time:merger}}. בנפרד, טסלה קיבלה ״אישור חלקי״ לנהיגה מסייעת מתקדמת בסין, לפי בלומברג דרך wallstengine ב-{{time:china}}, וב-15 בדצמבר צרפת תצביע על אישור אירופי לנהיגה המסייעת, כשהצבעת גרמניה מכריעה, לפי wallstengine ב-{{time:france}}.",
+        "en": "Tesla's chair reiterated that Tesla and SpaceX have yet to reach a merger agreement, and SpaceX stock fell 2%, per DeItaone at {{time:merger}}. Separately, Tesla secured \"partial approval\" for advanced driver assistance in China, per Bloomberg via wallstengine at {{time:china}}, and on December 15 France will vote on EU-wide approval of Tesla's assisted driving, with Germany's vote decisive, per wallstengine at {{time:france}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:merger}}",
+        "url": "https://x.com/DeItaone/status/2128861530330481078"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:china}}",
+          "url": "https://x.com/wallstengine/status/2128832281892782208"
+        },
+        {
+          "name": "@wallstengine · {{time:france}}",
+          "url": "https://x.com/wallstengine/status/2128834221427069156"
+        }
+      ],
+      "timeRefs": {
+        "merger": {
+          "at": "2026-12-04T14:38:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "china": {
+          "at": "2026-12-04T12:42:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "france": {
+          "at": "2026-12-04T12:50:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · סיום שבוע שקט ועסקת סייבר",
+        "en": "Israel · a quiet week-end and a cyber deal"
+      },
+      "headline": {
+        "he": "ת״א סגרה את השבוע בקושי בירידה: ת״א 35 ירד 0.05%; F5 רוכשת את זניטי הישראלית - דה מרקר מדווח 700 מיליון דולר, כלכליסט 900 מיליון",
+        "en": "TASE barely closed lower: TA-35 down 0.05%; F5 is buying Israel's Zenity - TheMarker reports $700M, Calcalist $900M"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב סגרה את השבוע בירידה קלה בלבד, למרות החוזים האדומים בארה״ב: ת״א 35 ירד 0.05%, עם עליות באנרגיה ובביטחון, לפי TASE_IL ב-{{time:tase}} ודה מרקר ב-{{time:tase2}}. F5 רוכשת את חברת הסייבר הישראלית זניטי; דה מרקר מדווח על עסקה של 700 מיליון דולר ב-{{time:zen}} וכלכליסט על 900 מיליון דולר ב-{{time:zen2}} - שני הדיווחים מוצגים כאן והפער לא נפתר.",
+        "en": "The Tel Aviv Stock Exchange ended the week barely lower despite red US futures: the TA-35 fell 0.05%, with energy and defense stocks higher, per TASE_IL at {{time:tase}} and TheMarker at {{time:tase2}}. F5 is acquiring Israeli cyber company Zenity; TheMarker reports a $700 million deal at {{time:zen}} and Calcalist $900 million at {{time:zen2}} - both reports are shown here and the gap is unresolved."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2128823848761983036"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:tase2}}",
+          "url": "https://x.com/TheMarker/status/2128851888430784844"
+        },
+        {
+          "name": "@TheMarker · {{time:zen}}",
+          "url": "https://x.com/TheMarker/status/2128836819001196701"
+        },
+        {
+          "name": "@calcalist · {{time:zen2}}",
+          "url": "https://x.com/calcalist/status/2128727976556794154"
+        },
+        {
+          "name": "@calcalist · {{time:gug}}",
+          "url": "https://x.com/calcalist/status/2128746126216208626"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-04T12:08:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tase2": {
+          "at": "2026-12-04T14:00:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "zen": {
+          "at": "2026-12-04T13:00:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "zen2": {
+          "at": "2026-12-04T05:47:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gug": {
+          "at": "2026-12-04T07:00:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "כלכליסט מראיין את סגן נשיא NVIDIA פאולו גוליילמיני על הרחבת המרכז הישראלי, לפי calcalist ב-{{time:gug}}."
+        ],
+        "en": [
+          "Calcalist interviews NVIDIA VP Paolo Guglielmini on expanding the Israel center, per calcalist at {{time:gug}}."
+        ]
+      }
+    },
+    {
+      "id": "briefs",
+      "section": "markets",
+      "priority": 9,
+      "kicker": {
+        "he": "קצרים · בקינגהם, YouTube, SK הייניקס, OECD",
+        "en": "Briefs · Buckingham, YouTube, SK Hynix, OECD"
+      },
+      "headline": {
+        "he": "המלך צ׳ארלס מארח בבקינגהם את בכירי ה-AI; YouTube שוקלת לתת לפלטפורמות חוץ למכור את הפרסום שלה; SK הייניקס ויתרה על מפעל ב-45 מיליארד דולר",
+        "en": "King Charles hosts AI leaders at Buckingham; YouTube weighs letting outside platforms sell its ads; SK Hynix dropped a $45B fab"
+      },
+      "summary": {
+        "he": "המלך צ׳ארלס מארח היום בארמון בקינגהם את בכירי DeepMind, NVIDIA, OpenAI, Anthropic, מייקרוסופט ואמזון לשיגור עקרונות AI משותפים, לפי wallstengine ב-{{time:king}}. YouTube דנה באפשרות לתת לפלטפורמות קניית מדיה חיצוניות למכור את הפרסומות שלה, היפוך מדיניות מ-2015, ומניית Trade Desk זינקה 9%, לפי wallstengine ב-{{time:yt}}. Solidigm של SK הייניקס ויתרה על תוכניות למפעל NAND של 45 מיליארד דולר בניו יורק, לפי wallstengine ב-{{time:sk}}.",
+        "en": "King Charles is hosting leaders of DeepMind, NVIDIA, OpenAI, Anthropic, Microsoft and Amazon at Buckingham Palace today to launch joint AI principles, per wallstengine at {{time:king}}. YouTube is discussing letting outside ad-buying platforms sell its ads, reversing a 2015 policy, and Trade Desk stock jumped 9%, per wallstengine at {{time:yt}}. SK Hynix's Solidigm dropped plans for a $45 billion NAND fab in upstate New York, per wallstengine at {{time:sk}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:king}}",
+        "url": "https://x.com/wallstengine/status/2128838544609485067"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:yt}}",
+          "url": "https://x.com/wallstengine/status/2128840434009157729"
+        },
+        {
+          "name": "@wallstengine · {{time:sk}}",
+          "url": "https://x.com/wallstengine/status/2128836222043009131"
+        },
+        {
+          "name": "@LiveSquawk · {{time:oecd}}",
+          "url": "https://x.com/LiveSquawk/status/2128792169527837131"
+        },
+        {
+          "name": "@LiveSquawk · {{time:canada}}",
+          "url": "https://x.com/LiveSquawk/status/2128845662011740490"
+        },
+        {
+          "name": "@eWhispers · {{time:next}}",
+          "url": "https://x.com/eWhispers/status/2128855509935476848"
+        }
+      ],
+      "timeRefs": {
+        "king": {
+          "at": "2026-12-04T13:07:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yt": {
+          "at": "2026-12-04T13:14:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sk": {
+          "at": "2026-12-04T12:58:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oecd": {
+          "at": "2026-12-04T10:02:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "canada": {
+          "at": "2026-12-04T13:35:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "next": {
+          "at": "2026-12-04T14:14:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "ה-OECD העלה את תחזית הצמיחה של ארה״ב ל-2026 ל-2.5% ואת העולמית ל-3.2%, לפי LiveSquawk ב-{{time:oecd}}. קנדה הוסיפה 23.9 אלף משרות, מעל התחזית, והאבטלה ירדה ל-6.4%, לפי LiveSquawk ב-{{time:canada}}.",
+          "שבוע הבא בדוחות: Broadcom, לולולמון, אדובי, Costco ועוד, לפי eWhispers ב-{{time:next}}."
+        ],
+        "en": [
+          "The OECD raised its US 2026 growth forecast to 2.5% and the global one to 3.2%, per LiveSquawk at {{time:oecd}}. Canada added 23.9K jobs, above estimates, with unemployment down to 6.4%, per LiveSquawk at {{time:canada}}.",
+          "Next week's earnings: Broadcom, Lululemon, Adobe, Costco and more, per eWhispers at {{time:next}}."
+        ]
+      }
+    }
+  ]
+}
