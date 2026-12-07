@@ -1,0 +1,537 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 32,
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "טסלה ו-SpaceX ביטלו את המיזוג, ו-NVIDIA ממשיכה לצלול לפני המועד להגשת הדו״ח",
+    "en": "Tesla and SpaceX called off their merger, and NVIDIA keeps sliding ahead of its filing deadline"
+  },
+  "topSummary": {
+    "he": "טסלה ו-SpaceX ביטלו את המשא ומתן למיזוג, ומניית טסלה ירדה כ-12%. NVIDIA ירדה מעל 8% בפתיחה לקראת המועד להגשת הדו״ח ב-9 בדצמבר.",
+    "en": "Tesla and SpaceX terminated merger talks, and Tesla stock fell about 12%. NVIDIA fell over 8% at the open ahead of its December 9 filing deadline."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "TSLA",
+    "BTC-USD"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "tesla-spacex",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "טסלה · המיזוג בוטל",
+        "en": "Tesla · merger called off"
+      },
+      "headline": {
+        "he": "טסלה ו-SpaceX הודיעו שהמשא ומתן למיזוג בוטל, ומניית טסלה צללה כ-12%",
+        "en": "Tesla and SpaceX said merger talks were terminated, and Tesla stock sank about 12%"
+      },
+      "summary": {
+        "he": "טסלה ו-SpaceX סיימו את המשא ומתן למיזוג אחרי שלא הצליחו להסכים על שווי ותנאים נוספים, לפי DeItaone ב-{{time:term}} ו-wallstengine ב-{{time:term2}}. טסלה ירדה 8.7% בתחילה, 10% לפי KobeissiLetter ב-{{time:t10}} וכ-12% לפי wallstengine ב-{{time:t12}}, בעוד מניית SpaceX התהפכה מעלייה בטרום מסחר לשטוח, לפי FirstSquawk ב-{{time:t87}}.",
+        "en": "Tesla and SpaceX ended merger talks after failing to agree on valuation and other terms, per DeItaone at {{time:term}} and wallstengine at {{time:term2}}. Tesla fell 8.7% initially, 10% per KobeissiLetter at {{time:t10}} and about 12% per wallstengine at {{time:t12}}, while SpaceX stock reversed from a premarket gain to flat, per FirstSquawk at {{time:t87}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:term}}",
+        "url": "https://x.com/DeItaone/status/2129906082973700308"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:term2}}",
+          "url": "https://x.com/wallstengine/status/2129909424240410725"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:t10}}",
+          "url": "https://x.com/KobeissiLetter/status/2129941107257770436"
+        },
+        {
+          "name": "@wallstengine · {{time:t12}}",
+          "url": "https://x.com/wallstengine/status/2129952499721556190"
+        },
+        {
+          "name": "@FirstSquawk · {{time:t87}}",
+          "url": "https://x.com/FirstSquawk/status/2129910360060891620"
+        }
+      ],
+      "timeRefs": {
+        "term": {
+          "at": "2026-12-07T11:49:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "term2": {
+          "at": "2026-12-07T12:02:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "t10": {
+          "at": "2026-12-07T14:08:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "t12": {
+          "at": "2026-12-07T14:53:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "t87": {
+          "at": "2026-12-07T12:06:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true
+    },
+    {
+      "id": "market-open",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "המסחר · פתיחה",
+        "en": "The open"
+      },
+      "headline": {
+        "he": "וול סטריט נפתחה בירידות, והנאסד״ק ירד 1.26%; מהיום המסחר עובר ל-23 שעות ביממה",
+        "en": "Wall Street opened lower with the Nasdaq down 1.26%; trading moves to 23 hours a day starting today"
+      },
+      "summary": {
+        "he": "לפי הדפסה לא רשמית של FirstSquawk ב-{{time:open}}, הנאסד״ק נפתח בירידה של 1.26% ל-23,881.86, ה-S&P 500 ירד 0.58% ל-7,254.97, והדאו עלה 0.10% ל-50,813.93. ה-VIX הגיע לשיא של שבוע, 22.37, לפי DeItaone ב-{{time:vix}}. מהיום וול סטריט עוברת למסחר של 23 שעות בימי חול, לפי StockMKTNewz ב-{{time:h23}}.",
+        "en": "Per an unofficial FirstSquawk print at {{time:open}}, the Nasdaq opened down 1.26% at 23,881.86, the S&P 500 fell 0.58% to 7,254.97, and the Dow rose 0.10% to 50,813.93. The VIX hit a one-week high of 22.37, per DeItaone at {{time:vix}}. Starting today Wall Street moves to 23-hour weekday trading, per StockMKTNewz at {{time:h23}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:open}}",
+        "url": "https://x.com/FirstSquawk/status/2129947681636388889"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:vix}}",
+          "url": "https://x.com/DeItaone/status/2129918996518420900"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:h23}}",
+          "url": "https://x.com/StockMKTNewz/status/2129915357435412830"
+        }
+      ],
+      "timeRefs": {
+        "open": {
+          "at": "2026-12-07T14:34:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-07T12:40:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "h23": {
+          "at": "2026-12-07T12:26:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-10q",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "NVIDIA · הלחץ נמשך",
+        "en": "NVIDIA · pressure continues"
+      },
+      "headline": {
+        "he": "NVIDIA ירדה מעל 8% בפתיחה, 48% מתחת לשיא; ה-WSJ: ייתכן שהחברה תתקן דוחות עבר",
+        "en": "NVIDIA fell over 8% at the open, 48% below its record; WSJ: the company may have to revise past financials"
+      },
+      "summary": {
+        "he": "מניית NVIDIA ירדה מעל 8% אחרי הפתיחה והיא 48% מתחת לשיא מ-6 באוקטובר, לפי KobeissiLetter ב-{{time:drop}}. לפי ה-WSJ, דרך zerohedge ב-{{time:wsj}}, NVIDIA עשויה להידרש לתקן דוחות כספיים היסטוריים בגלל עסקאותיה עם Megaspeed. בנק Baird הוריד את מחיר היעד ל-154 דולר, לפי DeItaone ב-{{time:baird}}, וסיטי ל-190 דולר, לפי DeItaone ב-{{time:citi}}. Lynx הזהירה שהחברה עלולה לפספס גם את המועד של 9 בדצמבר להגשת הדו״ח, לפי DeItaone ב-{{time:lynx}}.",
+        "en": "NVIDIA stock fell over 8% after the open and is 48% below its October 6 record, per KobeissiLetter at {{time:drop}}. Per the WSJ, via zerohedge at {{time:wsj}}, NVIDIA may have to revise historical financial statements over its dealings with Megaspeed. Baird cut its price target to $154, per DeItaone at {{time:baird}}, and Citi to $190, per DeItaone at {{time:citi}}. Lynx warned the company could also miss the December 9 filing deadline, per DeItaone at {{time:lynx}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:drop}}",
+        "url": "https://x.com/KobeissiLetter/status/2129947659750506940"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:wsj}}",
+          "url": "https://x.com/zerohedge/status/2129907636237729812"
+        },
+        {
+          "name": "@DeItaone · {{time:baird}}",
+          "url": "https://x.com/DeItaone/status/2129917477463245304"
+        },
+        {
+          "name": "@DeItaone · {{time:citi}}",
+          "url": "https://x.com/DeItaone/status/2129901041487597723"
+        },
+        {
+          "name": "@DeItaone · {{time:lynx}}",
+          "url": "https://x.com/DeItaone/status/2129911052959637927"
+        },
+        {
+          "name": "@zerohedge · {{time:gs}}",
+          "url": "https://x.com/zerohedge/status/2129931568051302550"
+        }
+      ],
+      "timeRefs": {
+        "drop": {
+          "at": "2026-12-07T14:34:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wsj": {
+          "at": "2026-12-07T11:55:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "baird": {
+          "at": "2026-12-07T12:34:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "citi": {
+          "at": "2026-12-07T11:29:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "lynx": {
+          "at": "2026-12-07T12:09:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gs": {
+          "at": "2026-12-07T13:30:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "גולדמן סאקס מציין שבתוך 48 שעות מגיעים הגשת הדו״ח של NVIDIA, החלטת הפד ונתוני האינפלציה, לפי כתבה של zerohedge ב-{{time:gs}}."
+        ],
+        "en": [
+          "Goldman Sachs notes that NVIDIA's filing, the Fed decision and CPI all land within 48 hours, per a zerohedge writeup at {{time:gs}}."
+        ]
+      }
+    },
+    {
+      "id": "ai-trade",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "AI · גיוס, תחזיות ומניות",
+        "en": "AI · raise, forecasts and stocks"
+      },
+      "headline": {
+        "he": "CoreWeave גייסה יותר מ-9.5 מיליארד דולר; Bloomberg Intelligence חתכה ב-40% את תחזית ההשקעות של הנאו-קלאוד",
+        "en": "CoreWeave raised over $9.5 billion; Bloomberg Intelligence cut its neocloud capex forecast by 40%"
+      },
+      "summary": {
+        "he": "CoreWeave הודיעה על גיוס הון של יותר מ-9.5 מיליארד דולר, כולל 3 מיליארד דולר במניות, ווראנטים והלוואה של 4.3 מיליארד דולר, וחזרה על תחזית ההכנסות לשנה, לפי DeItaone ב-{{time:cw}} ו-LiveSquawk ב-{{time:cw2}}. המניה ירדה 10% בטרום מסחר והצטמצמה ל-5.3%. Bloomberg Intelligence חתכה ב-40% את תחזית ההשקעות של חברות הנאו-קלאוד בשנים 2027-2030, ל-754.8 מיליארד דולר מ-1.27 טריליון, לפי wallstengine ב-{{time:bi}}. בנק ההסדרים הבינלאומי כינה את המכירה בענף תיקון בריא, ללא סימני מכירה לא מסודרת, לפי DeItaone ב-{{time:bis}}.",
+        "en": "CoreWeave announced a capital raise of more than $9.5 billion, including $3 billion in equity, warrants and a $4.3 billion term loan, and reiterated its full-year revenue outlook, per DeItaone at {{time:cw}} and LiveSquawk at {{time:cw2}}. The stock fell 10% premarket and trimmed to 5.3%. Bloomberg Intelligence cut its 2027-2030 neocloud capex forecast by 40%, to $754.8 billion from $1.27 trillion, per wallstengine at {{time:bi}}. The Bank for International Settlements called the AI selloff a healthy repricing with no signs of disorderly selling, per DeItaone at {{time:bis}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:cw}}",
+        "url": "https://x.com/DeItaone/status/2129926842509348905"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:cw2}}",
+          "url": "https://x.com/LiveSquawk/status/2129934621684969698"
+        },
+        {
+          "name": "@wallstengine · {{time:bi}}",
+          "url": "https://x.com/wallstengine/status/2129891459189055525"
+        },
+        {
+          "name": "@DeItaone · {{time:bis}}",
+          "url": "https://x.com/DeItaone/status/2129909000078537062"
+        },
+        {
+          "name": "@DeItaone · {{time:ant}}",
+          "url": "https://x.com/DeItaone/status/2129952945022107676"
+        }
+      ],
+      "timeRefs": {
+        "cw": {
+          "at": "2026-12-07T13:11:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cw2": {
+          "at": "2026-12-07T13:42:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bi": {
+          "at": "2026-12-07T10:51:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bis": {
+          "at": "2026-12-07T12:00:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ant": {
+          "at": "2026-12-07T14:55:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מניית Anthropic ירדה 5.4% ל-119.14 דולר אחרי שדריו אמודיי אמר שהתעשייה צריכה לעצור רק בהקפאה עולמית מאומתת שכוללת את סין, לפי DeItaone ב-{{time:ant}}."
+        ],
+        "en": [
+          "Anthropic stock fell 5.4% to $119.14 after Dario Amodei said the industry should pause only as part of a truly global, verifiable pause that includes China, per DeItaone at {{time:ant}}."
+        ]
+      }
+    },
+    {
+      "id": "iran-hormuz",
+      "section": "geopolitics",
+      "priority": 5,
+      "kicker": {
+        "he": "איראן · הורמוז",
+        "en": "Iran · Hormuz"
+      },
+      "headline": {
+        "he": "הצי האיראני טוען שמכלית פגעה במוקש במזרח מיצר הורמוז; הפנטגון: F-16 שהופל ליד איראן נפגע מאש ידידותית",
+        "en": "Iran's navy claims a tanker hit a mine in the eastern Strait of Hormuz; Pentagon: an F-16 downed near Iran was hit by friendly fire"
+      },
+      "summary": {
+        "he": "הצי האיראני טוען שמכלית נפט עלתה באש אחרי שפגעה במוקש במזרח מיצר הורמוז, לפי סוכנות פארס דרך DeItaone ב-{{time:tanker}}. זו טענה איראנית בלבד שלא אושרה ממקור עצמאי. הפנטגון אישר באיחור שמטוס F-16 שהופל ליד איראן נפגע מאש ידידותית אמריקאית, לפי LiveSquawk ב-{{time:f16}}.",
+        "en": "Iran's navy claims an oil tanker caught fire after hitting a mine in the eastern Strait of Hormuz, per Fars News Agency via DeItaone at {{time:tanker}}. This is an Iranian claim only, not confirmed by an independent source. The Pentagon belatedly confirmed that an F-16 downed near Iran was hit by American friendly fire, per LiveSquawk at {{time:f16}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:tanker}}",
+        "url": "https://x.com/DeItaone/status/2129954943490781471"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:f16}}",
+          "url": "https://x.com/LiveSquawk/status/2129882644166971672"
+        }
+      ],
+      "timeRefs": {
+        "tanker": {
+          "at": "2026-12-07T15:03:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "f16": {
+          "at": "2026-12-07T10:16:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "crypto",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "קריפטו · אחרי השבוע הגרוע",
+        "en": "Crypto · after the worst week"
+      },
+      "headline": {
+        "he": "הביטקוין זינק 9% אחרי השבוע הגרוע בארבע שנים; סטנדרד צ׳רטרד חתכה את יעד סוף 2026 ל-60 אלף דולר",
+        "en": "Bitcoin jumped 9% after its worst week in four years; Standard Chartered cut its end-2026 target to $60,000"
+      },
+      "summary": {
+        "he": "הביטקוין זינק 9% אחרי השבוע הגרוע שלו בארבע שנים, לפי גלובס ב-{{time:globes}}. דויטשה בנק מזהיר מהידוק של הפד, יציאות שיא מקרנות ה-ETF ותחרות מתשתיות AI, לפי DeItaone ב-{{time:db}}. סטנדרד צ׳רטרד חתכה את יעד סוף 2026 ל-60 אלף דולר מ-100 אלף, לפי unusual_whales ב-{{time:sc}}. Strategy קנתה עוד 500 ביטקוין ב-24.1 מיליון דולר, לפי DeItaone ב-{{time:mstr}}.",
+        "en": "Bitcoin jumped 9% after its worst week in four years, per Globes at {{time:globes}}. Deutsche Bank warns of Fed tightening, record ETF outflows and competition from AI infrastructure, per DeItaone at {{time:db}}. Standard Chartered cut its end-2026 target to $60,000 from $100,000, per unusual_whales at {{time:sc}}. Strategy bought another 500 bitcoin for $24.1 million, per DeItaone at {{time:mstr}}."
+      },
+      "source": {
+        "name": "@globesnews · {{time:globes}}",
+        "url": "https://x.com/globesnews/status/2129873675486634396"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:db}}",
+          "url": "https://x.com/DeItaone/status/2129918235847876839"
+        },
+        {
+          "name": "@unusual_whales · {{time:sc}}",
+          "url": "https://x.com/unusual_whales/status/2129923128256049230"
+        },
+        {
+          "name": "@DeItaone · {{time:mstr}}",
+          "url": "https://x.com/DeItaone/status/2129924294784282750"
+        }
+      ],
+      "timeRefs": {
+        "globes": {
+          "at": "2026-12-07T09:40:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "db": {
+          "at": "2026-12-07T12:37:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sc": {
+          "at": "2026-12-07T12:57:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mstr": {
+          "at": "2026-12-07T13:01:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "briefs",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "קצרים · חברות ומאקרו",
+        "en": "Briefs · companies and macro"
+      },
+      "headline": {
+        "he": "ל-Lilly תוצאות חזקות לרטטרוטייד, מיקרון נחלשת אחרי הורדת המלצה, ו-NYT רוכשת את Letterboxd",
+        "en": "Lilly's retatrutide beats Zepbound, Micron weakens on a downgrade, and the NYT buys Letterboxd"
+      },
+      "summary": {
+        "he": "אלי לילי דיווחה שרטטרוטייד הורידה 25.7% ממשקל הגוף מול 20.3% בזיפבאונד בניסוי שלב 3, לפי wallstengine ב-{{time:lilly}}. ברנשטיין הורידה את מיקרון להמלצת Market Perform עם מחיר יעד של 760 דולר מ-1,300, לפי wallstengine ב-{{time:mu}}. NYT רוכשת את Letterboxd ב-330 מיליון דולר במזומן, לפי wallstengine ב-{{time:nyt}}. Blue Origin גייסה יותר מ-10 מיליארד דולר לפי שווי של יותר מ-140 מיליארד, לפי wallstengine ב-{{time:bo}}.",
+        "en": "Eli Lilly reported that retatrutide cut body weight 25.7% versus 20.3% for Zepbound in a Phase 3 trial, per wallstengine at {{time:lilly}}. Bernstein downgraded Micron to Market Perform with a $760 price target from $1,300, per wallstengine at {{time:mu}}. The NYT is buying Letterboxd for $330 million in cash, per wallstengine at {{time:nyt}}. Blue Origin raised more than $10 billion at a valuation above $140 billion, per wallstengine at {{time:bo}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:lilly}}",
+        "url": "https://x.com/wallstengine/status/2129904129707593971"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:mu}}",
+          "url": "https://x.com/wallstengine/status/2129872608627937563"
+        },
+        {
+          "name": "@wallstengine · {{time:nyt}}",
+          "url": "https://x.com/wallstengine/status/2129924847375700034"
+        },
+        {
+          "name": "@wallstengine · {{time:bo}}",
+          "url": "https://x.com/wallstengine/status/2129888458433024273"
+        },
+        {
+          "name": "@DeItaone · {{time:ms}}",
+          "url": "https://x.com/DeItaone/status/2129911236980576392"
+        },
+        {
+          "name": "@LiveSquawk · {{time:ger}}",
+          "url": "https://x.com/LiveSquawk/status/2129878982908653569"
+        }
+      ],
+      "timeRefs": {
+        "lilly": {
+          "at": "2026-12-07T11:41:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mu": {
+          "at": "2026-12-07T09:36:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nyt": {
+          "at": "2026-12-07T13:03:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bo": {
+          "at": "2026-12-07T10:39:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ms": {
+          "at": "2026-12-07T12:09:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ger": {
+          "at": "2026-12-07T10:01:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "מורגן סטנלי סבור שהתיקון בשוק המניות כנראה הסתיים, לפי DeItaone ב-{{time:ms}}. הזמנות המפעלים בגרמניה ירדו 3.1% באוקטובר מול ציפייה לעלייה, לפי LiveSquawk ב-{{time:ger}}."
+        ],
+        "en": [
+          "Morgan Stanley believes the equity correction has likely ended, per DeItaone at {{time:ms}}. German factory orders fell 3.1% in October against expectations for a rise, per LiveSquawk at {{time:ger}}."
+        ]
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · הבורסה לפני חילופי הממשלה",
+        "en": "Israel · the exchange ahead of a government change"
+      },
+      "headline": {
+        "he": "הבורסה בת״א נחלשת: ת״א 90 ירד 2.6% ומדד הבנייה 3.5%; בנק אוף אמריקה צופה דולר ב-3.15 שקל",
+        "en": "TASE weakens: TA-90 down 2.6% and the construction index 3.5%; Bank of America forecasts the dollar at 3.15 shekels"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב נחלשת לקראת חילופי הממשלה: ת״א 90 ירד 2.6% ומדד הבנייה 3.5%, לפי דה מרקר ב-{{time:ta}}. בנק אוף אמריקה צופה שהדולר ירד ל-3.15 שקל ושהריבית בישראל לא תרד במשך שנים, לפי גלובס ב-{{time:boa}}.",
+        "en": "The Tel Aviv exchange is weakening ahead of the government change: the TA-90 fell 2.6% and the construction index 3.5%, per TheMarker at {{time:ta}}. Bank of America forecasts the dollar falling to 3.15 shekels and Israeli rates not falling for years, per Globes at {{time:boa}}."
+      },
+      "source": {
+        "name": "@TheMarker · {{time:ta}}",
+        "url": "https://x.com/TheMarker/status/2129939058709110862"
+      },
+      "secondarySources": [
+        {
+          "name": "@globesnews · {{time:boa}}",
+          "url": "https://x.com/globesnews/status/2129910343375704497"
+        }
+      ],
+      "timeRefs": {
+        "ta": {
+          "at": "2026-12-07T14:00:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "boa": {
+          "at": "2026-12-07T12:06:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
