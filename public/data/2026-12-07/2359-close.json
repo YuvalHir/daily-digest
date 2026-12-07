@@ -1,0 +1,492 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 33,
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט סגרה בירידות, וטסלה ו-NVIDIA הובילו את הצניחה",
+    "en": "Wall Street closed lower, with Tesla and NVIDIA leading the slide"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה בירידה של 1.02% ב-S&P ו-1.49% בנאסד״ק. טסלה צנחה 10.4% אחרי ביטול המיזוג עם SpaceX, ו-NVIDIA ירדה 5.7%.",
+    "en": "Wall Street closed down 1.02% on the S&P and 1.49% on the Nasdaq. Tesla fell 10.4% after the SpaceX merger was canceled, and NVIDIA fell 5.7%."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "TSLA",
+    "BTC-USD"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "nvidia-10q",
+      "section": "tech",
+      "priority": 1,
+      "kicker": {
+        "he": "NVIDIA · לפני המועד להגשה",
+        "en": "NVIDIA · ahead of the filing deadline"
+      },
+      "headline": {
+        "he": "NVIDIA ירדה 5.7% אחרי פרסום תמלול החקירה של היועץ המשפטי שלה בקונגרס",
+        "en": "NVIDIA fell 5.7% after Congress released the transcript of its general counsel's interview"
+      },
+      "summary": {
+        "he": "מניית NVIDIA סגרה בירידה של 5.72% ל-130.87 דולר, לפי נתוני CNBC בסריקת האספן. ועדות בית הנבחרים פרסמו את תמלול הראיון הסגור עם היועץ המשפטי של החברה, ולפיו NVIDIA לא עדכנה את ממשל ארה״ב שהכניסה את Megaspeed לרשימת האיסור למכירה ביוני 2025, ותוכנית ה-H200 לסין בוטלה, לפי LiveSquawk ב-{{time:ts}} ו-StockMKTNewz ב-{{time:ts2}}. סגן הנשיא ונס אמר שג׳נסן הואנג אינו נחקר ושלא שופטים אנשים בבית הדין של דעת הקהל על סמך כתבות אנונימיות, לפי KobeissiLetter ב-{{time:vance}}. לפי CBS, דרך unusual_whales ב-{{time:cbs}} וכלכליסט ב-{{time:calc}}, NVIDIA חתמה ב-2020 על הסכם סודי עם בייג׳ינג שנקשר לאישור הסיני לרכישת מלאנוקס. מועד הגשת הדו״ח הרבעוני הוא מחרתיים, ב-9 בדצמבר, יום החלטת הריבית.",
+        "en": "NVIDIA closed down 5.72% at $130.87, per CNBC data in the collector scan. House committees released the transcript of the closed-door interview with the company's general counsel, which says NVIDIA did not tell the US government it put Megaspeed on its no-sell list in June 2025, and that the H200 program for China was canceled, per LiveSquawk at {{time:ts}} and StockMKTNewz at {{time:ts2}}. Vice President Vance said Jensen Huang is not under investigation and that people should not be tried in the court of public opinion on anonymously sourced stories, per KobeissiLetter at {{time:vance}}. Per CBS, via unusual_whales at {{time:cbs}} and Calcalist at {{time:calc}}, NVIDIA signed a secret 2020 agreement with Beijing that was tied to Chinese approval of the Mellanox purchase. The quarterly filing deadline is the day after tomorrow, December 9, the day of the Fed decision."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:ts}}",
+        "url": "https://x.com/LiveSquawk/status/2130046012945502578"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:ts2}}",
+          "url": "https://x.com/StockMKTNewz/status/2130047745029267911"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:vance}}",
+          "url": "https://x.com/KobeissiLetter/status/2130012819881853312"
+        },
+        {
+          "name": "@unusual_whales · {{time:cbs}}",
+          "url": "https://x.com/unusual_whales/status/2129988558366888060"
+        },
+        {
+          "name": "@calcalist · {{time:calc}}",
+          "url": "https://x.com/calcalist/status/2130022010185285908"
+        },
+        {
+          "name": "@unusual_whales · {{time:suit}}",
+          "url": "https://x.com/unusual_whales/status/2130002318120882417"
+        }
+      ],
+      "timeRefs": {
+        "ts": {
+          "at": "2026-12-07T21:05:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ts2": {
+          "at": "2026-12-07T21:12:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vance": {
+          "at": "2026-12-07T18:53:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cbs": {
+          "at": "2026-12-07T17:17:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "calc": {
+          "at": "2026-12-07T19:29:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "suit": {
+          "at": "2026-12-07T18:11:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "דירקטוריון NVIDIA נתבע על החזרת הואנג לתפקיד המנכ״ל, לפי בלומברג דרך unusual_whales ב-{{time:suit}}."
+        ],
+        "en": [
+          "NVIDIA's board is being sued over rehiring Huang as CEO, per Bloomberg via unusual_whales at {{time:suit}}."
+        ]
+      },
+      "isLead": true
+    },
+    {
+      "id": "market-close",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט סגרה בירידות: S&P 500 ירד 1.02% והנאסד״ק 1.49%",
+        "en": "Wall Street closed lower: the S&P 500 fell 1.02% and the Nasdaq 1.49%"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC שנקראו בסריקת האספן, ה-S&P 500 סגר על 7,222.54 (ירידה של 1.02%), הנאסד״ק על 23,826.04 (ירידה של 1.49%), הדאו על 50,420.61 (ירידה של 0.67%) והנאסד״ק 100 על 26,454.18 (ירידה של 1.64%). ה-VIX עלה 7.3% ל-23.26, והזהב בחוזים עתידיים עלה 0.6% ל-3,805 דולר, לפי CNBC. נפט WTI נסגר על 81.59 דולר, ירידה של 1.88%, לפי FirstSquawk ב-{{time:wti}}, בעוד CNBC הציגה 81.30 דולר באחרון, והפער בין שתי הקריאות לא נסגר. תשואת האג״ח ל-10 שנים עמדה על 5.00% והביטקוין עלה 2.5%, לפי FirstSquawk ב-{{time:recap}}.",
+        "en": "Per CNBC data read in the collector scan, the S&P 500 closed at 7,222.54 (down 1.02%), the Nasdaq at 23,826.04 (down 1.49%), the Dow at 50,420.61 (down 0.67%) and the Nasdaq 100 at 26,454.18 (down 1.64%). The VIX rose 7.3% to 23.26, and front-month gold futures rose 0.6% to $3,805, per CNBC. WTI crude settled at $81.59, down 1.88%, per FirstSquawk at {{time:wti}}, while CNBC showed $81.30 as the last price, and the gap between the two reads is unresolved. The 10-year yield stood at 5.00% and bitcoin rose 2.5%, per FirstSquawk at {{time:recap}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2130025699721552000"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:recap}}",
+          "url": "https://x.com/FirstSquawk/status/2130056335953887696"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-07T19:44:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "recap": {
+          "at": "2026-12-07T21:46:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "bullets": {
+        "he": [
+          "נתוני VIX וזהב הם נתוני ספק (CNBC) ולא נתוני בורסה."
+        ],
+        "en": [
+          "The VIX and gold figures are vendor (CNBC) data, not exchange data."
+        ]
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "tesla-spacex",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "טסלה · המיזוג ירד מהפרק",
+        "en": "Tesla · merger off"
+      },
+      "headline": {
+        "he": "טסלה סגרה בירידה של 10.4% אחרי שהמיזוג עם SpaceX בוטל רשמית",
+        "en": "Tesla closed down 10.4% after the SpaceX merger was officially called off"
+      },
+      "summary": {
+        "he": "טסלה סגרה בירידה של 10.36% ל-368.12 דולר, לפי נתוני CNBC בסריקת האספן, אחרי שהמשא ומתן למיזוג עם SpaceX הסתיים רשמית בגלל שווי ותנאים נוספים, לפי wallstengine ב-{{time:term}}. מניית SpaceX סיימה את היום ללא שינוי.",
+        "en": "Tesla closed down 10.36% at $368.12, per CNBC data in the collector scan, after merger talks with SpaceX were officially ended over valuation and other terms, per wallstengine at {{time:term}}. SpaceX stock ended the day unchanged."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:term}}",
+        "url": "https://x.com/wallstengine/status/2129952499721556190"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "term": {
+          "at": "2026-12-07T14:53:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "iran-hormuz",
+      "section": "geopolitics",
+      "priority": 4,
+      "kicker": {
+        "he": "הורמוז · טענות סותרות",
+        "en": "Hormuz · conflicting claims"
+      },
+      "headline": {
+        "he": "איראן טוענת ששלוש מכליות פגעו במוקשים; הרשות הימית הבריטית דיווחה על מכלית שנפגעה מ״קליע לא מזוהה״",
+        "en": "Iran claims three tankers hit mines; the British maritime authority reported a tanker struck by an \"unidentified projectile\""
+      },
+      "summary": {
+        "he": "לפי תקשורת המצביעה באיראן, הצי של משמרות המהפכה טוען ששלוש מכליות נפט פוצצו או עלו באש אחרי פגיעה במוקשים ימיים במיצר הורמוז, לפי FirstSquawk ב-{{time:irgc}}. אלו טענות איראניות בלבד. הרשות הימית הבריטית UKMTO דיווחה על מכלית LNG שנפגעה מקליע לא מזוהה כ-9 מיילים ימיים צפון-מזרחית לח׳סאב בעומאן, כשהצוות בטוח וללא נזק, לפי FirstSquawk ב-{{time:ukmto}}. שר החוץ האיראני עראג׳צ׳י אמר לטאקר קרלסון שאם ארה״ב תענה לדרישות איראן המיצר ייפתח מיד והמשא ומתן יחודש, לפי LiveSquawk ב-{{time:arag}}. למרות זאת הנפט ירד ביום, והמלאי האסטרטגי האמריקאי ירד לשפל של כל הזמנים, 267.1 מיליון חביות, לפי DeItaone ב-{{time:spr}}.",
+        "en": "Per Iranian state media, the IRGC navy claims three oil tankers exploded or caught fire after hitting naval mines in the Strait of Hormuz, per FirstSquawk at {{time:irgc}}. These are Iranian claims only. The British maritime authority UKMTO reported an LNG tanker struck by an unknown projectile about 9 nautical miles northeast of Khasab, Oman, with the crew safe and no damage reported, per FirstSquawk at {{time:ukmto}}. Iranian Foreign Minister Araghchi told Tucker Carlson that if the US meets Iran's demands the strait would reopen immediately and negotiations would resume, per LiveSquawk at {{time:arag}}. Oil nonetheless fell on the day, and US strategic reserve crude stocks fell to a record low of 267.1 million barrels, per DeItaone at {{time:spr}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:irgc}}",
+        "url": "https://x.com/FirstSquawk/status/2129997576686678374"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ukmto}}",
+          "url": "https://x.com/FirstSquawk/status/2130034806667043066"
+        },
+        {
+          "name": "@LiveSquawk · {{time:arag}}",
+          "url": "https://x.com/LiveSquawk/status/2129966816663323074"
+        },
+        {
+          "name": "@DeItaone · {{time:spr}}",
+          "url": "https://x.com/DeItaone/status/2129983064910504132"
+        }
+      ],
+      "timeRefs": {
+        "irgc": {
+          "at": "2026-12-07T17:52:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ukmto": {
+          "at": "2026-12-07T20:20:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "arag": {
+          "at": "2026-12-07T15:50:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spr": {
+          "at": "2026-12-07T16:55:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "credit-stress",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "אשראי · בנק קרס, אורקל ו-OpenAI",
+        "en": "Credit · a bank fails, Oracle and OpenAI"
+      },
+      "headline": {
+        "he": "בנק United Fidelity קרס עם נכסים של 5.9 מיליארד דולר; אורקל בשפל של 52 שבועות",
+        "en": "United Fidelity Bank failed with $5.9 billion in assets; Oracle at a 52-week low"
+      },
+      "summary": {
+        "he": "בנק United Fidelity קרס עם נכסים של 5.9 מיליארד דולר, קריסת הבנק הגדולה בארה״ב מאז 2024, ו-89% מתיק ההלוואות שלו היה בדירות, לפי DeItaone ב-{{time:bank}}. אורקל הגיעה לשפל של 52 שבועות, ולפי Semafor בנקים שמאחורי הלוואות של 18 מיליארד דולר למרכז הנתונים שלה בניו מקסיקו בוחנים מכירת הלוואות, לפי StockMKTNewz ב-{{time:orcl}}. לפי ה-WSJ, הכנסות OpenAI תקועות על כ-50 מיליארד דולר ברוטו שנתי, כ-20% מתחת ליעד הפנימי, לפי unusual_whales ב-{{time:oai}}. קרן הפנסיה של פלורידה מכרה מניות ב-3.4 מיליארד דולר בגלל ריכוזיות ה-AI, לפי wallstengine ב-{{time:fl}}.",
+        "en": "United Fidelity Bank failed with $5.9 billion in assets, the largest US bank failure since 2024, and 89% of its loan book was apartment loans, per DeItaone at {{time:bank}}. Oracle hit a 52-week low, and per Semafor banks behind $18 billion in loans for its New Mexico data center are exploring loan sales, per StockMKTNewz at {{time:orcl}}. Per the WSJ, OpenAI revenue has stalled at about a $50 billion annual run rate, roughly 20% below its internal target, per unusual_whales at {{time:oai}}. Florida's pension fund sold $3.4 billion of stocks over AI concentration concerns, per wallstengine at {{time:fl}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:bank}}",
+        "url": "https://x.com/DeItaone/status/2129970654430851126"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:orcl}}",
+          "url": "https://x.com/StockMKTNewz/status/2130005104145375526"
+        },
+        {
+          "name": "@unusual_whales · {{time:oai}}",
+          "url": "https://x.com/unusual_whales/status/2129988558769319996"
+        },
+        {
+          "name": "@wallstengine · {{time:fl}}",
+          "url": "https://x.com/wallstengine/status/2130018882966667404"
+        }
+      ],
+      "timeRefs": {
+        "bank": {
+          "at": "2026-12-07T16:05:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "orcl": {
+          "at": "2026-12-07T18:22:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oai": {
+          "at": "2026-12-07T17:17:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fl": {
+          "at": "2026-12-07T19:17:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "מאקרו · לפני הפד",
+        "en": "Macro · ahead of the Fed"
+      },
+      "headline": {
+        "he": "ציפיות האינפלציה ירדו, האשראי הצרכני אכזב והדולר עלה שישה שבועות ברצף",
+        "en": "Inflation expectations eased, consumer credit disappointed and the dollar rose six weeks in a row"
+      },
+      "summary": {
+        "he": "ציפיות האינפלציה לשנה של הפד של ניו יורק ירדו ל-3.5% מ-3.9%, מתחת לציפייה של 3.7%, לפי LiveSquawk ב-{{time:nyfed}}. האשראי הצרכני באוקטובר עלה ב-6.15 מיליארד דולר מול תחזית של 13.1, לפי LiveSquawk ב-{{time:cc}}. מדד הדולר עלה שישה שבועות ברצף, הרצף הארוך ביותר מאז נובמבר 2024, לפי KobeissiLetter ב-{{time:dxy}}. מורגן סטנלי מעריך שהתיקון נגמר ושהחלטת הפד ביום רביעי תדלק ראלי לסוף השנה, לפי unusual_whales ב-{{time:ms}}. המימון הממשלתי מסתיים ביום שישי, לפי LiveSquawk ב-{{time:shut}}.",
+        "en": "The New York Fed's one-year inflation expectations fell to 3.5% from 3.9%, below the 3.7% estimate, per LiveSquawk at {{time:nyfed}}. US consumer credit in October rose $6.15 billion against a forecast of $13.1 billion, per LiveSquawk at {{time:cc}}. The dollar index rose six weeks in a row, the longest streak since November 2024, per KobeissiLetter at {{time:dxy}}. Morgan Stanley believes the correction is over and that Wednesday's Fed decision will fuel a year-end rally, per unusual_whales at {{time:ms}}. Government funding runs out on Friday, per LiveSquawk at {{time:shut}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:nyfed}}",
+        "url": "https://x.com/LiveSquawk/status/2129969521301537155"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:cc}}",
+          "url": "https://x.com/LiveSquawk/status/2130029731613704418"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:dxy}}",
+          "url": "https://x.com/KobeissiLetter/status/2130050935577510116"
+        },
+        {
+          "name": "@unusual_whales · {{time:ms}}",
+          "url": "https://x.com/unusual_whales/status/2129983075304276441"
+        },
+        {
+          "name": "@LiveSquawk · {{time:shut}}",
+          "url": "https://x.com/LiveSquawk/status/2129987369868886377"
+        }
+      ],
+      "timeRefs": {
+        "nyfed": {
+          "at": "2026-12-07T16:01:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cc": {
+          "at": "2026-12-07T20:00:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dxy": {
+          "at": "2026-12-07T21:24:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ms": {
+          "at": "2026-12-07T16:55:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "shut": {
+          "at": "2026-12-07T17:12:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "briefs",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "קצרים · חברות",
+        "en": "Briefs · companies"
+      },
+      "headline": {
+        "he": "אלי לילי הכריזה על רכישה עצמית של 30 מיליארד דולר; AT&T תחזיר מעל 45 מיליארד לבעלי המניות",
+        "en": "Eli Lilly announced a $30 billion buyback; AT&T will return more than $45 billion to shareholders"
+      },
+      "summary": {
+        "he": "אלי לילי הכריזה על רכישה עצמית חדשה של 30 מיליארד דולר ועל העלאת הדיבידנד ב-15% ל-1.99 דולר, לפי FirstSquawk ב-{{time:lilly}}. AT&T העלתה את תחזית 2026 ותחזיר מעל 45 מיליארד דולר לבעלי המניות בשנים 2026-2028, לפי FirstSquawk ב-{{time:att}}. לפי בלומברג, NVIDIA, מיקרוסופט ו-OpenAI מקימות קונסורציום שיאפשר לסוכני AI לשתף מידע בין חברות, לפי wallstengine ב-{{time:cons}}. Toll Brothers דיווחה על הכנסות מעל הצפי אך רווח למניה של 4.11 דולר מול תחזית של 4.89, והחוזים החתומים ירדו 15%, לפי wallstengine ב-{{time:toll}}.",
+        "en": "Eli Lilly announced a new $30 billion buyback and a 15% dividend increase to $1.99, per FirstSquawk at {{time:lilly}}. AT&T raised its 2026 outlook and will return more than $45 billion to shareholders in 2026-2028, per FirstSquawk at {{time:att}}. Per Bloomberg, NVIDIA, Microsoft and OpenAI are forming a consortium that would let AI agents share data across companies, per wallstengine at {{time:cons}}. Toll Brothers reported revenue above estimates but earnings of $4.11 per share against a forecast of $4.89, and net signed contracts fell 15%, per wallstengine at {{time:toll}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:lilly}}",
+        "url": "https://x.com/FirstSquawk/status/2129995758590132655"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:att}}",
+          "url": "https://x.com/FirstSquawk/status/2130058494984499244"
+        },
+        {
+          "name": "@wallstengine · {{time:cons}}",
+          "url": "https://x.com/wallstengine/status/2129981574959804461"
+        },
+        {
+          "name": "@wallstengine · {{time:toll}}",
+          "url": "https://x.com/wallstengine/status/2130052362920173637"
+        }
+      ],
+      "timeRefs": {
+        "lilly": {
+          "at": "2026-12-07T17:45:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "att": {
+          "at": "2026-12-07T21:54:54+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cons": {
+          "at": "2026-12-07T16:49:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "toll": {
+          "at": "2026-12-07T21:30:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · יום של מימושים",
+        "en": "Israel · a day of profit-taking"
+      },
+      "headline": {
+        "he": "ת״א 35 ירד 1.75% ות״א 90 ירד 2.88% במימושים; לאומי פרטנרס רוכשת 10% מתנובה",
+        "en": "TA-35 fell 1.75% and TA-90 fell 2.88% on profit-taking; Leumi Partners is buying 10% of Tnuva"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב סגרה בירידות: ת״א 35 ירד 1.75%, ת״א 125 ירד 1.97% ות״א 90 ירד 2.88%, בהובלת הבנייה והאנרגיה אחרי העליות החדות בשבוע שעבר, לפי TASE_IL ב-{{time:tase}}. לאומי פרטנרס רוכשת 10% מתנובה לפי שווי של 12 מיליארד שקל, לפי גלובס ב-{{time:tnuva}}. חברת התשלומים של סנטנדר מקימה את מרכז הפיתוח הראשון שלה בתל אביב, לפי גלובס ב-{{time:sant}}.",
+        "en": "The Tel Aviv exchange closed lower: the TA-35 fell 1.75%, the TA-125 1.97% and the TA-90 2.88%, led by construction and energy after last week's sharp gains, per TASE_IL at {{time:tase}}. Leumi Partners is buying 10% of Tnuva at a valuation of 12 billion shekels, per Globes at {{time:tnuva}}. Santander's payments company is setting up its first development center in Tel Aviv, per Globes at {{time:sant}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2129974990644916417"
+      },
+      "secondarySources": [
+        {
+          "name": "@globesnews · {{time:tnuva}}",
+          "url": "https://x.com/globesnews/status/2129960563954323664"
+        },
+        {
+          "name": "@globesnews · {{time:sant}}",
+          "url": "https://x.com/globesnews/status/2129965156708864483"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-07T16:23:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tnuva": {
+          "at": "2026-12-07T15:25:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sant": {
+          "at": "2026-12-07T15:44:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
