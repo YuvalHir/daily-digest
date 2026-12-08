@@ -1,0 +1,363 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 35,
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט סגרה בעליות ערב החלטת הפד והמועד להגשת הדו״ח של NVIDIA",
+    "en": "Wall Street closed higher on the eve of the Fed decision and NVIDIA's filing deadline"
+  },
+  "topSummary": {
+    "he": "וול סטריט סגרה בעלייה של 0.48% ב-S&P ו-0.84% בנאסד״ק, ערב החלטת הפד. NVIDIA ירדה 0.8% אחרי יום תנודתי, וצפויה להגיש מחר את הדו״ח המעוכב.",
+    "en": "Wall Street closed up 0.48% on the S&P and 0.84% on the Nasdaq on the eve of the Fed decision. NVIDIA fell 0.8% after a volatile day and is due to file its delayed report tomorrow."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "TSLA",
+    "BTC-USD"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "market-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט סגרה בעליות לקראת הפד: S&P 500 עלה 0.48% והנאסד״ק 0.84%",
+        "en": "Wall Street closed higher ahead of the Fed: the S&P 500 rose 0.48% and the Nasdaq 0.84%"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC שנקראו בסריקת האספן, ה-S&P 500 סגר על 7,257.08 (עלייה של 0.48%), הנאסד״ק על 24,026.11 (עלייה של 0.84%), הדאו על 50,738.80 (עלייה של 0.63%) והנאסד״ק 100 על 26,691.38 (עלייה של 0.90%). ה-VIX ירד 6.2% ל-21.83, לפי CNBC, שהוא ספק מידע ולא בורסה. ההדפסות הלא רשמיות של FirstSquawk ב-{{time:fs}} היו מעט גבוהות יותר, וה-S&P עמד בהן על 7,259.98, והפער לא נסגר. נפט WTI נסגר על 82.29 דולר, עלייה של 0.86%, לפי FirstSquawk ב-{{time:wti}}. לפי unusual_whales ב-{{time:ms}}, מורגן סטנלי מעריך שהחלטת הפד מחר תהפוך את הסנטימנט ותתדלק ראלי לסוף השנה, ולפי דה מרקר ב-{{time:apollo}} אפולו מזהירה שהפד עומד לעשות טעות גדולה.",
+        "en": "Per CNBC data read in the collector scan, the S&P 500 closed at 7,257.08 (up 0.48%), the Nasdaq at 24,026.11 (up 0.84%), the Dow at 50,738.80 (up 0.63%) and the Nasdaq 100 at 26,691.38 (up 0.90%). The VIX fell 6.2% to 21.83, per CNBC, a data vendor and not an exchange. FirstSquawk's unofficial prints at {{time:fs}} were slightly higher, with the S&P at 7,259.98, and the gap is unresolved. WTI crude settled at $82.29, up 0.86%, per FirstSquawk at {{time:wti}}. Per unusual_whales at {{time:ms}}, Morgan Stanley believes tomorrow's Fed decision will reverse sentiment and fuel a year-end rally, and per TheMarker at {{time:apollo}} Apollo warns the Fed is about to make a big mistake."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:fs}}",
+        "url": "https://x.com/FirstSquawk/status/2130407801658962430"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:wti}}",
+          "url": "https://x.com/FirstSquawk/status/2130385002340950527"
+        },
+        {
+          "name": "@unusual_whales · {{time:ms}}",
+          "url": "https://x.com/unusual_whales/status/2130398134128025722"
+        },
+        {
+          "name": "@TheMarker · {{time:apollo}}",
+          "url": "https://x.com/TheMarker/status/2130391999463235670"
+        }
+      ],
+      "timeRefs": {
+        "fs": {
+          "at": "2026-12-08T21:02:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wti": {
+          "at": "2026-12-08T19:32:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ms": {
+          "at": "2026-12-08T20:24:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "apollo": {
+          "at": "2026-12-08T20:00:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-megaspeed",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · יום מתוח לפני הדו״ח",
+        "en": "NVIDIA · a tense day before the filing"
+      },
+      "headline": {
+        "he": "NVIDIA סגרה בירידה של 0.8% אחרי יום תנודתי; ארה״ב האשימה מנהל סיני בסיוע להברחת שרתים",
+        "en": "NVIDIA closed down 0.8% after a volatile day; the US charged a Chinese executive over server smuggling"
+      },
+      "summary": {
+        "he": "מניית NVIDIA סגרה בירידה של 0.77% ל-129.86 דולר, לפי נתוני CNBC בסריקת האספן. במהלך היום ירדה מתחת ל-129 דולר, חזרה לירוק ודעכה, לפי KobeissiLetter ב-{{time:kob}}. ארה״ב הגישה כתב אישום נגד מנהל סיני, שואי ״סם״ שאו, בטענה שסייע ל-Megaspeed להשיג שרתי NVIDIA להעברה בלתי חוקית לסין, לפי unusual_whales ב-{{time:ind}} ו-DeItaone ב-{{time:ind2}}. NVIDIA הודתה שדיווחיה ל-SEC על מניות של הואנג בשווי 26 מיליארד דולר היו שגויים, לפי Fortune דרך unusual_whales ב-{{time:fort}}. מחר הגשת הדו״ח הרבעוני, באותו יום של החלטת הריבית.",
+        "en": "NVIDIA closed down 0.77% at $129.86, per CNBC data in the collector scan. During the day it fell below $129, turned green and faded, per KobeissiLetter at {{time:kob}}. The US indicted Chinese executive Shuwei \"Sam\" Shao on allegations that he helped Megaspeed obtain NVIDIA servers for illegal shipment to China, per unusual_whales at {{time:ind}} and DeItaone at {{time:ind2}}. NVIDIA admitted that its SEC filings on Huang's $26 billion in stock were wrong, per Fortune via unusual_whales at {{time:fort}}. Tomorrow is the quarterly filing deadline, the same day as the Fed decision."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:kob}}",
+        "url": "https://x.com/KobeissiLetter/status/2130340919744270817"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:ind}}",
+          "url": "https://x.com/unusual_whales/status/2130335843013542168"
+        },
+        {
+          "name": "@DeItaone · {{time:ind2}}",
+          "url": "https://x.com/DeItaone/status/2130370244052987942"
+        },
+        {
+          "name": "@unusual_whales · {{time:fort}}",
+          "url": "https://x.com/unusual_whales/status/2130356482516636041"
+        }
+      ],
+      "timeRefs": {
+        "kob": {
+          "at": "2026-12-08T16:37:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ind": {
+          "at": "2026-12-08T16:16:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ind2": {
+          "at": "2026-12-08T18:33:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fort": {
+          "at": "2026-12-08T17:39:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "anthropic-crypto",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "AI · איסור על שבירת הצפנה",
+        "en": "AI · ban on breaking encryption"
+      },
+      "headline": {
+        "he": "Anthropic אוסרת על שימוש ב-Claude לפיתוח שיטות לשבירת הצפנה, שעות אחרי הקריאה של מיקרוסופט",
+        "en": "Anthropic bans using Claude to develop methods for breaking encryption, hours after Microsoft's call"
+      },
+      "summary": {
+        "he": "מדיניות השימוש של Anthropic אוסרת מעתה להשתמש ב-Claude לפיתוח שיטות חדשות או משופרות לשבירת הצפנה נפוצה, כולל ניסיונות נגד הצפנה עמידת-קוונטום, לפי KobeissiLetter ב-{{time:k}} ו-DeItaone ב-{{time:d}}. הצעד מגיע אחרי שמיקרוסופט קראה בבוקר לחוקים שיגבילו AI ששובר הצפנה.",
+        "en": "Anthropic's usage policy now prohibits using Claude to develop novel or improved methods to break widely used cryptography, including attempts against post-quantum encryption, per KobeissiLetter at {{time:k}} and DeItaone at {{time:d}}. The move follows Microsoft's morning call for laws limiting AI that can break encryption."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:k}}",
+        "url": "https://x.com/KobeissiLetter/status/2130364270420652232"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:d}}",
+          "url": "https://x.com/DeItaone/status/2130364413530018130"
+        }
+      ],
+      "timeRefs": {
+        "k": {
+          "at": "2026-12-08T18:09:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "d": {
+          "at": "2026-12-08T18:10:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "מאקרו · לפני הפד",
+        "en": "Macro · ahead of the Fed"
+      },
+      "headline": {
+        "he": "תמונה מעורבת בתעסוקה, גירעון של 184 מיליארד דולר, ומועד הסגירה הממשלתית ביום שבת",
+        "en": "A mixed jobs picture, a $184 billion deficit, and a Saturday shutdown deadline"
+      },
+      "summary": {
+        "he": "מעסיקים אמריקאים הכריזו על 22,884 גיוסים בנובמבר, עלייה של 152% משנה קודם והנובמבר הטוב ביותר מאז 2022, לפי KobeissiLetter ב-{{time:ch}}. בסקר הפד של ניו יורק עלתה ההסתברות הנתפסת לאבד עבודה ל-15.4%, הגבוהה מאז מרץ 2025, לפי KobeissiLetter ב-{{time:nyf}}. הגירעון התקציבי בנובמבר היה 184 מיליארד דולר, לפי CBO דרך LiveSquawk ב-{{time:cbo}}. המימון הממשלתי מסתיים ביום שבת, ה-12 בדצמבר, והרפובליקנים בבית הנבחרים הציעו גשר עד 19 במרץ, כשהסנאט עוד לא תואם, לפי DeItaone ב-{{time:sd}}. בסנט אמר שאיראן ב״שפל כלכלי״ ושהקמפיין הפיננסי יתחזק, לפי unusual_whales ב-{{time:bes}}.",
+        "en": "US employers announced 22,884 hiring plans in November, up 152% from a year earlier and the best November since 2022, per KobeissiLetter at {{time:ch}}. In the New York Fed survey, the perceived probability of losing a job rose to 15.4%, the highest since March 2025, per KobeissiLetter at {{time:nyf}}. The November budget deficit was $184 billion, per CBO via LiveSquawk at {{time:cbo}}. Government funding runs out Saturday, December 12, and House Republicans proposed a stopgap through March 19 while the Senate is not yet aligned, per DeItaone at {{time:sd}}. Bessent said Iran is in an economic depression and that the financial campaign will intensify, per unusual_whales at {{time:bes}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:ch}}",
+        "url": "https://x.com/KobeissiLetter/status/2130356196641046990"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:nyf}}",
+          "url": "https://x.com/KobeissiLetter/status/2130404366637010952"
+        },
+        {
+          "name": "@LiveSquawk · {{time:cbo}}",
+          "url": "https://x.com/LiveSquawk/status/2130379024593744128"
+        },
+        {
+          "name": "@DeItaone · {{time:sd}}",
+          "url": "https://x.com/DeItaone/status/2130358498391171175"
+        },
+        {
+          "name": "@unusual_whales · {{time:bes}}",
+          "url": "https://x.com/unusual_whales/status/2130421662315122765"
+        }
+      ],
+      "timeRefs": {
+        "ch": {
+          "at": "2026-12-08T17:37:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nyf": {
+          "at": "2026-12-08T20:49:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cbo": {
+          "at": "2026-12-08T19:08:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sd": {
+          "at": "2026-12-08T17:47:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bes": {
+          "at": "2026-12-08T21:58:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "briefs",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "קצרים · חברות",
+        "en": "Briefs · companies"
+      },
+      "headline": {
+        "he": "לולולמון צונחת במסחר המאוחר, סינופסיס מעלה תחזית, ופולקסווגן חותכת תחזית ותפטר 7,500 עובדים",
+        "en": "Lululemon plunges after hours, Synopsys raises guidance, and Volkswagen cuts its outlook and plans 7,500 job cuts"
+      },
+      "summary": {
+        "he": "לולולמון ירדה 6%-7% במסחר המאוחר: הרווח למניה ברבעון היה 1.74 דולר מול תחזית של 0.99, אבל המכירות באותן חנויות ירדו 14% והחברה יוצאת מעסקי הנעליים, לפי LiveSquawk ב-{{time:lulu}}. סינופסיס דיווחה על רבעון מעל הצפי ותחזית רווח לרבעון הבא של 5.24-5.30 דולר מול 4.47 צפוי, לפי LiveSquawk ב-{{time:snps}}. פולקסווגן חתכה את תחזית המכירות ל-2026 ותקצץ 7,500 משרות, לפי LiveSquawk ב-{{time:vw}}. משקיעים סעודים במגעים ראשוניים לרכישת מנצ׳סטר יונייטד ב-8-10 מיליארד דולר, והמניה עלתה 15%, לפי StockMKTNewz ב-{{time:manu}}.",
+        "en": "Lululemon fell 6%-7% after hours: quarterly earnings were $1.74 per share against a $0.99 forecast, but comparable sales fell 14% and the company is exiting its footwear business, per LiveSquawk at {{time:lulu}}. Synopsys reported a quarter above estimates and guided next-quarter earnings to $5.24-5.30 against $4.47 expected, per LiveSquawk at {{time:snps}}. Volkswagen cut its 2026 sales outlook and will cut 7,500 jobs, per LiveSquawk at {{time:vw}}. Saudi buyers are in preliminary talks to buy Manchester United for $8-10 billion, and the stock rose 15%, per StockMKTNewz at {{time:manu}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:lulu}}",
+        "url": "https://x.com/LiveSquawk/status/2130409010818146344"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:snps}}",
+          "url": "https://x.com/LiveSquawk/status/2130409218649764029"
+        },
+        {
+          "name": "@LiveSquawk · {{time:vw}}",
+          "url": "https://x.com/LiveSquawk/status/2130350974820643201"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:manu}}",
+          "url": "https://x.com/StockMKTNewz/status/2130321625505820897"
+        }
+      ],
+      "timeRefs": {
+        "lulu": {
+          "at": "2026-12-08T21:07:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "snps": {
+          "at": "2026-12-08T21:08:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vw": {
+          "at": "2026-12-08T17:17:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "manu": {
+          "at": "2026-12-08T15:20:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · עוד יום ירוק",
+        "en": "Israel · another green day"
+      },
+      "headline": {
+        "he": "הבורסה בת״א סגרה בעלייה לקראת הקמת הממשלה; שנה חזקה לסייבר הישראלי עם חמש חדשות חדשות ו-29 אקזיטים",
+        "en": "TASE closed higher on government-formation optimism; a strong year for Israeli cyber with five new unicorns and 29 exits"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב סגרה בעלייה לקראת הקמת הממשלה, בהובלת הבנקים והשירותים הפיננסיים, כשהעליות התמתנו לקראת הנעילה, לפי TASE_IL ב-{{time:tase}}. לפי דה מרקר ב-{{time:cyber}}, 2026 היתה עוד שנה חזקה לסייבר הישראלי, עם חמש חדשות חדשות ו-29 אקזיטים.",
+        "en": "The Tel Aviv exchange closed higher ahead of government formation, led by banks and financial services, with gains moderating toward the close, per TASE_IL at {{time:tase}}. Per TheMarker at {{time:cyber}}, this was another strong year for Israeli cyber, with five new unicorns and 29 exits."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2130333625979683261"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:cyber}}",
+          "url": "https://x.com/TheMarker/status/2130376964171006388"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-08T16:08:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cyber": {
+          "at": "2026-12-08T19:00:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
