@@ -1,0 +1,513 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 34,
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "לפני הפד ודו״ח NVIDIA של מחר: וול סטריט נפתחה בעליות קלות",
+    "en": "Ahead of tomorrow's Fed and NVIDIA filing: Wall Street opened slightly higher"
+  },
+  "topSummary": {
+    "he": "מחר מתקיימות החלטת הפד, שצפוי להעלות ריבית ב-25 נקודות בסיס, והמועד להגשת הדו״ח של NVIDIA. וול סטריט נפתחה בעליות קלות.",
+    "en": "Tomorrow brings the Fed decision, with a 25 basis point hike expected, and NVIDIA's filing deadline. Wall Street opened slightly higher."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "TSLA",
+    "BTC-USD"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "fed-nvidia",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "מחר · הפד ו-NVIDIA",
+        "en": "Tomorrow · the Fed and NVIDIA"
+      },
+      "headline": {
+        "he": "מחר החלטת הפד והמועד להגשת הדו״ח של NVIDIA, באותו יום; צפויה העלאה של 25 נקודות בסיס",
+        "en": "Tomorrow brings the Fed decision and NVIDIA's filing deadline on the same day; a 25 basis point hike is expected"
+      },
+      "summary": {
+        "he": "לפי MNI, הפד צפוי להעלות את הריבית ב-25 נקודות בסיס ל-4.00%-4.25% ולסמן בתרשים הנקודות הידוק נוסף ב-2027, לפי DeItaone ב-{{time:mni}}. ג׳יי פי מורגן צופה שלוש העלאות ברצף, בדצמבר, בינואר ובמרץ, עד 4.50%-4.75%, לפי unusual_whales ב-{{time:jpm}}. באותו יום נקבע המועד להגשת הדו״ח הרבעוני של NVIDIA, שעובדת להגיש אותו בזמן, לפי Semafor דרך unusual_whales ב-{{time:sem}}, כאשר חלק מחברי הדירקטוריון מהססים למהר לפני שיבררו שאלות בקרה ודיווח.",
+        "en": "Per MNI, the Fed is expected to hike 25 basis points to 4.00%-4.25% and signal further tightening in 2027 on the dot plot, per DeItaone at {{time:mni}}. JPMorgan predicts three straight hikes, in December, January and March, to 4.50%-4.75%, per unusual_whales at {{time:jpm}}. The same day is NVIDIA's quarterly filing deadline, and the company is racing to file on time, per Semafor via unusual_whales at {{time:sem}}, while some board members are wary of rushing before resolving reporting and controls questions."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:mni}}",
+        "url": "https://x.com/DeItaone/status/2130262714442289495"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:jpm}}",
+          "url": "https://x.com/unusual_whales/status/2130280481967288525"
+        },
+        {
+          "name": "@unusual_whales · {{time:sem}}",
+          "url": "https://x.com/unusual_whales/status/2130265382489612660"
+        }
+      ],
+      "timeRefs": {
+        "mni": {
+          "at": "2026-12-08T11:26:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jpm": {
+          "at": "2026-12-08T12:37:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sem": {
+          "at": "2026-12-08T11:37:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true
+    },
+    {
+      "id": "market-open",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "המסחר · פתיחה",
+        "en": "The open"
+      },
+      "headline": {
+        "he": "וול סטריט נפתחה בעליות קלות, ובהמשך הנאסד״ק 100 עלה 1.2% בשיא היום",
+        "en": "Wall Street opened slightly higher, and the Nasdaq 100 later rose 1.2% at the session high"
+      },
+      "summary": {
+        "he": "לפי הדפסות לא רשמיות של FirstSquawk ב-{{time:o1}}, {{time:o2}} ו-{{time:o3}}, הדאו נפתח בעלייה של 0.18% ל-50,510.10, ה-S&P 500 עלה 0.20% ל-7,237.08 והנאסד״ק עלה 0.26% ל-23,887.72. ב-{{time:o4}} עלה הנאסד״ק 100 ב-1.2% בשיא היום וה-S&P 500 ב-0.6%, לפי FirstSquawk. מניות ה-AI והשבבים הובילו בטרום מסחר, ו-NVIDIA עלתה 2.2% אחרי ירידה של 16.5% בארבעה ימי מסחר, בעוד טסלה ירדה 1.7% אחרי ירידה של 10% ביום שני, לפי DeItaone ב-{{time:pre}}.",
+        "en": "Per unofficial FirstSquawk prints at {{time:o1}}, {{time:o2}} and {{time:o3}}, the Dow opened up 0.18% at 50,510.10, the S&P 500 rose 0.20% to 7,237.08 and the Nasdaq rose 0.26% to 23,887.72. At {{time:o4}} the Nasdaq 100 was up 1.2% at the session high and the S&P 500 up 0.6%, per FirstSquawk. AI and chip stocks led in premarket, with NVIDIA up 2.2% after a 16.5% fall over four sessions, while Tesla fell 1.7% after a 10% drop on Monday, per DeItaone at {{time:pre}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:o1}}",
+        "url": "https://x.com/FirstSquawk/status/2130309806322061460"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:o2}}",
+          "url": "https://x.com/FirstSquawk/status/2130309787271487768"
+        },
+        {
+          "name": "@FirstSquawk · {{time:o3}}",
+          "url": "https://x.com/FirstSquawk/status/2130309771547066402"
+        },
+        {
+          "name": "@FirstSquawk · {{time:o4}}",
+          "url": "https://x.com/FirstSquawk/status/2130315284108190012"
+        },
+        {
+          "name": "@DeItaone · {{time:pre}}",
+          "url": "https://x.com/DeItaone/status/2130238722419372242"
+        }
+      ],
+      "timeRefs": {
+        "o1": {
+          "at": "2026-12-08T14:33:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "o2": {
+          "at": "2026-12-08T14:33:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "o3": {
+          "at": "2026-12-08T14:33:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "o4": {
+          "at": "2026-12-08T14:55:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pre": {
+          "at": "2026-12-08T09:51:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "megaspeed",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "NVIDIA · פרשת Megaspeed",
+        "en": "NVIDIA · the Megaspeed affair"
+      },
+      "headline": {
+        "he": "ה-NYT: בכירים ב-Megaspeed, לקוחת NVIDIA, קיימו קשרים עם משרד הביטחון הממלכתי של סין",
+        "en": "NYT: Megaspeed executives, an NVIDIA customer, kept contacts with China's Ministry of State Security"
+      },
+      "summary": {
+        "he": "לפי ה-NYT, דרך DeItaone ב-{{time:nyt}}, כמה בכירים ב-Megaspeed שמרו על קשרים עם משרד הביטחון הממלכתי של סין, כך לפי גורמי מודיעין אמריקאיים. לפי CNBC, דרך DeItaone ב-{{time:cnbc}}, מוכרות שבבי NVIDIA מעדיפות הזמנות למרכזי נתונים בארה״ב כדי להימנע מבדיקות ציות מחמירות יותר לייצוא, ושתי עסקאות שרתי B300 בכ-150 מיליון דולר הועברו לפריסה בארה״ב. לפי ה-FT, דרך LiveSquawk ב-{{time:ft}}, מבריחים סינים מנתבים שבבי AI דרך אירופה. דה מרקר ב-{{time:tm}} מפרסם כתבה על האינטרס הסיני מאחורי פעילות NVIDIA בישראל.",
+        "en": "Per the NYT, via DeItaone at {{time:nyt}}, several Megaspeed executives maintained contacts with China's Ministry of State Security, according to US intelligence officials. Per CNBC, via DeItaone at {{time:cnbc}}, NVIDIA chip sellers are prioritizing US data-center orders to avoid stricter export compliance checks, and two B300 server deals worth about $150 million were redirected to US deployment. Per the FT, via LiveSquawk at {{time:ft}}, Chinese smugglers are rerouting AI chips through Europe. TheMarker at {{time:tm}} publishes a piece on China's interest behind NVIDIA's activity in Israel."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:nyt}}",
+        "url": "https://x.com/DeItaone/status/2130315238251651356"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:cnbc}}",
+          "url": "https://x.com/DeItaone/status/2130269981141078529"
+        },
+        {
+          "name": "@LiveSquawk · {{time:ft}}",
+          "url": "https://x.com/LiveSquawk/status/2130166373036720419"
+        },
+        {
+          "name": "@TheMarker · {{time:tm}}",
+          "url": "https://x.com/TheMarker/status/2130316493078319163"
+        }
+      ],
+      "timeRefs": {
+        "nyt": {
+          "at": "2026-12-08T14:55:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cnbc": {
+          "at": "2026-12-08T11:55:16+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ft": {
+          "at": "2026-12-08T05:03:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tm": {
+          "at": "2026-12-08T15:00:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "bessent-iran",
+      "section": "geopolitics",
+      "priority": 4,
+      "kicker": {
+        "he": "איראן · בסנט",
+        "en": "Iran · Bessent"
+      },
+      "headline": {
+        "he": "שר האוצר בסנט: אין עוד נפט איראני על המים שסין יכולה לקנות, וכלכלת איראן בקריסה מואצת",
+        "en": "Treasury Secretary Bessent: there is no more Iranian oil on the water for China to buy, and Iran's economy is collapsing faster"
+      },
+      "summary": {
+        "he": "שר האוצר האמריקאי בסנט אמר שאין עוד נפט איראני על המים שסין יכולה לקנות, וכי כלכלת איראן נמצאת בשלב מואץ של קריסה, עם צמצום תוצר של 25% בשנה שעד מרץ 2027, לפי DeItaone ב-{{time:b1}} וב-{{time:b2}}. לדבריו 100 ימי הסנקציות הבאים יהיו שעת חשבון, רובם הרחק מעיני הציבור, וארה״ב תגיב בעוצמה אם איראן תפגע בכוחות אמריקאים או בבעלות ברית, לפי DeItaone ב-{{time:b3}}. הוא הוסיף שנשיא סין שי הסכים שאסור לאיראן להחזיק בנשק גרעיני, לפי LiveSquawk ב-{{time:b4}}. אוצר ארה״ב הטיל סנקציות על רשת מתווכי שילוח הקשורה לנפט איראני, לפי FirstSquawk ב-{{time:b5}}.",
+        "en": "US Treasury Secretary Bessent said there is no more Iranian oil on the water for China to buy and that Iran's economy is in an accelerating phase of collapse, with GDP down 25% in the year to March 2027, per DeItaone at {{time:b1}} and {{time:b2}}. He said the next 100 days of sanctions will be a reckoning, mostly out of public view, and warned of a devastating response if Iran lashes out at US forces or allies, per DeItaone at {{time:b3}}. He added that China's Xi agreed Iran should not have a nuclear weapon, per LiveSquawk at {{time:b4}}. The US Treasury sanctioned a network of shipping facilitators tied to Iranian oil, per FirstSquawk at {{time:b5}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:b1}}",
+        "url": "https://x.com/DeItaone/status/2130315777878233571"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:b2}}",
+          "url": "https://x.com/DeItaone/status/2130314791420059969"
+        },
+        {
+          "name": "@DeItaone · {{time:b3}}",
+          "url": "https://x.com/DeItaone/status/2130312202447929698"
+        },
+        {
+          "name": "@LiveSquawk · {{time:b4}}",
+          "url": "https://x.com/LiveSquawk/status/2130312516177715266"
+        },
+        {
+          "name": "@FirstSquawk · {{time:b5}}",
+          "url": "https://x.com/FirstSquawk/status/2130311378053542023"
+        }
+      ],
+      "timeRefs": {
+        "b1": {
+          "at": "2026-12-08T14:57:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "b2": {
+          "at": "2026-12-08T14:53:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "b3": {
+          "at": "2026-12-08T14:43:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "b4": {
+          "at": "2026-12-08T14:44:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "b5": {
+          "at": "2026-12-08T14:39:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ms-ai-safety",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "AI · מיקרוסופט דורשת חקיקה",
+        "en": "AI · Microsoft calls for legislation"
+      },
+      "headline": {
+        "he": "מיקרוסופט קוראת לחוקים שיגבילו את יכולות ה-AI המסוכנות ביותר, והאיחוד האירופי הגדיר את AWS ואז׳ור כשומרי סף",
+        "en": "Microsoft calls for laws limiting the most dangerous AI capabilities, and the EU designated AWS and Azure as gatekeepers"
+      },
+      "summary": {
+        "he": "מיקרוסופט קראה לחוקים שיגבילו את יכולות ה-AI המסוכנות ביותר, כולל AI שמסוגל לשבור הצפנה, ולכך שמחשוב העתיד יושב במעבדות לאומיות ולא בחברות, לפי DeItaone ב-{{time:ms1}} ו-wallstengine ב-{{time:ms2}}. החברה רוצה חקיקה מקיפה במחצית הראשונה של 2027. האיחוד האירופי הגדיר את AWS ואז׳ור כ״שומרי סף״ לפי חוק השווקים הדיגיטליים, עם שישה חודשים לציות, לפי wallstengine ב-{{time:eu}}.",
+        "en": "Microsoft called for laws limiting the most dangerous AI capabilities, including AI able to break encryption, and for future computing to sit in national labs rather than at companies, per DeItaone at {{time:ms1}} and wallstengine at {{time:ms2}}. The company wants comprehensive legislation in the first half of 2027. The EU designated AWS and Azure as gatekeepers under the Digital Markets Act, with six months to comply, per wallstengine at {{time:eu}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ms1}}",
+        "url": "https://x.com/DeItaone/status/2130284436222578695"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:ms2}}",
+          "url": "https://x.com/wallstengine/status/2130275216706466102"
+        },
+        {
+          "name": "@wallstengine · {{time:eu}}",
+          "url": "https://x.com/wallstengine/status/2130298637444096380"
+        }
+      ],
+      "timeRefs": {
+        "ms1": {
+          "at": "2026-12-08T12:52:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ms2": {
+          "at": "2026-12-08T12:16:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "eu": {
+          "at": "2026-12-08T13:49:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "נתונים · פריון וסחר",
+        "en": "Data · productivity and trade"
+      },
+      "headline": {
+        "he": "הפריון בארה״ב זינק 4.9% ברבעון השלישי, הגבוה בשש שנים; הגירעון הסחרי התרחב ל-120.3 מיליארד דולר",
+        "en": "US productivity jumped 4.9% in Q3, the fastest in six years; the trade deficit widened to $120.3 billion"
+      },
+      "summary": {
+        "he": "הפריון בארה״ב בנתון הסופי לרבעון השלישי זינק 4.9%, הגבוה בשש שנים, ועלות העבודה ליחידה ירדה 2.0%, הירידה הגדולה מאז 2021, לפי wallstengine ב-{{time:prod}}. הגירעון הסחרי באוקטובר התרחב ל-120.3 מיליארד דולר מול תחזית של 119, לפי wallstengine ב-{{time:trade}}. אופטימיות העסקים הקטנים ב-NFIB ירדה ל-95.2, שפל של שנתיים, לפי LiveSquawk ב-{{time:nfib}}. מחירי הבתים בארה״ב ירדו 1% בשנה, הירידה הגדולה מאז 2023, לפי charliebilello ב-{{time:home}}.",
+        "en": "US Q3 productivity in the final reading jumped 4.9%, the fastest in six years, and unit labor costs fell 2.0%, the biggest drop since 2021, per wallstengine at {{time:prod}}. The October trade deficit widened to $120.3 billion against a forecast of $119 billion, per wallstengine at {{time:trade}}. NFIB small-business optimism fell to 95.2, a two-year low, per LiveSquawk at {{time:nfib}}. US home prices fell 1% year over year, the biggest decline since 2023, per charliebilello at {{time:home}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:prod}}",
+        "url": "https://x.com/wallstengine/status/2130300326200881495"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:trade}}",
+          "url": "https://x.com/wallstengine/status/2130294587289935964"
+        },
+        {
+          "name": "@LiveSquawk · {{time:nfib}}",
+          "url": "https://x.com/LiveSquawk/status/2130256207172567206"
+        },
+        {
+          "name": "@charliebilello · {{time:home}}",
+          "url": "https://x.com/charliebilello/status/2130306018362224862"
+        }
+      ],
+      "timeRefs": {
+        "prod": {
+          "at": "2026-12-08T13:55:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trade": {
+          "at": "2026-12-08T13:33:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nfib": {
+          "at": "2026-12-08T11:00:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "home": {
+          "at": "2026-12-08T14:18:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "crypto-briefs",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "קריפטו וחברות",
+        "en": "Crypto and companies"
+      },
+      "headline": {
+        "he": "אינבסקו מזהירה מירידות נוספות בביטקוין; CoreWeave: מחירי GPU ותיקים עלו 30%-50%; BNP הורידה את טסלה",
+        "en": "Invesco warns of further bitcoin losses; CoreWeave: older GPU prices rose 30%-50%; BNP downgraded Tesla"
+      },
+      "summary": {
+        "he": "אינבסקו מזהירה שהביטקוין עלול לרדת עוד אחרי נפילה של 66%, כשירד בקצרה מתחת ל-42 אלף דולר בשבוע שעבר, לפי DeItaone ב-{{time:inv}}. יוליוס בר סבורה שהמכירה מגזימה בסיכון ההצפנה מ-AI, לפי DeItaone ב-{{time:jb}}. סמנכ״ל הכספים של CoreWeave אמר שמחירי GPU מדורות אמפר והופר עלו 30%-50% ברבעון, והביקוש גדול פי 10 מהקיבולת הפנויה ל-2027, לפי wallstengine ב-{{time:cw}}. BNP Paribas Exane הורידה את טסלה ל-Underperform, לפי DeItaone ב-{{time:bnp}}. ג׳ונסון אנד ג׳ונסון נתנה תחזית רווח ל-2027 מתחת לציפיות, לפי DeItaone ב-{{time:jnj}}.",
+        "en": "Invesco warns bitcoin could fall further after a 66% crash, having briefly dropped below $42,000 last week, per DeItaone at {{time:inv}}. Julius Baer thinks the selloff overstates the AI encryption risk, per DeItaone at {{time:jb}}. CoreWeave's CFO said pricing on Ampere and Hopper GPUs rose 30%-50% in the quarter and demand is 10 times the remaining 2027 capacity, per wallstengine at {{time:cw}}. BNP Paribas Exane downgraded Tesla to Underperform, per DeItaone at {{time:bnp}}. Johnson & Johnson gave 2027 earnings guidance below expectations, per DeItaone at {{time:jnj}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:inv}}",
+        "url": "https://x.com/DeItaone/status/2130255835875991936"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:jb}}",
+          "url": "https://x.com/DeItaone/status/2130246295352647941"
+        },
+        {
+          "name": "@wallstengine · {{time:cw}}",
+          "url": "https://x.com/wallstengine/status/2130228060242977267"
+        },
+        {
+          "name": "@DeItaone · {{time:bnp}}",
+          "url": "https://x.com/DeItaone/status/2130261759478858190"
+        },
+        {
+          "name": "@DeItaone · {{time:jnj}}",
+          "url": "https://x.com/DeItaone/status/2130261430939144426"
+        }
+      ],
+      "timeRefs": {
+        "inv": {
+          "at": "2026-12-08T10:59:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jb": {
+          "at": "2026-12-08T10:21:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cw": {
+          "at": "2026-12-08T09:08:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bnp": {
+          "at": "2026-12-08T11:22:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jnj": {
+          "at": "2026-12-08T11:21:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-tase",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · הבורסה והאוצר",
+        "en": "Israel · the exchange and the Treasury"
+      },
+      "headline": {
+        "he": "הבורסה בת״א עולה מעל 1% לקראת הממשלה החדשה; האוצר מתכנן לבטל הטבות מס של 30 מיליארד שקל",
+        "en": "TASE rises over 1% ahead of the new government; the Finance Ministry plans to scrap NIS 30 billion in tax breaks"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב עולה מעל 1% לקראת הממשלה החדשה, בהובלת מניות הביטוח והבנקים, לפי כלכליסט ב-{{time:ta}}. הגירעון נשאר 3.3% מהתוצר בנובמבר וההכנסות קפצו 10%, לפי כלכליסט ב-{{time:def}}. האוצר מתכנן לבטל הטבות מס בהיקף 30 מיליארד שקל, לפי גלובס ב-{{time:tax}}. אלביט תמכור פתרונות קשר טקטיים ב-150 מיליון דולר, לפי גלובס ב-{{time:elbit}}.",
+        "en": "The Tel Aviv exchange is up over 1% ahead of the new government, led by insurance and bank stocks, per Calcalist at {{time:ta}}. The deficit held at 3.3% of GDP in November while revenues jumped 10%, per Calcalist at {{time:def}}. The Finance Ministry plans to scrap NIS 30 billion in tax breaks, per Globes at {{time:tax}}. Elbit will sell tactical communications solutions for $150 million, per Globes at {{time:elbit}}."
+      },
+      "source": {
+        "name": "@calcalist · {{time:ta}}",
+        "url": "https://x.com/calcalist/status/2130225318934024232"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:def}}",
+          "url": "https://x.com/calcalist/status/2130258105950781605"
+        },
+        {
+          "name": "@globesnews · {{time:tax}}",
+          "url": "https://x.com/globesnews/status/2130280764583379049"
+        },
+        {
+          "name": "@globesnews · {{time:elbit}}",
+          "url": "https://x.com/globesnews/status/2130200649002315864"
+        }
+      ],
+      "timeRefs": {
+        "ta": {
+          "at": "2026-12-08T08:57:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "def": {
+          "at": "2026-12-08T11:08:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tax": {
+          "at": "2026-12-08T12:38:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "elbit": {
+          "at": "2026-12-08T07:19:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
