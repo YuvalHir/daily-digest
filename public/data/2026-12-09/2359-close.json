@@ -1,0 +1,459 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 37,
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "הפד העלה ריבית פה אחד וסימן שתי העלאות נוספות ב-2027; NVIDIA הגישה את הדו״ח 50 דקות לפני המועד",
+    "en": "The Fed hiked unanimously and signaled two more hikes in 2027; NVIDIA filed 50 minutes before the deadline"
+  },
+  "topSummary": {
+    "he": "הפד העלה את הריבית ב-25 נקודות בסיס בהצבעה פה אחד, ותרשים הנקודות מסמן שתי העלאות נוספות ב-2027. NVIDIA הגישה את הדו״ח המעוכב 50 דקות לפני המועד, אחרי התראת שווא של רויטרס.",
+    "en": "The Fed raised rates 25 basis points in a unanimous vote, and the dot plot signals two more hikes in 2027. NVIDIA filed its delayed report 50 minutes before the deadline, after a false Reuters alert."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "AVGO",
+    "TSLA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "fed-hike",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "הפד · העלאה פה אחד",
+        "en": "The Fed · a unanimous hike"
+      },
+      "headline": {
+        "he": "הפד העלה את הריבית ב-25 נקודות בסיס ל-4.00%-4.25% בהצבעה פה אחד, וסימן שתי העלאות נוספות ב-2027",
+        "en": "The Fed raised rates 25 basis points to 4.00%-4.25% in a unanimous vote and signaled two more hikes in 2027"
+      },
+      "summary": {
+        "he": "הפד העלה את הריבית ב-25 נקודות בסיס לטווח של 4.00%-4.25%, בהצבעה פה אחד של 12-0, העלאה שנייה בשלושה חודשים, לפי FirstSquawk ב-{{time:hike}}, charliebilello ב-{{time:cb}} ו-wallstengine ב-{{time:we}}. הריבית על הרזרבות עודכנה ל-4.15% והריבית על ה-RRP ל-4.00%. החציון בתרשים הנקודות מסמן שתי העלאות נוספות של 25 נקודות בסיס ב-2027, ורק חבר אחד רואה הורדה ב-2026; חוזי הריבית תימחרו בדיוק זאת מראש.",
+        "en": "The Fed raised rates 25 basis points to a 4.00%-4.25% range in a unanimous 12-0 vote, the second hike in three months, per FirstSquawk at {{time:hike}}, charliebilello at {{time:cb}} and wallstengine at {{time:we}}. The interest on reserve balances was set at 4.15% and the RRP rate at 4.00%. The dot-plot median signals two more 25 basis point hikes in 2027, and only one official sees a 2026 cut; fed funds futures had priced exactly this."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:hike}}",
+        "url": "https://x.com/FirstSquawk/status/2130740397592965505"
+      },
+      "secondarySources": [
+        {
+          "name": "@charliebilello · {{time:cb}}",
+          "url": "https://x.com/charliebilello/status/2130742478370202054"
+        },
+        {
+          "name": "@wallstengine · {{time:we}}",
+          "url": "https://x.com/wallstengine/status/2130739436589912107"
+        }
+      ],
+      "timeRefs": {
+        "hike": {
+          "at": "2026-12-09T19:04:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cb": {
+          "at": "2026-12-09T19:12:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "we": {
+          "at": "2026-12-09T19:00:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true
+    },
+    {
+      "id": "warsh-market",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "וורש · והתגובה",
+        "en": "Warsh · and the reaction"
+      },
+      "headline": {
+        "he": "וורש: המדיניות עצמאית והאינפלציה עדיין גבוהה מדי; המדדים מחקו את כל הירידות שלאחר ההחלטה",
+        "en": "Warsh: policy is independent and inflation is still too high; the indices erased all post-decision losses"
+      },
+      "summary": {
+        "he": "יו״ר הפד וורש אמר במסיבת העיתונאים שההחלטה הסירה מנה שנייה של מדיניות מקלה, שהאינפלציה עדיין גבוהה מדי כש-52% מרכיבי ה-PCE מעל 3%, ושהמדיניות המוניטרית עצמאית והוא מדבר עם הנשיא מדי פעם, לפי zerohedge ב-{{time:w}}. הוא ציין צמיחה פוטנציאלית חזקה על רקע הלם היצע חיובי, ושינויים אפשריים בתקשורת ב-2027 עם התראה מראש. המדדים ירדו כאחוז מיד אחרי ההודעה, אבל זינקו כ-100 נקודות מהשפל תוך 30 דקות ומחקו את כל הירידות, לפי KobeissiLetter ב-{{time:k}}. תשואת ה-10 שנים הסתיימה סביב 4.98% והדולר על 104.83.",
+        "en": "Fed Chair Warsh told the press conference that the decision removed a second dose of accommodation, that inflation is still too high with 52% of PCE components above 3%, and that monetary policy is independent while he speaks with the President periodically, per zerohedge at {{time:w}}. He cited strong potential growth on a positive supply shock and possible communications changes in 2027 with advance notice. The indices fell about 1% right after the statement but surged some 100 points off the low within 30 minutes and erased all post-Fed losses, per KobeissiLetter at {{time:k}}. The 10-year yield ended around 4.98% and the dollar index at 104.83."
+      },
+      "source": {
+        "name": "@zerohedge · {{time:w}}",
+        "url": "https://x.com/zerohedge/status/2130749917849145632"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:k}}",
+          "url": "https://x.com/KobeissiLetter/status/2130768606988505530"
+        }
+      ],
+      "timeRefs": {
+        "w": {
+          "at": "2026-12-09T19:42:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "k": {
+          "at": "2026-12-09T20:56:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "market-close",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט סגרה כמעט ללא שינוי אחרי ההחלטה: ה-S&P 500 עלה 0.01% והנאסד״ק 100 עלה 0.60%",
+        "en": "Wall Street closed nearly flat after the decision: the S&P 500 rose 0.01% and the Nasdaq 100 rose 0.60%"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC שנקראו בסריקת האספן, ה-S&P 500 סגר על 7,258.07 (עלייה של 0.01%), הנאסד״ק על 24,063.38 (עלייה של 0.16%), הדאו על 50,735.17 (ירידה של 0.01%) והנאסד״ק 100 על 26,852.44 (עלייה של 0.60%), וה-VIX ירד 5.04% ל-20.73. ההדפסות הלא רשמיות של FirstSquawk ב-{{time:fs}} היו קרובות לנתונים הסופיים. חוזי הזהב עלו 1.62% ל-3,858.60 דולר לפי CNBC, שהוא ספק מידע ולא בורסה. נפט WTI נסגר על 82.01 דולר, ירידה של 0.34%, וברנט על 89.70 דולר, ירידה של 1.16%, לפי FirstSquawk ב-{{time:wti}} וב-{{time:brent}}. טסלה ירדה 4.30% בלי קטליזטור מאומת אחד בחדשות.",
+        "en": "Per CNBC data read in the collector scan, the S&P 500 closed at 7,258.07 (up 0.01%), the Nasdaq at 24,063.38 (up 0.16%), the Dow at 50,735.17 (down 0.01%) and the Nasdaq 100 at 26,852.44 (up 0.60%), and the VIX fell 5.04% to 20.73. FirstSquawk's unofficial prints at {{time:fs}} were close to the finals. Gold futures rose 1.62% to $3,858.60 per CNBC, a data vendor and not an exchange. WTI crude settled at $82.01, down 0.34%, and Brent at $89.70, down 1.16%, per FirstSquawk at {{time:wti}} and {{time:brent}}. Tesla fell 4.30% with no single verified catalyst in the news."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:fs}}",
+        "url": "https://x.com/FirstSquawk/status/2130769979947806791"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:wti}}",
+          "url": "https://x.com/FirstSquawk/status/2130747227308183858"
+        },
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2130751345443606553"
+        }
+      ],
+      "timeRefs": {
+        "fs": {
+          "at": "2026-12-09T21:02:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wti": {
+          "at": "2026-12-09T19:31:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-09T19:48:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-filing",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · הדו״ח הוגש",
+        "en": "NVIDIA · filed"
+      },
+      "headline": {
+        "he": "אחרי התראת שווא של רויטרס שבוטלה, NVIDIA הגישה את הדו״ח 50 דקות לפני המועד החמור",
+        "en": "After a false Reuters alert was withdrawn, NVIDIA filed its report 50 minutes before the hard deadline"
+      },
+      "summary": {
+        "he": "ב-21:33 UTC יצאה התראת רויטרס על הגשת הדו״ח, ו-zerohedge ב-{{time:err}} ציין שהמניה קפצה וצנחה על טעות בחדשות; ב-21:37 רויטרס משכה את ההתראה והבהירה שהדו״ח לא הוגש, וב-21:42 ההגשה בפועל עלתה ל-EDGAR של ה-SEC, 50 דקות לפני המועד המוארך, לפי LiveSquawk ב-{{time:false}}, ב-{{time:fix}} וב-{{time:filed}}. NVIDIA סגרה בעלייה של 2.28% ל-132.82 דולר והוסיפה 1.50% במסחר המאוחר, לפי נתוני CNBC בסריקת האספן.",
+        "en": "At 21:33 UTC a Reuters alert went out saying the report had been filed, and zerohedge at {{time:err}} noted the stock pumped and dumped on a newswire error; at 21:37 Reuters withdrew the alert and clarified the report had not been filed, and at 21:42 the actual filing hit the SEC's EDGAR, 50 minutes before the extended deadline, per LiveSquawk at {{time:false}}, {{time:fix}} and {{time:filed}}. NVIDIA closed up 2.28% at $132.82 and added 1.50% after hours, per CNBC data in the collector scan."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:false}}",
+        "url": "https://x.com/LiveSquawk/status/2130777898512687569"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:err}}",
+          "url": "https://x.com/zerohedge/status/2130778219410235772"
+        },
+        {
+          "name": "@LiveSquawk · {{time:fix}}",
+          "url": "https://x.com/LiveSquawk/status/2130778924888257005"
+        },
+        {
+          "name": "@LiveSquawk · {{time:filed}}",
+          "url": "https://x.com/LiveSquawk/status/2130780260002111790"
+        }
+      ],
+      "timeRefs": {
+        "false": {
+          "at": "2026-12-09T21:33:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "err": {
+          "at": "2026-12-09T21:34:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fix": {
+          "at": "2026-12-09T21:37:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "filed": {
+          "at": "2026-12-09T21:42:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nvidia-huang",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "NVIDIA · תוכן הדו״ח",
+        "en": "NVIDIA · inside the filing"
+      },
+      "headline": {
+        "he": "הדו״ח חושף שהואנג התפטר ב-11 בנובמבר ומונה מחדש עם משכורת של דולר; הבית הלבן: אין ראיות שהפר חוקים",
+        "en": "The filing reveals Huang resigned on November 11 and was reinstated on a $1 salary; the White House: no evidence he broke laws"
+      },
+      "summary": {
+        "he": "הדו״ח מאשר חולשות מהותיות בבקרות הפנימיות, אבל קובע שהן לא הובילו לטעויות בדיווחים ולא נדרש שחזור, לפי wallstengine ב-{{time:mw}} ו-zerohedge ב-{{time:mw2}}. הבית הלבן מסר לדירקטוריון שאין לו ראיות שהואנג הפר חוקים, ה-SEC וה-DOJ בין החוקרים את פרשת Megaspeed, ו-NVIDIA תדווח בעצמה אם תמצא שמשלוחים לטייוואן הפרו את כללי הייצוא. הדו״ח חושף שהואנג התפטר מתפקיד נשיא ומנכ״ל ב-11 בנובמבר, ויתר על כ-189 מיליון דולר במניות שלא הבשילו, ומונה מחדש עם משכורת בסיס של דולר אחד וללא תמריצים או הקצאות חדשות עד שנת הכספים 2028, לפי FirstSquawk ב-{{time:res}} ו-unusual_whales ב-{{time:uw}}. בלומברג פרסמה כותרת שסיכמה את הסעיף כהתפטרות, ו-KobeissiLetter ב-{{time:kob}} סימן את הבלבול שנגרם.",
+        "en": "The filing confirms material weaknesses in internal controls but states they did not result in misstatements and no restatement is needed, per wallstengine at {{time:mw}} and zerohedge at {{time:mw2}}. The White House told the board it has no evidence Huang violated laws, the SEC and DOJ are among those probing the Megaspeed matter, and NVIDIA will self-report if it finds Taiwan deliveries violated export rules. The filing reveals Huang resigned as President and CEO on November 11, forfeited about $189 million in unvested equity, and was reinstated with a $1 base salary and no cash incentives or new equity through fiscal 2028, per FirstSquawk at {{time:res}} and unusual_whales at {{time:uw}}. Bloomberg published a headline summarizing that section as a resignation, and KobeissiLetter at {{time:kob}} flagged the confusion it caused."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:mw}}",
+        "url": "https://x.com/wallstengine/status/2130782102333661193"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:mw2}}",
+          "url": "https://x.com/zerohedge/status/2130782510867214450"
+        },
+        {
+          "name": "@FirstSquawk · {{time:res}}",
+          "url": "https://x.com/FirstSquawk/status/2130780434737057941"
+        },
+        {
+          "name": "@unusual_whales · {{time:uw}}",
+          "url": "https://x.com/unusual_whales/status/2130781385850003618"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:kob}}",
+          "url": "https://x.com/KobeissiLetter/status/2130785187923390976"
+        }
+      ],
+      "timeRefs": {
+        "mw": {
+          "at": "2026-12-09T21:50:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mw2": {
+          "at": "2026-12-09T21:51:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "res": {
+          "at": "2026-12-09T21:43:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "uw": {
+          "at": "2026-12-09T21:47:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kob": {
+          "at": "2026-12-09T22:02:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "broadcom",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "ברודקום · תוצאות",
+        "en": "Broadcom · earnings"
+      },
+      "headline": {
+        "he": "ברודקום הציגה רבעון חזק: הכנסות ה-AI זינקו 245% ל-22.3 מיליארד דולר, התחזית מעל הצפי ובייבק חדש של 20 מיליארד",
+        "en": "Broadcom posted a strong quarter: AI revenue jumped 245% to $22.3 billion, guidance above estimates and a new $20 billion buyback"
+      },
+      "summary": {
+        "he": "ברודקום דיווחה אחרי הסגירה על רווח מתואם של 3.91 דולר למניה מול תחזית של 3.81-3.85, והכנסות של 35.44 מיליארד דולר מול 34.88 צפוי, לפי FirstSquawk ב-{{time:av}} וב-{{time:av2}}. הכנסות השבבים ל-AI זינקו 245% לעומת אשתקד ל-22.3 מיליארד דולר. התחזית לרבעון הבא היא כ-38.7 מיליארד דולר הכנסות מול 37.59 צפוי, עם 26 מיליארד משבבי AI מול 24.67 צפוי. הדיבידנד עלה ב-11% ל-72 סנט, והוחלט על בייבק חדש של 20 מיליארד דולר עד סוף 2027, לפי zerohedge ב-{{time:zh}}. המניה עלתה כ-2% במסחר המאוחר.",
+        "en": "Broadcom reported after the close adjusted earnings of $3.91 per share against a $3.81-3.85 forecast and revenue of $35.44 billion against $34.88 billion expected, per FirstSquawk at {{time:av}} and {{time:av2}}. AI semiconductor revenue jumped 245% year over year to $22.3 billion. Next-quarter guidance is about $38.7 billion in revenue against $37.59 billion expected, with $26 billion from AI chips against $24.67 billion expected. The dividend rose 11% to 72 cents and a new $20 billion buyback runs through end-2027, per zerohedge at {{time:zh}}. The stock rose about 2% after hours."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:av}}",
+        "url": "https://x.com/FirstSquawk/status/2130775307460505925"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:av2}}",
+          "url": "https://x.com/FirstSquawk/status/2130775318319513673"
+        },
+        {
+          "name": "@zerohedge · {{time:zh}}",
+          "url": "https://x.com/zerohedge/status/2130774874339627271"
+        }
+      ],
+      "timeRefs": {
+        "av": {
+          "at": "2026-12-09T21:23:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "av2": {
+          "at": "2026-12-09T21:23:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "zh": {
+          "at": "2026-12-09T21:21:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-government",
+      "section": "israel",
+      "priority": 7,
+      "kicker": {
+        "he": "ישראל · ההשבעה מחר",
+        "en": "Israel · the swearing-in tomorrow"
+      },
+      "headline": {
+        "he": "הכנסת תכנס מחר ב-14:00 להשבעת ממשלת איזנקוט; פורסמו ההסכמים הקואליציוניים",
+        "en": "The Knesset convenes tomorrow at 14:00 to swear in the Eisenkot government; the coalition agreements were published"
+      },
+      "summary": {
+        "he": "הכנסת תכנס מחר ב-14:00 להשבעת ממשלת איזנקוט, לפי כלכליסט ב-{{time:sw}}. ההסכמים הקואליציוניים שפורסמו כוללים מיליארדים למפלגות החרדיות, תיקון המאפשר להרחיב הפרדה מגדרית בעסקים פרטיים, ומתווה שבו אברכים יחתמו על הצהרה על מעמדם העתידי במקום מעצרים, לפי כלכליסט ב-{{time:agr}} וב-{{time:agr2}}. הכנסת ביטלה את חוק הרכב הוועדה לבחירת שופטים, והיועצת המשפטית לממשלה סגרה את החקירות נגד מירי רגב, אלי כהן וגלעד קריב, לפי גלובס ב-{{time:ag}}.",
+        "en": "The Knesset convenes tomorrow at 14:00 to swear in the Eisenkot government, per Calcalist at {{time:sw}}. The published coalition agreements include billions for the Haredi parties, an amendment allowing expanded gender segregation in private businesses, and an outline under which yeshiva students would sign a declaration on their future status instead of arrests, per Calcalist at {{time:agr}} and {{time:agr2}}. The Knesset repealed the Judicial Selection Committee composition law, and the Attorney General closed the investigations into Miri Regev, Eli Cohen and Gilad Kariv, per Globes at {{time:ag}}."
+      },
+      "source": {
+        "name": "@calcalist · {{time:sw}}",
+        "url": "https://x.com/calcalist/status/2130678968408047777"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:agr}}",
+          "url": "https://x.com/calcalist/status/2130705174432010476"
+        },
+        {
+          "name": "@calcalist · {{time:agr2}}",
+          "url": "https://x.com/calcalist/status/2130714159511691646"
+        },
+        {
+          "name": "@globesnews · {{time:ag}}",
+          "url": "https://x.com/globesnews/status/2130741853582508537"
+        }
+      ],
+      "timeRefs": {
+        "sw": {
+          "at": "2026-12-09T15:00:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "agr": {
+          "at": "2026-12-09T16:44:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "agr2": {
+          "at": "2026-12-09T17:20:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ag": {
+          "at": "2026-12-09T19:10:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-markets",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · הבורסה וקארפור",
+        "en": "Israel · the exchange and Carrefour"
+      },
+      "headline": {
+        "he": "הבורסה בת״א ירדה לקראת ההשבעה; קארפור עצרה את ההנפקה בישראל ובדרך להימכר לסופר ספיר",
+        "en": "TASE fell ahead of the swearing-in; Carrefour halted its Israel IPO and is on track to be sold to Super Sapir"
+      },
+      "summary": {
+        "he": "הבורסה בתל אביב ירדה בהובלת הבנקים והביטוח על רקע ההתפתחויות הפוליטיות ולקראת ההשבעה, ומניות הביטחון עלו, לפי TASE_IL ב-{{time:tase}}. קארפור עצרה את ההנפקה בישראל והרשת בדרך להימכר לסופר ספיר, לפי כלכליסט ב-{{time:carr}}. משקיעים מוסדיים קנו מניות שבבים ב-10.8 מיליארד שקל ממש לפני הצלילה, וכ-13 מיליארד שקל נמחקו מחיסכון הציבור, לפי כלכליסט ב-{{time:inst}}.",
+        "en": "The Tel Aviv exchange fell, led by banks and insurance, on the political developments and ahead of the swearing-in, while defense stocks gained, per TASE_IL at {{time:tase}}. Carrefour halted its Israel IPO and the chain is on track to be sold to Super Sapir, per Calcalist at {{time:carr}}. Institutional investors bought NIS 10.8 billion of chip stocks just before the plunge, with about NIS 13 billion wiped from public savings, per Calcalist at {{time:inst}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2130697974409830609"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:carr}}",
+          "url": "https://x.com/calcalist/status/2130694038261219678"
+        },
+        {
+          "name": "@calcalist · {{time:inst}}",
+          "url": "https://x.com/calcalist/status/2130648663525658729"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-09T16:15:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "carr": {
+          "at": "2026-12-09T16:00:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "inst": {
+          "at": "2026-12-09T13:00:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
