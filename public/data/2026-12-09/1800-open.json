@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 36,
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "יום הפד: וול סטריט נפתחה בירידות קלות לקראת החלטת הריבית הערב",
+    "en": "Fed day: Wall Street opened slightly lower ahead of tonight's rate decision"
+  },
+  "topSummary": {
+    "he": "הפד מכריז הערב על הריבית, עם הסתברות של 98% להעלאה של 25 נקודות בסיס. בחצות וחצי פג גם המועד להגשת הדו״ח המעוכב של NVIDIA.",
+    "en": "The Fed decides rates tonight, with a 98% probability of a 25 basis point hike. NVIDIA's delayed filing deadline also expires at half past midnight."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "NVDA",
+    "GME",
+    "GC=F"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "fed-decision",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "הפד · ההחלטה הערב",
+        "en": "The Fed · decision tonight"
+      },
+      "headline": {
+        "he": "הפד מכריז הערב על הריבית: הסתברות של 98% להעלאה של 25 נקודות בסיס, והתרשים צפוי לסמן שתי העלאות ב-2027",
+        "en": "The Fed decides rates tonight: a 98% probability of a 25 basis point hike, and the dot plot is expected to signal two hikes in 2027"
+      },
+      "summary": {
+        "he": "הפד מפרסם הערב (21:00 שעון ישראל) את החלטת הריבית, ויו״ר הפד וורש יקיים מסיבת עיתונאים ב-21:30. לפי סוחרי Kalshi, דרך wallstengine ב-{{time:kalshi}}, ההסתברות להעלאה של 25 נקודות בסיס היא 98%. לפי LiveSquawk ב-{{time:hawk}}, זו תהיה ״העלאה נצית״: תרשים הנקודות צפוי לעבור מאפס העלאות ב-2027 לשתיים, וחוזי הריבית כבר מתמחרים שתי העלאות עד אמצע 2027. מושב הפגישה נפתח כמתוכנן בבוקר, לפי FirstSquawk ב-{{time:mtg}}. מחנ׳ המיעוט סביב הנגיד וולר פתוח להעלאה של 50 נקודות בסיס, לפי ניתוח של LiveSquawk ב-{{time:waller}}.",
+        "en": "The Fed publishes its rate decision tonight (21:00 Israel time), and Chair Warsh holds a press conference at 21:30. Per Kalshi traders, via wallstengine at {{time:kalshi}}, the probability of a 25 basis point hike is 98%. Per LiveSquawk at {{time:hawk}}, this would be a hawkish hike: the dot plot is expected to move from no 2027 hikes to two, and fed funds futures already price two hikes by mid-2027. The meeting began as scheduled in the morning, per FirstSquawk at {{time:mtg}}. A minority camp around Governor Waller is open to a 50 basis point hike, per LiveSquawk analysis at {{time:waller}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:kalshi}}",
+        "url": "https://x.com/wallstengine/status/2130561531381502245"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:hawk}}",
+          "url": "https://x.com/LiveSquawk/status/2130583552219906482"
+        },
+        {
+          "name": "@FirstSquawk · {{time:mtg}}",
+          "url": "https://x.com/FirstSquawk/status/2130668208428556307"
+        },
+        {
+          "name": "@LiveSquawk · {{time:waller}}",
+          "url": "https://x.com/LiveSquawk/status/2130619375736459661"
+        }
+      ],
+      "timeRefs": {
+        "kalshi": {
+          "at": "2026-12-09T07:13:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hawk": {
+          "at": "2026-12-09T08:41:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mtg": {
+          "at": "2026-12-09T14:17:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "waller": {
+          "at": "2026-12-09T11:03:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true
+    },
+    {
+      "id": "fed-politics",
+      "section": "geopolitics",
+      "priority": 2,
+      "kicker": {
+        "he": "הפד · לחץ פוליטי",
+        "en": "The Fed · political pressure"
+      },
+      "headline": {
+        "he": "יועצת טראמפ פנתה לנגידי הפד בדרישה להוריד ריבית; בכיר בבית הלבן: ״הפד פוליטי לגמרי״",
+        "en": "A Trump aide emailed Fed governors demanding lower rates; a White House official: \"The Fed is totally political\""
+      },
+      "summary": {
+        "he": "נטלי הרפ, יועצת של הנשיא טראמפ, שלחה בסוף השבוע מייל לנגידי הפד עם דרישתו של טראמפ להוריד את הריבית, לפי CNBC דרך wallstengine ב-{{time:harp}}. בכיר בבית הלבן אמר שהפד ״פוליטי לגמרי״, לפי StockMKTNewz ב-{{time:wh}}. טראמפ עצמו פרסם קריאה פומבית להורדות ריבית, לפי KobeissiLetter ב-{{time:trump}}.",
+        "en": "Natalie Harp, an aide to President Trump, emailed Fed governors over the weekend with Trump's demand for lower rates, per CNBC via wallstengine at {{time:harp}}. A White House official said the Fed is \"totally political\", per StockMKTNewz at {{time:wh}}. Trump himself posted a public call for rate cuts, per KobeissiLetter at {{time:trump}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:harp}}",
+        "url": "https://x.com/wallstengine/status/2130561531381502245"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:wh}}",
+          "url": "https://x.com/StockMKTNewz/status/2130665044954296779"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:trump}}",
+          "url": "https://x.com/KobeissiLetter/status/2130653462664708415"
+        }
+      ],
+      "timeRefs": {
+        "harp": {
+          "at": "2026-12-09T07:13:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wh": {
+          "at": "2026-12-09T14:05:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "trump": {
+          "at": "2026-12-09T13:19:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "market-open",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "המסחר · פתיחה",
+        "en": "The open"
+      },
+      "headline": {
+        "he": "וול סטריט נפתחה בירידות קלות לקראת הפד; הזהב עלה כאחוז ומתקרב ל-3,800 דולר",
+        "en": "Wall Street opened slightly lower ahead of the Fed; gold rose about 1% toward $3,800"
+      },
+      "summary": {
+        "he": "לפי הדפסות לא רשמיות של FirstSquawk ב-{{time:sp}}, {{time:nq}} ו-{{time:dow}}, ה-S&P 500 נפתח בירידה של 0.35% ל-7,231.44, הנאסד״ק ירד 0.44% ל-23,920.84 והדאו ירד 0.30% ל-50,585.25. תשואת האג״ח ל-10 שנים ירדה ב-5 נקודות בסיס ל-4.97%, לפי FirstSquawk ב-{{time:y10}}. הזהב עלה כאחוז ל-3,793 דולר לאונקיה ומתמיד מתחת ל-3,800 דולר לקראת ההחלטה, לפי FirstSquawk ב-{{time:gold}}. בטרום מסחר NVIDIA עלתה 1.5% ומיקרוסופט ירדה 2.7%, לפי zerohedge ב-{{time:mag7}}.",
+        "en": "Per unofficial FirstSquawk prints at {{time:sp}}, {{time:nq}} and {{time:dow}}, the S&P 500 opened down 0.35% at 7,231.44, the Nasdaq fell 0.44% to 23,920.84 and the Dow fell 0.30% to 50,585.25. The 10-year yield fell 5 basis points to 4.97%, per FirstSquawk at {{time:y10}}. Gold rose about 1% to $3,793 an ounce, holding below $3,800 ahead of the decision, per FirstSquawk at {{time:gold}}. In premarket NVIDIA rose 1.5% and Microsoft fell 2.7%, per zerohedge at {{time:mag7}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:sp}}",
+        "url": "https://x.com/FirstSquawk/status/2130671768604119460"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:nq}}",
+          "url": "https://x.com/FirstSquawk/status/2130671783858872773"
+        },
+        {
+          "name": "@FirstSquawk · {{time:dow}}",
+          "url": "https://x.com/FirstSquawk/status/2130671754825859319"
+        },
+        {
+          "name": "@FirstSquawk · {{time:y10}}",
+          "url": "https://x.com/FirstSquawk/status/2130596427957211331"
+        },
+        {
+          "name": "@FirstSquawk · {{time:gold}}",
+          "url": "https://x.com/FirstSquawk/status/2130672330221519342"
+        },
+        {
+          "name": "@zerohedge · {{time:mag7}}",
+          "url": "https://x.com/zerohedge/status/2130652286170878364"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-09T14:31:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nq": {
+          "at": "2026-12-09T14:31:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-09T14:31:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "y10": {
+          "at": "2026-12-09T09:32:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "gold": {
+          "at": "2026-12-09T14:34:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mag7": {
+          "at": "2026-12-09T13:14:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-10q",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "NVIDIA · המועד היום",
+        "en": "NVIDIA · deadline today"
+      },
+      "headline": {
+        "he": "המועד החמור להגשת הדו״ח המעוכב של NVIDIA הוא היום בחצות וחצי; Semafor: החברה בכיוון להספיק",
+        "en": "NVIDIA's hard deadline for its delayed filing is tonight at half past midnight; Semafor: the company is on track"
+      },
+      "summary": {
+        "he": "המועד המוארך להגשת הדו״ח הרבעוני של NVIDIA פג היום ב-17:30 שעון ניו יורק, חצות וחצי בישראל, ולפי Semafor החברה בכיוון להגיש בזמן, דרך StockMKTNewz ב-{{time:dl}}. ההגשה התעכבה אחרי שהחברה דיווחה על חולשות מהותיות בבקרות הפנימיות, לפי wallstengine ב-{{time:mw}}. עלות הביטוח מפני חדלות פירעון של החברה זינקה ב-290% מהתחלת השנה לכ-136 נקודות בסיס, ו-S&P שוקלת להוריד את הדירוג AA, לפי wallstengine ב-{{time:cds}}. Canaccord פתחה כיסוי ב-Buy עם יעד של 180 דולר, לפי StockMKTNewz ב-{{time:cana}}. Megaspeed מכחישה רשמית ששואי ״סם״ שאו היה אי פעם עובד שלה או מורשה לפעול בשמה, לפי wallstengine ב-{{time:mega}}.",
+        "en": "NVIDIA's extended quarterly filing deadline expires today at 5:30 PM New York time, half past midnight in Israel, and per Semafor the company is on track to file on time, via StockMKTNewz at {{time:dl}}. The filing was delayed after the company reported material weaknesses in internal controls, per wallstengine at {{time:mw}}. The cost of insuring against the company's default jumped 290% year to date to about 136 basis points, and S&P is weighing a cut to its AA rating, per wallstengine at {{time:cds}}. Canaccord initiated coverage at Buy with a $180 target, per StockMKTNewz at {{time:cana}}. Megaspeed formally denies that Shuwei \"Sam\" Shao was ever its employee or authorized to act on its behalf, per wallstengine at {{time:mega}}."
+      },
+      "source": {
+        "name": "@StockMKTNewz · {{time:dl}}",
+        "url": "https://x.com/StockMKTNewz/status/2130663731117912495"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:mw}}",
+          "url": "https://x.com/wallstengine/status/2130673363547021652"
+        },
+        {
+          "name": "@wallstengine · {{time:cds}}",
+          "url": "https://x.com/wallstengine/status/2130572982204707080"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:cana}}",
+          "url": "https://x.com/StockMKTNewz/status/2130678857481007556"
+        },
+        {
+          "name": "@wallstengine · {{time:mega}}",
+          "url": "https://x.com/wallstengine/status/2130655488459333689"
+        }
+      ],
+      "timeRefs": {
+        "dl": {
+          "at": "2026-12-09T13:59:53+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mw": {
+          "at": "2026-12-09T14:38:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cds": {
+          "at": "2026-12-09T07:59:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cana": {
+          "at": "2026-12-09T15:00:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mega": {
+          "at": "2026-12-09T13:27:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "chips-china",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "שבבים · סין",
+        "en": "Chips · China"
+      },
+      "headline": {
+        "he": "דיווח יחיד: ארה״ב בוחנת את תפקיד AWS ומיקרוסופט במתן גישה של סין לשבבי AI מתקדמים",
+        "en": "Single-source report: the US is examining the role of AWS and Microsoft in enabling Chinese access to advanced AI chips"
+      },
+      "summary": {
+        "he": "ארה״ב בוחנת את התפקיד של AWS ומיקרוסופט במתן גישה של סין לשבבי AI ומודלים מתקדמים, לפי דיווח יחיד של Culpium דרך zerohedge ב-{{time:aws}}. מגבלות הייצוא האמריקאיות על שבבי NVIDIA ומכשירי ASML בדרך לעבור בקונגרס, לפי בלומברג דרך LiveSquawk ב-{{time:cong}}. ה-CIA משתף מודיעין חסוי בדרגה הגבוהה ביותר על עבודת ה-AI של סין עם חברות AI אמריקאיות מובילות, שבירה של טאבו בן עשרות שנים, לפי הוושינגטון פוסט דרך unusual_whales ב-{{time:cia}}.",
+        "en": "The US is examining the role of AWS and Microsoft in enabling Chinese access to advanced AI chips and models, per a single-source Culpium report via zerohedge at {{time:aws}}. US export curbs on NVIDIA chips and ASML tools are set to pass Congress, per Bloomberg via LiveSquawk at {{time:cong}}. The CIA is sharing top-secret intelligence on China's AI work with leading US AI companies, breaking a decades-old taboo, per the Washington Post via unusual_whales at {{time:cia}}."
+      },
+      "source": {
+        "name": "@zerohedge · {{time:aws}}",
+        "url": "https://x.com/zerohedge/status/2130650786874978432"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:cong}}",
+          "url": "https://x.com/LiveSquawk/status/2130554214199726488"
+        },
+        {
+          "name": "@unusual_whales · {{time:cia}}",
+          "url": "https://x.com/unusual_whales/status/2130622737202716719"
+        }
+      ],
+      "timeRefs": {
+        "aws": {
+          "at": "2026-12-09T13:08:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cong": {
+          "at": "2026-12-09T06:44:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cia": {
+          "at": "2026-12-09T11:17:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-data",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "נתונים · דיור",
+        "en": "Data · housing"
+      },
+      "headline": {
+        "he": "מכירת הבתים הקיימים בארה״ב צנחה 6.2% לשפל של כ-16 שנה וחצי; Redfin: ירידת מחירים ראשונה מאז 2023",
+        "en": "US existing home sales plunged 6.2% to a roughly 16-and-a-half-year low; Redfin: first price decline since 2023"
+      },
+      "summary": {
+        "he": "מכירת הבתים הקיימים בארה״ב בנובמבר צנחה 6.2% ל-3.49 מיליון, מול תחזית של 3.65 מיליון, הנתון השני הנמוך בהיסטוריה והנמוך בכ-16.5 שנים, לפי LiveSquawk ב-{{time:eh}} ו-wallstengine ב-{{time:eh2}}. מחיר החציון ירד 0.1% ל-409.6 אלף דולר, ולפי Redfin, דרך StockMKTNewz ב-{{time:red}}, המחירים ירדו 0.8% ב-42 שוקי קונים, הירידה המשמעותית הראשונה מאז 2023. מלאי הסיטונאות באוקטובר עלה 1.0% מול תחזית של 0.9%, לפי LiveSquawk ב-{{time:inv}}.",
+        "en": "US existing home sales in November plunged 6.2% to 3.49 million against a 3.65 million forecast, the second-lowest reading on record and the lowest in about 16.5 years, per LiveSquawk at {{time:eh}} and wallstengine at {{time:eh2}}. The median price fell 0.1% to $409.6 thousand, and per Redfin, via StockMKTNewz at {{time:red}}, prices fell 0.8% across 42 buyer's markets, the first meaningful decline since 2023. October wholesale inventories rose 1.0% against a 0.9% forecast, per LiveSquawk at {{time:inv}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:eh}}",
+        "url": "https://x.com/LiveSquawk/status/2130679498559676919"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:eh2}}",
+          "url": "https://x.com/wallstengine/status/2130679691279573452"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:red}}",
+          "url": "https://x.com/StockMKTNewz/status/2130649615867244659"
+        },
+        {
+          "name": "@LiveSquawk · {{time:inv}}",
+          "url": "https://x.com/LiveSquawk/status/2130679574388515085"
+        }
+      ],
+      "timeRefs": {
+        "eh": {
+          "at": "2026-12-09T15:02:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "eh2": {
+          "at": "2026-12-09T15:03:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "red": {
+          "at": "2026-12-09T13:03:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "inv": {
+          "at": "2026-12-09T15:02:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "corporate-briefs",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "קצרים · חברות",
+        "en": "Briefs · companies"
+      },
+      "headline": {
+        "he": "GME מכרה את כל הביטקוין שלה; סמנכ״ל הכספים של SpaceX: המיזוג עם טסלה נפל על שווי; ג׳יי פי מורגן בונה מעבדת AI",
+        "en": "GME sold all its bitcoin; SpaceX's CFO: the Tesla merger fell apart over valuation; JPMorgan is building an AI lab"
+      },
+      "summary": {
+        "he": "GME מכרה את כל אחזקת הביטקוין שלה, כ-3,858 מטבעות תמורת 328.7 מיליון דולר, כ-85,200 דולר למטבע, כ-20% מתחת למחיר העלות, לפי unusual_whales ב-{{time:gme}}; החברה מדווחת היום. סמנכ״ל הכספים של SpaceX אמר שהמיזוג עם טסלה נפל על פערי שווי, שהחברה רואה קו ישיר לתוספת 10GW של חישוב AI ב-2027, ושחברות הסלולר ״מפוחדות למדי״ מהשירות הישיר של סטארלינק שיושק בתחילת השנה הבאה, לפי wallstengine ב-{{time:spx}} וב-{{time:stlink}}. במנותק, מנכ״ל אפולו סיפר ש-SpaceX ביקשה 40 מיליארד דולר וקיבלה 44, לפי wallstengine ב-{{time:apollo}}. ג׳יי פי מורגן בונה מעבדת AI שתאמן מודלי יסוד משלה על נתוני שוק, לפי wallstengine ב-{{time:jpm}}.",
+        "en": "GME sold its entire bitcoin holding, about 3,858 coins for $328.7 million, roughly $85,200 each and about 20% below cost, per unusual_whales at {{time:gme}}; the company reports today. SpaceX's CFO said the Tesla merger fell apart over valuation, that the company has a line of sight to an added 10GW of AI compute in 2027, and that carriers are pretty freaked out by Starlink's direct-to-cell service launching early next year, per wallstengine at {{time:spx}} and {{time:stlink}}. Separately, Apollo's CEO said SpaceX asked for $40 billion and got $44 billion, per wallstengine at {{time:apollo}}. JPMorgan is building an AI lab to train its own foundation models on market data, per wallstengine at {{time:jpm}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:gme}}",
+        "url": "https://x.com/unusual_whales/status/2130627770203979960"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:spx}}",
+          "url": "https://x.com/wallstengine/status/2130626334846341367"
+        },
+        {
+          "name": "@wallstengine · {{time:stlink}}",
+          "url": "https://x.com/wallstengine/status/2130607286439825531"
+        },
+        {
+          "name": "@wallstengine · {{time:apollo}}",
+          "url": "https://x.com/wallstengine/status/2130669931092201912"
+        },
+        {
+          "name": "@wallstengine · {{time:jpm}}",
+          "url": "https://x.com/wallstengine/status/2130680908697194673"
+        }
+      ],
+      "timeRefs": {
+        "gme": {
+          "at": "2026-12-09T11:37:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spx": {
+          "at": "2026-12-09T11:31:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "stlink": {
+          "at": "2026-12-09T10:15:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "apollo": {
+          "at": "2026-12-09T14:24:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jpm": {
+          "at": "2026-12-09T15:08:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "geopolitics-briefs",
+      "section": "geopolitics",
+      "priority": 8,
+      "kicker": {
+        "he": "גיאופוליטיקה · קצרים",
+        "en": "Geopolitics · briefs"
+      },
+      "headline": {
+        "he": "הקואליציה בראשות סעודיה: מגדל קינגדום בריאד נפגע ו-13 נפצעו; ה-SBU תקף מחסן נפט של רוסנפט",
+        "en": "The Saudi-led coalition: Riyadh's Kingdom Tower was hit and 13 were injured; the SBU struck a Rosneft oil depot"
+      },
+      "summary": {
+        "he": "הקואליציה בראשות סעודיה מסרה שמגדל קינגדום בריאד ניזוק ו-13 בני אדם נפצעו, ושתי טילים חות'יים יורטו, לפי טיים אוף ישראל דרך LiveSquawk ב-{{time:sa}}; ל-zerohedge ב-{{time:sa2}} יש תמונות מהנזק. ה-SBU האוקראיני מסר שתקף מחסן נפט של רוסנפט בקרסנודר, לפי FirstSquawk ב-{{time:sbu}}. שר החוץ הבריטי זימן את שגריר איראן, לפי FirstSquawk ב-{{time:uk}}.",
+        "en": "The Saudi-led coalition said Riyadh's Kingdom Tower was damaged and 13 people were injured, with two Houthi missiles intercepted, per Times of Israel via LiveSquawk at {{time:sa}}; zerohedge at {{time:sa2}} has photos of the damage. Ukraine's SBU said it struck a Rosneft oil depot in Krasnodar, per FirstSquawk at {{time:sbu}}. The British foreign secretary summoned the Iranian ambassador, per FirstSquawk at {{time:uk}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:sa}}",
+        "url": "https://x.com/LiveSquawk/status/2130554214199726488"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:sa2}}",
+          "url": "https://x.com/zerohedge/status/2130652547526398339"
+        },
+        {
+          "name": "@FirstSquawk · {{time:sbu}}",
+          "url": "https://x.com/FirstSquawk/status/2130605357689188516"
+        },
+        {
+          "name": "@FirstSquawk · {{time:uk}}",
+          "url": "https://x.com/FirstSquawk/status/2130571614018572548"
+        }
+      ],
+      "timeRefs": {
+        "sa": {
+          "at": "2026-12-09T06:44:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sa2": {
+          "at": "2026-12-09T13:15:27+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sbu": {
+          "at": "2026-12-09T10:07:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "uk": {
+          "at": "2026-12-09T07:53:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-government",
+      "section": "israel",
+      "priority": 9,
+      "kicker": {
+        "he": "ישראל · הממשלה החדשה",
+        "en": "Israel · the new government"
+      },
+      "headline": {
+        "he": "איזנקוט הגיע להסכם קואליציוני עם יהדות התורה; הכנסת תאשר מחר את הממשלה החדשה",
+        "en": "Eisenkot reached a coalition deal with United Torah Judaism; the Knesset approves the new government tomorrow"
+      },
+      "summary": {
+        "he": "איזנקוט הגיע להסכם קואליציוני עם יהדות התורה, לפי שורת חדשות של zerohedge ב-{{time:deal}}. מליאת הכנסת תכנס מחר ב-14:00 לאישור הממשלה החדשה, וההסכמים הקואליציוניים כוללים מיליארדים לחרדים, לפי כלכליסט ב-{{time:knesset}} וב-{{time:money}}. הכנסת ביטלה את חוק הרכב הוועדה לבחירת שופטים, לפי כלכליסט ב-{{time:jud}}.",
+        "en": "Eisenkot reached a coalition agreement with United Torah Judaism, per a zerohedge wire line at {{time:deal}}. The Knesset convenes tomorrow at 14:00 to approve the new government, and the coalition agreements include billions for the Haredim, per Calcalist at {{time:knesset}} and {{time:money}}. The Knesset repealed the Judicial Selection Committee composition law, per Calcalist at {{time:jud}}."
+      },
+      "source": {
+        "name": "@zerohedge · {{time:deal}}",
+        "url": "https://x.com/zerohedge/status/2130645689160053058"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:knesset}}",
+          "url": "https://x.com/calcalist/status/2130559571009700062"
+        },
+        {
+          "name": "@calcalist · {{time:money}}",
+          "url": "https://x.com/calcalist/status/2130653324878008718"
+        },
+        {
+          "name": "@calcalist · {{time:jud}}",
+          "url": "https://x.com/calcalist/status/2130597271368769558"
+        }
+      ],
+      "timeRefs": {
+        "deal": {
+          "at": "2026-12-09T12:48:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "knesset": {
+          "at": "2026-12-09T07:06:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "money": {
+          "at": "2026-12-09T13:18:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jud": {
+          "at": "2026-12-09T09:35:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-markets",
+      "section": "israel",
+      "priority": 10,
+      "kicker": {
+        "he": "ישראל · הבורסה והאוצר",
+        "en": "Israel · the exchange and the Treasury"
+      },
+      "headline": {
+        "he": "הבורסה בת״א ירדה 0.8%; מוסדיים קנו מניות שבבים ב-10.8 מיליארד שקל ממש לפני הצלילה",
+        "en": "TASE fell 0.8%; institutions bought NIS 10.8 billion of chip stocks just before the plunge"
+      },
+      "summary": {
+        "he": "מדד ת״א 35 ירד 0.8% נכון ל-17:00, לפי דה מרקר ב-{{time:ta35}}. משקיעים מוסדיים קנו מניות שבבים ב-10.8 מיליארד שקל ממש לפני הצלילה, וכ-13 מיליארד שקל נמחקו מחיסכון הציבור, לפי כלכליסט ב-{{time:inst}}. פניקס עומדת לרכוש את משרד המשפחה הגדול בישראל, לפי כלכליסט ב-{{time:phoenix}}. באוצר שוקלים ביטול פטורים ממע״מ או העלאתו ב-2%, וקיצוצי מס לעשירונים העליונים במימון ביטול פטורים, לפי כלכליסט ב-{{time:vat}} ודה מרקר ב-{{time:vat2}}.",
+        "en": "The TA-35 index fell 0.8% as of 17:00, per TheMarker at {{time:ta35}}. Institutional investors bought NIS 10.8 billion of chip stocks just before the plunge, with about NIS 13 billion wiped from public savings, per Calcalist at {{time:inst}}. Phoenix is set to acquire Israel's largest family office, per Calcalist at {{time:phoenix}}. The Finance Ministry is weighing scrapping VAT exemptions or raising it by 2%, with tax cuts for top deciles funded by removing exemptions, per Calcalist at {{time:vat}} and TheMarker at {{time:vat2}}."
+      },
+      "source": {
+        "name": "@TheMarker · {{time:ta35}}",
+        "url": "https://x.com/TheMarker/status/2130678934702354913"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:inst}}",
+          "url": "https://x.com/calcalist/status/2130648663525658729"
+        },
+        {
+          "name": "@calcalist · {{time:phoenix}}",
+          "url": "https://x.com/calcalist/status/2130535412196323708"
+        },
+        {
+          "name": "@calcalist · {{time:vat}}",
+          "url": "https://x.com/calcalist/status/2130539186969309243"
+        },
+        {
+          "name": "@TheMarker · {{time:vat2}}",
+          "url": "https://x.com/TheMarker/status/2130663832527704438"
+        }
+      ],
+      "timeRefs": {
+        "ta35": {
+          "at": "2026-12-09T15:00:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "inst": {
+          "at": "2026-12-09T13:00:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "phoenix": {
+          "at": "2026-12-09T05:30:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vat": {
+          "at": "2026-12-09T05:45:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vat2": {
+          "at": "2026-12-09T14:00:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
