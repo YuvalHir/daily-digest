@@ -1,0 +1,452 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 38,
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "וול סטריט פתחה בירידות אחרי שנתוני האינפלציה בארה\"ב תאמו את הצפי",
+    "en": "Wall Street opened lower after US inflation matched forecasts"
+  },
+  "topSummary": {
+    "he": "האינפלציה בארה\"ב תאמה את התחזיות. וול סטריט נפתחה בירידות, אבל נאסד\"ק 100 התאושש ועבר לעלייה בתחילת המסחר.",
+    "en": "US inflation matched forecasts. Wall Street opened lower, but the Nasdaq 100 recovered and turned positive in early trading."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "AVGO",
+    "CAT"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-open",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תמונת פתיחה",
+        "en": "Wall Street · opening snapshot"
+      },
+      "headline": {
+        "he": "וול סטריט נפתחה בירידות, ובהמשך נאסד\"ק 100 עבר לעלייה",
+        "en": "Wall Street opened lower, then the Nasdaq 100 turned positive"
+      },
+      "summary": {
+        "he": "בדקות הראשונות למסחר ירד S&P 500 ב-0.71% לפי FirstSquawk ב-{{time:sp}}, מדד נאסד\"ק המשולב ירד ב-0.56% ב-{{time:nas}} והדאו ירד ב-1.13% ב-{{time:dow}}. לפי KobeissiLetter ב-{{time:ndx}}, מדד נאסד\"ק 100 כבר מחק את הירידות ועבר לעלייה. מנגד, ראסל 2000 ירד ב-1.4% ונגע בשפל של יותר משבועיים, לפי DeItaone ב-{{time:russell}}.",
+        "en": "In the first minutes of trading, the S&P 500 fell 0.71%, per FirstSquawk at {{time:sp}}, the Nasdaq Composite fell 0.56% at {{time:nas}}, and the Dow fell 1.13% at {{time:dow}}. By {{time:ndx}}, the Nasdaq 100 had erased its losses and turned positive, per KobeissiLetter. The Russell 2000, by contrast, fell 1.4% and touched a more than two-week low, per DeItaone at {{time:russell}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:sp}}",
+        "url": "https://x.com/FirstSquawk/status/2131034586989945145"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:nas}}",
+          "url": "https://x.com/FirstSquawk/status/2131034568115523916"
+        },
+        {
+          "name": "@FirstSquawk · {{time:dow}}",
+          "url": "https://x.com/FirstSquawk/status/2131034604010451193"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:ndx}}",
+          "url": "https://x.com/KobeissiLetter/status/2131038044878725370"
+        },
+        {
+          "name": "@DeItaone · {{time:russell}}",
+          "url": "https://x.com/DeItaone/status/2131042290944586144"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-10T14:33:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-10T14:33:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-10T14:33:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-10T14:47:17+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "russell": {
+          "at": "2026-12-10T15:04:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "us-cpi",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "ארה\"ב · אינפלציה ותעסוקה",
+        "en": "US · inflation and jobs"
+      },
+      "headline": {
+        "he": "מדד המחירים בארה\"ב עלה בנובמבר ב-3.7% בשנה, בהתאם לצפי",
+        "en": "US inflation came in at 3.7% in November, in line with forecasts"
+      },
+      "summary": {
+        "he": "מדד המחירים לצרכן עלה ב-3.7% לעומת נובמבר אשתקד וירד ב-0.1% לעומת אוקטובר. מדד הליבה עלה ב-0.2% בחודש וב-2.9% בשנה. ארבעת הנתונים תאמו את התחזיות, לפי LiveSquawk ב-{{time:cpi}}. קצב העלייה החודשי במחירי שירותי הליבה ללא דיור עלה מ-0.4% לכ-0.45%, לפי LiveSquawk ב-{{time:services}}. מספר הבקשות הראשונות לדמי אבטלה עמד על 193 אלף, מול צפי ל-194 אלף, לפי LiveSquawk ב-{{time:claims}}.",
+        "en": "Consumer prices rose 3.7% from a year earlier and fell 0.1% from October. Core CPI rose 0.2% on the month and 2.9% from a year earlier. All four readings matched forecasts, per LiveSquawk at {{time:cpi}}. Monthly inflation in core services excluding housing picked up from 0.4% to about 0.45%, per LiveSquawk at {{time:services}}. Initial jobless claims came in at 193,000 against a forecast of 194,000, per LiveSquawk at {{time:claims}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:cpi}}",
+        "url": "https://x.com/LiveSquawk/status/2131019189997506581"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:services}}",
+          "url": "https://x.com/LiveSquawk/status/2131019782871036051"
+        },
+        {
+          "name": "@LiveSquawk · {{time:claims}}",
+          "url": "https://x.com/LiveSquawk/status/2131019246574711147"
+        }
+      ],
+      "timeRefs": {
+        "cpi": {
+          "at": "2026-12-10T13:32:21+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "services": {
+          "at": "2026-12-10T13:34:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "claims": {
+          "at": "2026-12-10T13:32:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "fed-outlook",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "הפד · תחזיות ל-2027",
+        "en": "The Fed · 2027 forecasts"
+      },
+      "headline": {
+        "he": "HSBC ו-UBS צופים כעת העלאת ריבית במרץ; סיטי צופה הורדות בהמשך 2027",
+        "en": "HSBC and UBS now expect a March rate hike; Citi sees cuts later in 2027"
+      },
+      "summary": {
+        "he": "HSBC צופה כעת העלאה של 25 נקודות בסיס במרץ במקום ריבית ללא שינוי, לפי DeItaone ב-{{time:hsbc}}. UBS הוסיף העלאה במרץ לתחזית שכבר כללה העלאה בינואר, לפי wallstengine ב-{{time:ubs}}. סיטי צופה העלאה של 25 נקודות בסיס בינואר ואחריה הורדות מצטברות של 75 נקודות בסיס בהמשך השנה, לפי DeItaone ב-{{time:citi}}.",
+        "en": "HSBC now expects a 25 basis point hike in March rather than no change, per DeItaone at {{time:hsbc}}. UBS added a March hike to a forecast that already included a January move, per wallstengine at {{time:ubs}}. Citi expects a 25 basis point hike in January followed by a cumulative 75 basis points of cuts later in the year, per DeItaone at {{time:citi}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:hsbc}}",
+        "url": "https://x.com/DeItaone/status/2131043965155643778"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:ubs}}",
+          "url": "https://x.com/wallstengine/status/2130955672401625583"
+        },
+        {
+          "name": "@DeItaone · {{time:citi}}",
+          "url": "https://x.com/DeItaone/status/2131009984230007279"
+        }
+      ],
+      "timeRefs": {
+        "hsbc": {
+          "at": "2026-12-10T15:10:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ubs": {
+          "at": "2026-12-10T09:19:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "citi": {
+          "at": "2026-12-10T12:55:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "broadcom-ai",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "ברודקום · אחרי הדוחות",
+        "en": "Broadcom · after earnings"
+      },
+      "headline": {
+        "he": "ברודקום העלתה את תחזית הכנסות ה-AI ל-2027, והמניה עלתה בכ-8% בתחילת המסחר",
+        "en": "Broadcom raised its fiscal 2027 AI revenue outlook and shares rose about 8% in early trading"
+      },
+      "summary": {
+        "he": "לפי wallstengine ב-{{time:avgo}}, ברודקום העלתה את תחזית הכנסות ה-AI לשנת הכספים 2027 מ-115 ל-125 מיליארד דולר. המנכ\"ל הוק טאן אמר שהביקוש ממעבדות AI ממשיך לעלות על יכולת האספקה של החברה, ושאנתרופיק צפויה להפוך ללקוחה הגדולה ביותר שלה ב-2027.",
+        "en": "Broadcom raised its fiscal 2027 AI revenue outlook from $115 billion to $125 billion, per wallstengine at {{time:avgo}}. CEO Hock Tan said demand from AI labs still exceeds what Broadcom can supply and Anthropic is expected to become its biggest customer in 2027."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:avgo}}",
+        "url": "https://x.com/wallstengine/status/2131042245193429441"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "avgo": {
+          "at": "2026-12-10T15:03:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nscale-monarch",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "תשתיות AI · מימון",
+        "en": "AI infrastructure · financing"
+      },
+      "headline": {
+        "he": "Nscale עצרה את הבנייה בקמפוס של אנתרופיק במערב וירג'יניה; המימון טרם הושלם",
+        "en": "Nscale paused work on Anthropic's West Virginia campus as financing remains incomplete"
+      },
+      "summary": {
+        "he": "Nscale מסרה שטרם גייסה את מלוא המימון לקמפוס Monarch ושמצב השוק מאריך את התהליך, לפי wallstengine ב-{{time:monarch}}. ההשקעה המתוכננת בפרויקט עולה על 69 מיליארד דולר. מניית קטרפילר ירדה ב-6% בתחילת המסחר לאחר שברקליס הזהיר כי חשיפתה ל-Nscale עשויה להגיע למיליארדי דולרים, לפי wallstengine ב-{{time:cat}}.",
+        "en": "Nscale said it has yet to secure full financing for the Monarch campus and that market conditions are slowing the process, per wallstengine at {{time:monarch}}. The project calls for more than $69 billion in planned investment. Caterpillar shares fell 6% in early trading after Barclays warned its exposure to Nscale could run into billions of dollars, per wallstengine at {{time:cat}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:monarch}}",
+        "url": "https://x.com/wallstengine/status/2131010992796737981"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:cat}}",
+          "url": "https://x.com/wallstengine/status/2131042954752241890"
+        }
+      ],
+      "timeRefs": {
+        "monarch": {
+          "at": "2026-12-10T12:59:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cat": {
+          "at": "2026-12-10T15:06:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "china-ai",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "סין · שבבים והנפקות",
+        "en": "China · chips and listings"
+      },
+      "headline": {
+        "he": "רויטרס: DeepSeek שוקלת הנפקה בשנחאי לפי שווי של כ-250 מיליארד דולר",
+        "en": "Reuters: DeepSeek is considering a Shanghai IPO at a valuation of about $250 billion"
+      },
+      "summary": {
+        "he": "לפי דיווח רויטרס דרך DeItaone ב-{{time:ipo}}, DeepSeek שוקלת להגיש מסמכי הנפקה עד תחילת פברואר ולהירשם למסחר בשוק STAR בשנחאי סביב אמצע 2027. בנפרד, בלומברג דיווחה שסין איימה להגיב להצעות החוק האמריקאיות להגבלת שבבים ו-AI, לפי StockMKTNewz ב-{{time:china}}.",
+        "en": "DeepSeek is considering filing IPO papers by early February and listing on Shanghai's STAR Market around mid-2027, Reuters reported via DeItaone at {{time:ipo}}. Separately, Bloomberg reported that China vowed to retaliate over US bills restricting chips and AI, per StockMKTNewz at {{time:china}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:ipo}}",
+        "url": "https://x.com/DeItaone/status/2130995566947541281"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:china}}",
+          "url": "https://x.com/StockMKTNewz/status/2131007200495841773"
+        }
+      ],
+      "timeRefs": {
+        "ipo": {
+          "at": "2026-12-10T11:58:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "china": {
+          "at": "2026-12-10T12:44:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "washington-funding",
+      "section": "geopolitics",
+      "priority": 7,
+      "kicker": {
+        "he": "וושינגטון · תקציב וסחר",
+        "en": "Washington · funding and trade"
+      },
+      "headline": {
+        "he": "מנהיגי הקונגרס חלוקים לקראת מועד פקיעת המימון; טראמפ מעריך שהשבתה תימנע",
+        "en": "Congressional leaders clash as the funding deadline nears; Trump expects a shutdown to be averted"
+      },
+      "summary": {
+        "he": "מנהיג הרוב בסנאט ג'ון ת'ון ויו\"ר בית הנבחרים מייק ג'ונסון חלוקים לקראת פקיעת המימון הממשלתי, לפי The Hill דרך LiveSquawk ב-{{time:hill}}. טראמפ אמר שהוא מצפה למנוע השבתה ושייתכן שייעשה שימוש בהצעת המימון הזמנית של בית הנבחרים, לפי LiveSquawk ב-{{time:funding}}. בנפרד, הוא אמר שיאריך את הפסקת האש המסחרית עם סין, לפי DeItaone ב-{{time:truce}}.",
+        "en": "Senate Majority Leader John Thune and House Speaker Mike Johnson are at odds as the federal funding deadline approaches, per The Hill via LiveSquawk at {{time:hill}}. Trump said he expects a shutdown to be averted and that the House stopgap may be needed, per LiveSquawk at {{time:funding}}. Separately, he said he would extend the trade truce with China, per DeItaone at {{time:truce}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:hill}}",
+        "url": "https://x.com/LiveSquawk/status/2131043115418918972"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:funding}}",
+          "url": "https://x.com/LiveSquawk/status/2131033927246897282"
+        },
+        {
+          "name": "@DeItaone · {{time:truce}}",
+          "url": "https://x.com/DeItaone/status/2131032522553164120"
+        }
+      ],
+      "timeRefs": {
+        "hill": {
+          "at": "2026-12-10T15:07:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "funding": {
+          "at": "2026-12-10T14:30:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "truce": {
+          "at": "2026-12-10T14:25:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-coalition",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · ההצבעה בכנסת",
+        "en": "Israel · the Knesset vote"
+      },
+      "headline": {
+        "he": "הכנסת מתכנסת לדיון לקראת הצבעת אמון בממשלת איזנקוט",
+        "en": "The Knesset meets ahead of a confidence vote on Eisenkot's government"
+      },
+      "summary": {
+        "he": "לפי לוח הזמנים שפרסם גלובס ב-{{time:swear}}, ישיבת המליאה נקבעה ל-17:30 שעון ישראל. הצבעת האמון צפויה אחרי הנאומים והדיון, והשבעת ראש הממשלה והשרים תתקיים אם הממשלה תזכה באמון הכנסת. לפי דה מרקר ב-{{time:deal}}, הסכמי הקואליציה כוללים 2.3 מיליארד שקל בשנה לישיבות ולחינוך ללא לימודי ליבה, זכות וטו בענייני דת ומדינה ותקציב ביטחון של 185 מיליארד שקל.",
+        "en": "Globes reported at {{time:swear}} that the Knesset session was set for 5:30 p.m. Israel time. The confidence vote is expected after speeches and debate. If the Knesset approves the government, the prime minister and ministers will be sworn in. The coalition agreements include NIS 2.3 billion a year for yeshivas and schools without a core curriculum, veto rights on religion and state, and a NIS 185 billion defense budget, per TheMarker at {{time:deal}}."
+      },
+      "source": {
+        "name": "@globesnews · {{time:swear}}",
+        "url": "https://x.com/globesnews/status/2130959901853700597"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:deal}}",
+          "url": "https://x.com/TheMarker/status/2130892188577882568"
+        }
+      ],
+      "timeRefs": {
+        "swear": {
+          "at": "2026-12-10T09:36:46+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "deal": {
+          "at": "2026-12-10T05:07:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-business",
+      "section": "israel",
+      "priority": 9,
+      "kicker": {
+        "he": "ישראל · חברות ונדל\"ן",
+        "en": "Israel · business and housing"
+      },
+      "headline": {
+        "he": "דה מרקר: רביב צולר יחליף את שלמה אליהו כמנכ\"ל מגדל אחזקות",
+        "en": "TheMarker: Raviv Zoller to replace Shlomo Eliahu as CEO of Migdal Holdings"
+      },
+      "summary": {
+        "he": "רביב צולר מחליף את שלמה אליהו כמנכ\"ל מגדל אחזקות, לפי דה מרקר ב-{{time:migdal}}. כלכליסט דיווח ב-{{time:botanica}} כי חברת בוטניקה, שלא גייסה כסף ממשקיעים, נמכרה לפאלו אלטו תמורת עשרות מיליונים. לפי כלכליסט ב-{{time:housing}}, כ-84,600 דירות חדשות ממתינות לקונים בישראל, מלאי שמספיק ליותר משנתיים בקצב המכירות הנוכחי.",
+        "en": "Raviv Zoller is replacing Shlomo Eliahu as CEO of Migdal Holdings, per TheMarker at {{time:migdal}}. Calcalist reported at {{time:botanica}} that Botanica, which raised no outside funding, was sold to Palo Alto for tens of millions. About 84,600 new homes are waiting for buyers in Israel, more than two years of inventory at the current sales pace, per Calcalist at {{time:housing}}."
+      },
+      "source": {
+        "name": "@TheMarker · {{time:migdal}}",
+        "url": "https://x.com/TheMarker/status/2131041349780533296"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:botanica}}",
+          "url": "https://x.com/calcalist/status/2130920458790821923"
+        },
+        {
+          "name": "@calcalist · {{time:housing}}",
+          "url": "https://x.com/calcalist/status/2130984267899400271"
+        }
+      ],
+      "timeRefs": {
+        "migdal": {
+          "at": "2026-12-10T15:00:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "botanica": {
+          "at": "2026-12-10T07:00:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "housing": {
+          "at": "2026-12-10T11:13:35+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
