@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 39,
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט נפלה יום אחרי העלאת הריבית; הכנסת אישרה את ממשלת איזנקוט",
+    "en": "Wall Street fell sharply a day after the rate hike; the Knesset approved Eisenkot's government"
+  },
+  "topSummary": {
+    "he": "המדדים המובילים בוול סטריט ירדו בכ-3% יום אחרי העלאת הריבית של הפד. בישראל, הכנסת אישרה את ממשלת גדי איזנקוט.",
+    "en": "Wall Street's main indices fell about 3% a day after the Fed raised rates. In Israel, the Knesset approved Gadi Eisenkot's government."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "NVDA",
+    "AVGO"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט נפלה יום אחרי העלאת הריבית: דאו ג'ונס איבד כמעט 1,600 נקודות",
+        "en": "Wall Street tumbled a day after the rate hike, with the Dow losing nearly 1,600 points"
+      },
+      "summary": {
+        "he": "לפי נתוני הסגירה של CNBC, מדד S&P 500 איבד 2.91% וסגר על 7,046.57, מדד נאסד\"ק המשולב ירד 3.03% ל-23,334.34, ודאו ג'ונס ירד 1,586.58 נקודות (3.13%) ל-49,148.59. נאסד\"ק 100 ירד 3.25% ל-25,980.12 ומדד התנודתיות VIX זינק 26.53% ל-26.23. הדאו כבר איבד יותר מ-1,000 נקודות בבוקר, לפי KobeissiLetter ב-{{time:early}}.",
+        "en": "According to CNBC closing data, the S&P 500 fell 2.91% to 7,046.57, the Nasdaq Composite lost 3.03% to 23,334.34, and the Dow fell 1,586.58 points (3.13%) to 49,148.59. The Nasdaq 100 lost 3.25% to 25,980.12, and the VIX jumped 26.53% to 26.23. The Dow was already down more than 1,000 points in the morning, per KobeissiLetter at {{time:early}}."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:spx}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Nasdaq Composite",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq 100",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:early}}",
+          "url": "https://x.com/KobeissiLetter/status/2131050298311335989"
+        }
+      ],
+      "timeRefs": {
+        "early": {
+          "at": "2026-12-10T15:35:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spx": {
+          "at": "2026-12-10T21:26:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-10T21:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-10T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ],
+      "isLead": true
+    },
+    {
+      "id": "nvidia-congress",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "NVIDIA · שבבים ויצוא",
+        "en": "NVIDIA · chips and exports"
+      },
+      "headline": {
+        "he": "NVIDIA הציעה להשכיר שבבי AI לספקיות ענן בחו\"ל במקום למכור אותם",
+        "en": "NVIDIA proposed renting AI chips to overseas cloud providers instead of selling them"
+      },
+      "summary": {
+        "he": "מניית NVIDIA ירדה 5.46% וננעלה ב-125.57 דולר, לפי CNBC. לפי ה-FT דרך unusual_whales ב-{{time:ft}}, מנכ\"ל NVIDIA ג'נסן הואנג התייצב לדיון מסווג בוועדת המודיעין של בית הנבחרים על הגישה של סין לשבבי החברה. לפי wallstengine ב-{{time:plan}}, NVIDIA הציעה להתחיל בדור Vera Rubin, לשמור על הבעלות במערכות ולדרוש מספקיות הענן לחשוף מי משתמש בהן.",
+        "en": "NVIDIA shares fell 5.46% to close at $125.57, according to CNBC. NVIDIA CEO Jensen Huang faced a classified House Intelligence Committee hearing on China's access to the company's chips, the FT reported via unusual_whales at {{time:ft}}. NVIDIA proposed starting with Vera Rubin, retaining ownership of the systems and requiring cloud providers to disclose their end users, per wallstengine at {{time:plan}}."
+      },
+      "source": {
+        "name": "CNBC · NVIDIA",
+        "url": "https://www.cnbc.com/quotes/NVDA"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:ft}}",
+          "url": "https://x.com/unusual_whales/status/2131092331281645767"
+        },
+        {
+          "name": "@wallstengine · {{time:plan}}",
+          "url": "https://x.com/wallstengine/status/2131100811157700652"
+        }
+      ],
+      "timeRefs": {
+        "ft": {
+          "at": "2026-12-10T18:23:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "plan": {
+          "at": "2026-12-10T18:56:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "broadcom-nscale",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "AI · שבבים ומרכזי נתונים",
+        "en": "AI · chips and data centers"
+      },
+      "headline": {
+        "he": "ברודקום מתמקדת בלקוחות ה-AI הגדולים; לפי ה-FT, אן-סקייל שוקלת למכור את האתר במערב וירג'יניה",
+        "en": "Broadcom is focused on the largest AI buyers; FT reports Nscale may sell its West Virginia site"
+      },
+      "summary": {
+        "he": "מניית ברודקום עלתה 1.99% וננעלה ב-322.66 דולר, לפי CNBC. ברודקום אמרה בשיחה עם המשקיעים שחמש מעבדות ה-AI הגדולות אחראיות לכ-80% מהביקוש, ושמכירת השבבים לספקיות ענן המתמחות ב-AI מחוץ לקבוצה הזו אינה חלק מהאסטרטגיה שלה, לפי wallstengine ב-{{time:avgo}}. בנפרד, דירקטוריון Nscale דן בדרכים לגייס הון בדחיפות, ובהן מכירה אפשרית של האתר שנועד לשרת את אנתרופיק, לפי ה-FT דרך wallstengine ב-{{time:nscale}}.",
+        "en": "Broadcom shares rose 1.99% to close at $322.66, according to CNBC. Broadcom said on its investor call that the five biggest AI labs account for about 80% of demand and that selling chips to specialist cloud providers outside that group is not its strategy, per wallstengine at {{time:avgo}}. Separately, Nscale's board is discussing ways to raise capital urgently, including a possible sale of the site intended to serve Anthropic, the FT reported via wallstengine at {{time:nscale}}."
+      },
+      "source": {
+        "name": "CNBC · Broadcom",
+        "url": "https://www.cnbc.com/quotes/AVGO"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:avgo}}",
+          "url": "https://x.com/wallstengine/status/2131121669406445583"
+        },
+        {
+          "name": "@wallstengine · {{time:nscale}}",
+          "url": "https://x.com/wallstengine/status/2131110043085099088"
+        }
+      ],
+      "timeRefs": {
+        "avgo": {
+          "at": "2026-12-10T20:19:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nscale": {
+          "at": "2026-12-10T19:33:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-government",
+      "section": "israel",
+      "priority": 4,
+      "kicker": {
+        "he": "ישראל · הממשלה החדשה",
+        "en": "Israel · the new government"
+      },
+      "headline": {
+        "he": "הכנסת אישרה את ממשלת איזנקוט ברוב של 58 מול 50",
+        "en": "Knesset approves Eisenkot government by 58 votes to 50"
+      },
+      "summary": {
+        "he": "מליאת הכנסת נתנה אמון בממשלת גדי איזנקוט, עם 58 בעד ו-50 נגד, לפי כלכליסט ב-{{time:vote}}. איזנקוט נכנס לתפקיד ראש הממשלה והחליף את בנימין נתניהו, לפי wallstengine ב-{{time:pm}}.",
+        "en": "The Knesset voted 58 to 50 to give Gadi Eisenkot's government its confidence, per Calcalist at {{time:vote}}. Eisenkot took office as prime minister, succeeding Benjamin Netanyahu, per wallstengine at {{time:pm}}."
+      },
+      "source": {
+        "name": "@calcalist · {{time:vote}}",
+        "url": "https://x.com/calcalist/status/2131120786371203350"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:pm}}",
+          "url": "https://x.com/wallstengine/status/2131122420585238760"
+        }
+      ],
+      "timeRefs": {
+        "vote": {
+          "at": "2026-12-10T20:16:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pm": {
+          "at": "2026-12-10T20:22:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "trump-fed",
+      "section": "geopolitics",
+      "priority": 5,
+      "kicker": {
+        "he": "וושינגטון · תגובה לירידות",
+        "en": "Washington · reaction to the selloff"
+      },
+      "headline": {
+        "he": "טראמפ האשים את הפד בירידות בוול סטריט ותקף את מדיניות הריבית",
+        "en": "Trump blamed the Fed for the Wall Street selloff and criticized its rate policy"
+      },
+      "summary": {
+        "he": "יום אחרי העלאת הריבית, הנשיא טראמפ טען שהפד גרם לירידות בשוק המניות ותקף את מדיניות הריבית שלו, לפי הפוסט שפרסם wallstengine ב-{{time:trump}}. בנפרד, לפי unusual_whales ב-{{time:citi}}, כלכלני סיטי עדיין צופים העלאה בינואר והורדות מצטברות של 75 נקודות בסיס בהמשך 2027.",
+        "en": "A day after the rate hike, President Trump blamed the Fed for the stock selloff and criticized its rate policy, according to his post carried by wallstengine at {{time:trump}}. Separately, Citi economists still expect a January hike followed by a cumulative 75 basis points of cuts later in 2027, per unusual_whales at {{time:citi}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:trump}}",
+        "url": "https://x.com/wallstengine/status/2131105352959869367"
+      },
+      "secondarySources": [
+        {
+          "name": "@unusual_whales · {{time:citi}}",
+          "url": "https://x.com/unusual_whales/status/2131088053217456456"
+        }
+      ],
+      "timeRefs": {
+        "trump": {
+          "at": "2026-12-10T19:14:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "citi": {
+          "at": "2026-12-10T18:06:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "gamestop-filing",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "GameStop · גיוס הון",
+        "en": "GameStop · equity filing"
+      },
+      "headline": {
+        "he": "GameStop הגישה מסמכים למכירה אפשרית של עד 600 מיליון מניות חדשות",
+        "en": "GameStop filed to sell up to 600 million new shares"
+      },
+      "summary": {
+        "he": "GameStop הגישה מסמכים למכירה אפשרית של עד 600 מיליון מניות חדשות, יותר ממספר המניות הנוכחי שלה, לפי wallstengine ב-{{time:gme}}. לפי הדיווח, המכירה עשויה לסייע במימון ההצעה לרכישת eBay.",
+        "en": "GameStop filed for the possible sale of up to 600 million new shares, more than its current share count, per wallstengine at {{time:gme}}. The report said such a sale could help fund the proposed eBay takeover."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:gme}}",
+        "url": "https://x.com/wallstengine/status/2131138653493813505"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "gme": {
+          "at": "2026-12-10T21:27:04+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "earnings",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "דוחות · אחרי הנעילה",
+        "en": "Earnings · after the close"
+      },
+      "headline": {
+        "he": "קוסטקו עקפה את הציפיות, ו-RH החמיצה והורידה תחזית",
+        "en": "Costco beat estimates, while RH missed and cut guidance"
+      },
+      "summary": {
+        "he": "קוסטקו דיווחה על הכנסות של 75.8 מיליארד דולר מול צפי ל-75.04 מיליארד, ורווח של 5.66 דולר למניה מול צפי של 4.95 דולר, לפי wallstengine ב-{{time:cost}}. RH דיווחה על הפסד מתואם של 16 סנט למניה מול צפי לרווח של 66 סנט והורידה את התחזית לשנת הכספים 2026, לפי wallstengine ב-{{time:rh}}.",
+        "en": "Costco reported revenue of $75.8 billion against $75.04 billion expected and earnings of $5.66 a share against $4.95 expected, per wallstengine at {{time:cost}}. RH posted an adjusted loss of 16 cents a share versus an expected profit of 66 cents and cut fiscal 2026 guidance, per wallstengine at {{time:rh}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:cost}}",
+        "url": "https://x.com/wallstengine/status/2131135757540614476"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:rh}}",
+          "url": "https://x.com/wallstengine/status/2131137473619124419"
+        }
+      ],
+      "timeRefs": {
+        "cost": {
+          "at": "2026-12-10T21:15:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rh": {
+          "at": "2026-12-10T21:22:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "oil-settlements",
+      "section": "markets",
+      "priority": 8,
+      "kicker": {
+        "he": "סחורות · נעילה",
+        "en": "Commodities · settlements"
+      },
+      "headline": {
+        "he": "חוזי הנפט התפצלו בנעילה: WTI ירד ל-81.91 דולר וברנט עלה ל-90.18 דולר",
+        "en": "Oil futures diverged at settlement: WTI fell to $81.91 and Brent rose to $90.18"
+      },
+      "summary": {
+        "he": "חוזי WTI נסגרו בירידה של 0.12% ל-81.91 דולר לחבית, לפי FirstSquawk ב-{{time:wti}}. חוזי ברנט נסגרו בעלייה של 0.54% ל-90.18 דולר לחבית, לפי FirstSquawk ב-{{time:brent}}.",
+        "en": "WTI futures settled down 0.12% at $81.91 a barrel, per FirstSquawk at {{time:wti}}. Brent futures settled up 0.54% at $90.18 a barrel, per FirstSquawk at {{time:brent}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2131115295360290918"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2131115343447998875"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-10T19:54:15+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-10T19:54:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-business",
+      "section": "israel",
+      "priority": 9,
+      "kicker": {
+        "he": "ישראל · מסחר וחברות",
+        "en": "Israel · markets and companies"
+      },
+      "headline": {
+        "he": "המדדים המובילים בתל אביב ננעלו בירידות קלות; לפי דה מרקר, Salesforce במגעים לרכישת Noma",
+        "en": "Tel Aviv benchmarks closed slightly lower; TheMarker reports Salesforce is in talks to buy Noma"
+      },
+      "summary": {
+        "he": "לפי הבורסה בתל אביב ב-{{time:tase}}, הירידות במדדים המובילים התמתנו לקראת הנעילה. מניות הביטוח והבנקים בלטו לחיוב, בעוד מניות האנרגיה המתחדשת והטכנולוגיה בלטו בירידות. Salesforce מנהלת מגעים לרכישת חברת הסייבר הישראלית Noma, לפי דה מרקר ב-{{time:noma}}.",
+        "en": "Tel Aviv's main indices pared losses toward the close, per the Tel Aviv Stock Exchange at {{time:tase}}. Insurers and banks stood out on the upside, while renewable energy and technology stocks lagged. Salesforce is in talks to buy Israeli cybersecurity company Noma, per TheMarker at {{time:noma}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2131065452612747755"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:noma}}",
+          "url": "https://x.com/TheMarker/status/2131101744406949945"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-10T16:36:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "noma": {
+          "at": "2026-12-10T19:00:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "cyber-brief",
+      "section": "tech",
+      "priority": 10,
+      "kicker": {
+        "he": "סייבר · דיווח ועדכון אבטחה",
+        "en": "Cyber · report and security update"
+      },
+      "headline": {
+        "he": "דיווח יחיד של NBC: גורם זר פרץ לפיקוד הסייבר האמריקאי",
+        "en": "Single-source NBC report: a foreign adversary breached US Cyber Command"
+      },
+      "summary": {
+        "he": "לפי דיווח יחיד של NBC דרך unusual_whales ב-{{time:nbc}}, גורם זר פרץ לאחרונה לפיקוד הסייבר האמריקאי. בנפרד, מיקרוסופט פרסמה עדכון חירום לשרתי IIS בעקבות חולשת אבטחה שכבר מנוצלת, לפי wallstengine ב-{{time:msft}}.",
+        "en": "A single NBC report, carried by unusual_whales at {{time:nbc}}, says a foreign adversary recently breached US Cyber Command. Separately, Microsoft released an emergency IIS security update for a flaw already being exploited, per wallstengine at {{time:msft}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:nbc}}",
+        "url": "https://x.com/unusual_whales/status/2131066806530142535"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:msft}}",
+          "url": "https://x.com/wallstengine/status/2131126511990399219"
+        }
+      ],
+      "timeRefs": {
+        "nbc": {
+          "at": "2026-12-10T16:41:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "msft": {
+          "at": "2026-12-10T20:38:49+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
