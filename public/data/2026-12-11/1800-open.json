@@ -1,0 +1,413 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 40,
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "הנפט ירד בחדות בתחילת המסחר, וחוזי ברנט ירדו מתחת ל-85 דולר",
+    "en": "Oil fell sharply in early trading, with Brent slipping below $85"
+  },
+  "topSummary": {
+    "he": "חוזי הנפט ירדו בחדות במסחר המוקדם, וברנט ירד מתחת ל-85 דולר לחבית. בתל אביב המדדים עברו מירידות בפתיחה לעליות בנעילה.",
+    "en": "Oil futures fell sharply in early trading, with Brent dropping below $85 a barrel. Tel Aviv indices reversed early losses to close higher."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "CL=F",
+    "BZ=F",
+    "NVDA",
+    "DELL"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "CL=F",
+      "range": "1d",
+      "label": {
+        "he": "נפט WTI",
+        "en": "WTI crude"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "oil-hormuz",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "נפט · תמונת מסחר מוקדמת",
+        "en": "Oil · early trading snapshot"
+      },
+      "headline": {
+        "he": "חוזי ברנט ירדו מתחת ל-85 דולר במסחר המוקדם",
+        "en": "Brent futures fell below $85 in early trading"
+      },
+      "summary": {
+        "he": "חוזי ברנט ירדו ב-6% ל-84.77 דולר לחבית, לפי DeItaone ב-{{time:brent}}. לפי CNBC ב-{{time:wti}}, חוזי WTI ירדו ב-7% ל-76.18 דולר לחבית. לפי CNBC דרך LiveSquawk ב-{{time:house}}, בית הנבחרים האמריקאי קידם החלטה לעצירת המלחמה באיראן. דיווח של wallstengine ב-{{time:hopes}} קשר את הירידות לתקוות לרגיעה בעקבות ההצבעה והחלפת נתניהו. בנפרד, חיל הים של משמרות המהפכה טען ששתי מכליות פגעו במוקשים במצר הורמוז, לפי FirstSquawk ב-{{time:iran}}.",
+        "en": "Brent futures were down 6% at $84.77 a barrel, per DeItaone at {{time:brent}}. WTI futures were down 7% at $76.18 a barrel, per CNBC at {{time:wti}}. The US House advanced a resolution to halt the Iran war, CNBC reported via LiveSquawk at {{time:house}}. A wallstengine report at {{time:hopes}} linked the losses to hopes for de-escalation after the vote and Netanyahu's departure. Separately, Iran's Revolutionary Guards navy claimed two tankers struck mines in the Strait of Hormuz, per FirstSquawk at {{time:iran}}."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/@CL.1",
+        "name": "CNBC · WTI · {{time:wti}}"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:brent}}",
+          "url": "https://x.com/DeItaone/status/2131364757903188366"
+        },
+        {
+          "name": "@LiveSquawk · {{time:house}}",
+          "url": "https://x.com/LiveSquawk/status/2131262555754570096"
+        },
+        {
+          "name": "@wallstengine · {{time:hopes}}",
+          "url": "https://x.com/wallstengine/status/2131308152742420566"
+        },
+        {
+          "name": "@FirstSquawk · {{time:iran}}",
+          "url": "https://x.com/FirstSquawk/status/2131325711583785229"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-11T15:14:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-11T12:25:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "house": {
+          "at": "2026-12-11T05:39:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hopes": {
+          "at": "2026-12-11T08:40:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "iran": {
+          "at": "2026-12-11T09:50:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true
+    },
+    {
+      "id": "wall-street-snapshot",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early session"
+      },
+      "headline": {
+        "he": "המדדים בוול סטריט עלו קלות בתחילת המסחר אחרי הירידות של יום חמישי",
+        "en": "Wall Street edged higher in early trading after Thursday's selloff"
+      },
+      "summary": {
+        "he": "לפי תמונת המסחר המוקדמת של CNBC, S&P 500 עלה ב-0.18%, נאסד\"ק המשולב ב-0.43% ודאו ג'ונס ב-0.15%. מדד התנודתיות VIX ירד ב-5.11% ל-24.89. לפי DeItaone ב-{{time:yard}}, Yardeni Research העריכה שמכירות יום חמישי עשויות לסמן גל מכירות אחרון לפני התייצבות.",
+        "en": "In CNBC's early-session snapshot, the S&P 500 rose 0.18%, the Nasdaq Composite gained 0.43% and the Dow added 0.15%. The VIX fell 5.11% to 24.89. Yardeni Research said Thursday's selloff may mark capitulation, per DeItaone at {{time:yard}}."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        },
+        {
+          "name": "@DeItaone · {{time:yard}}",
+          "url": "https://x.com/DeItaone/status/2131362145203847465"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-11T15:23:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-11T15:23:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-11T15:23:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-11T15:24:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yard": {
+          "at": "2026-12-11T12:15:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-dell",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "שבבים · NVIDIA ודל",
+        "en": "Chips · NVIDIA and Dell"
+      },
+      "headline": {
+        "he": "לפי ה-WSJ, הקונגרס מרחיב את הבדיקה על יצוא שבבי NVIDIA לסין גם לממשל טראמפ",
+        "en": "WSJ: Congress is expanding its NVIDIA chip export inquiry to include the Trump administration"
+      },
+      "summary": {
+        "he": "מחוקקים משתי המפלגות מרחיבים את הבדיקה על יצוא השבבים לסין ואופן הטיפול של הממשל בחששות הביטחוניים, לפי הוול סטריט ג'ורנל דרך DeItaone ב-{{time:wsj}}. לפי דיווח נוסף של העיתון דרך DeItaone ב-{{time:sec}}, חברת הקונגרס מקסין ווטרס ביקשה מה-SEC לבדוק את מינויו מחדש של ג'נסן הואנג. מניית דל ירדה בכ-8% בתחילת המסחר, כשדיווח של wallstengine ב-{{time:dell}} הצביע על חשש שמודל ההשכרה של NVIDIA יאפשר לה לעקוף יצרניות שרתים.",
+        "en": "Lawmakers from both parties are widening scrutiny of chip exports to China and the administration's handling of security concerns, The Wall Street Journal reported via DeItaone at {{time:wsj}}. The Journal also reported, via DeItaone at {{time:sec}}, that Rep. Maxine Waters asked the SEC to examine Jensen Huang's reinstatement. Dell fell about 8% in early trading, with wallstengine at {{time:dell}} pointing to concerns that NVIDIA's leasing model could let it bypass server makers."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:wsj}}",
+        "url": "https://x.com/DeItaone/status/2131404301368983666"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:sec}}",
+          "url": "https://x.com/DeItaone/status/2131404760754569519"
+        },
+        {
+          "name": "@wallstengine · {{time:dell}}",
+          "url": "https://x.com/wallstengine/status/2131397921128304899"
+        }
+      ],
+      "timeRefs": {
+        "wsj": {
+          "at": "2026-12-11T15:02:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sec": {
+          "at": "2026-12-11T15:04:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dell": {
+          "at": "2026-12-11T14:37:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nscale-response",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "תשתיות AI · תגובת החברה",
+        "en": "AI infrastructure · company response"
+      },
+      "headline": {
+        "he": "Nscale מסרה שאינה מוכרת את אתר מרכז הנתונים שלה במערב וירג'יניה",
+        "en": "Nscale says it is not selling its West Virginia data center site"
+      },
+      "summary": {
+        "he": "לפי בלומברג דרך wallstengine ב-{{time:nscale}}, Nscale מסרה שאינה מוכרת את אתר Monarch, בתגובה לדיווח הקודם של ה-FT שלפיו הדירקטוריון שקל מכירה במסגרת ניסיונות לגייס הון.",
+        "en": "Nscale said it is not selling its Monarch site, Bloomberg reported via wallstengine at {{time:nscale}}. The company was responding to an earlier FT report that its board was weighing a sale as it sought to raise capital."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:nscale}}",
+        "url": "https://x.com/wallstengine/status/2131372983541477455"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "nscale": {
+          "at": "2026-12-11T12:58:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "fed-goolsbee",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "הפד · אינפלציה ותחזיות",
+        "en": "The Fed · inflation and forecasts"
+      },
+      "headline": {
+        "he": "גולסבי אמר שההתקדמות נגד האינפלציה נבלמה; UBS צופה שתי העלאות בתחילת 2027",
+        "en": "Goolsbee said inflation progress had stalled; UBS expects two hikes in early 2027"
+      },
+      "summary": {
+        "he": "אוסטן גולסבי מהפד אמר שהצמיחה חזקה ושוק העבודה יציב, אבל ההתקדמות באינפלציה במקרה הטוב נבלמה, לפי DeItaone ב-{{time:goolsbee}}. חטיבת ניהול העושר של UBS צופה כעת העלאות של 25 נקודות בסיס בינואר ובמרץ 2027, לעומת תחזית קודמת להעלאה אחת במרץ, לפי FirstSquawk ב-{{time:ubs}}.",
+        "en": "The Fed's Austan Goolsbee said growth had been solid and the labor market stable, but that inflation progress had at best stalled, per DeItaone at {{time:goolsbee}}. UBS Global Wealth Management now expects hikes of 25 basis points each in January and March 2027, up from its previous call for a single March hike, per FirstSquawk at {{time:ubs}}."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:goolsbee}}",
+        "url": "https://x.com/DeItaone/status/2131400398938280044"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ubs}}",
+          "url": "https://x.com/FirstSquawk/status/2131302949729222908"
+        }
+      ],
+      "timeRefs": {
+        "goolsbee": {
+          "at": "2026-12-11T14:47:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ubs": {
+          "at": "2026-12-11T08:19:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "us-stopgap",
+      "section": "geopolitics",
+      "priority": 6,
+      "kicker": {
+        "he": "וושינגטון · מימון ממשלתי",
+        "en": "Washington · government funding"
+      },
+      "headline": {
+        "he": "רויטרס: הסנאט צפוי לאשר מימון זמני לממשל עד 19 במרץ",
+        "en": "Reuters: Senate is expected to pass stopgap funding through March 19"
+      },
+      "summary": {
+        "he": "הסנאט צפוי לאשר את הצעת המימון שכבר עברה בבית הנבחרים, לפי רויטרס דרך wallstengine ב-{{time:fund}}. ההצעה נועדה למנוע השבתה ולהאריך את המימון עד 19 במרץ.",
+        "en": "The Senate is expected to pass the stopgap bill that cleared the House, Reuters reported via wallstengine at {{time:fund}}. The bill would avert a shutdown and fund the government through March 19."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:fund}}",
+        "url": "https://x.com/wallstengine/status/2131344614686913016"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "fund": {
+          "at": "2026-12-11T11:05:29+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "tel-aviv-market",
+      "section": "israel",
+      "priority": 7,
+      "kicker": {
+        "he": "תל אביב · נעילת המסחר",
+        "en": "Tel Aviv · market close"
+      },
+      "headline": {
+        "he": "הבורסה בתל אביב הפכה כיוון וננעלה בעליות ביום המסחר הראשון של ממשלת איזנקוט",
+        "en": "Tel Aviv shares reversed early losses on the Eisenkot government's first trading day"
+      },
+      "summary": {
+        "he": "מדד ת\"א-35 ננעל בעלייה של 0.86% ות\"א-125 עלה ב-0.88%, לאחר פתיחה שלילית חדה, לפי הבורסה בתל אביב ב-{{time:ta}}. בזק עלתה ב-5.5%; דה מרקר קשר את העלייה לחשיפה שפרסם, לפי דיווחו ב-{{time:bezeq}}.",
+        "en": "The TA-35 closed up 0.86% and the TA-125 gained 0.88% after a sharply lower open, per the Tel Aviv Stock Exchange at {{time:ta}}. Bezeq gained 5.5%; TheMarker attributed the move to its own reporting at {{time:bezeq}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:ta}}",
+        "url": "https://x.com/TASE_IL/status/2131369214594195835"
+      },
+      "secondarySources": [
+        {
+          "name": "@TheMarker · {{time:bezeq}}",
+          "url": "https://x.com/TheMarker/status/2131403714749501933"
+        }
+      ],
+      "timeRefs": {
+        "ta": {
+          "at": "2026-12-11T12:43:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bezeq": {
+          "at": "2026-12-11T15:00:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-diplomacy",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · תגובות בעולם",
+        "en": "Israel · international reaction"
+      },
+      "headline": {
+        "he": "טראמפ אמר שהזמין את איזנקוט לבית הלבן; פוטין בירך את ראש הממשלה החדש",
+        "en": "Trump said he invited Eisenkot to the White House; Putin congratulated the new prime minister"
+      },
+      "summary": {
+        "he": "טראמפ אמר שהגיע זמנו של נתניהו לעזוב, לפי Axios דרך FirstSquawk ב-{{time:axios}}, ואמר שהזמין את איזנקוט לבית הלבן, לפי גלובס ב-{{time:invite}}. הקרמלין מסר שפוטין בירך את איזנקוט על כניסתו לתפקיד, לפי FirstSquawk ב-{{time:kremlin}}.",
+        "en": "Trump told Axios it was time for Netanyahu to go, per FirstSquawk at {{time:axios}}, and said he had invited Eisenkot to the White House, per Globes at {{time:invite}}. The Kremlin said Putin congratulated Eisenkot on taking office, per FirstSquawk at {{time:kremlin}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:axios}}",
+        "url": "https://x.com/FirstSquawk/status/2131339138754580915"
+      },
+      "secondarySources": [
+        {
+          "name": "@globesnews · {{time:invite}}",
+          "url": "https://x.com/globesnews/status/2131287618159571366"
+        },
+        {
+          "name": "@FirstSquawk · {{time:kremlin}}",
+          "url": "https://x.com/FirstSquawk/status/2131323323208618031"
+        }
+      ],
+      "timeRefs": {
+        "axios": {
+          "at": "2026-12-11T10:43:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "invite": {
+          "at": "2026-12-11T07:19:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kremlin": {
+          "at": "2026-12-11T09:40:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
