@@ -1,0 +1,395 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 41,
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "הנאסד\"ק התאושש, הדאו ירד והנפט ננעל בירידות חדות",
+    "en": "Nasdaq rebounded, the Dow fell and oil settled sharply lower"
+  },
+  "topSummary": {
+    "he": "הנאסד\"ק התאושש אחרי הירידות של יום חמישי, אבל הדאו נסגר בירידה. חוזי הנפט ננעלו בירידות חדות.",
+    "en": "The Nasdaq rebounded after Thursday's selloff, but the Dow closed lower. Oil futures settled sharply lower."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "CL=F",
+    "BZ=F",
+    "NVDA",
+    "AVGO"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד\"ק",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "הנאסד\"ק עלה ב-1.09% אחרי הירידות של יום חמישי; הדאו נסגר בירידה",
+        "en": "Nasdaq rose 1.09% after Thursday's selloff, while the Dow closed lower"
+      },
+      "summary": {
+        "he": "לפי נתוני הסגירה של CNBC, מדד S&P 500 עלה ב-0.28% ל-7,066.17 ונאסד\"ק המשולב עלה ב-1.09% ל-23,587.96. נאסד\"ק 100 עלה ב-1.28% ל-26,312.85. דאו ג'ונס ירד ב-0.31% ל-48,993.88 ומדד התנודתיות VIX ירד ב-11.36% ל-23.25.",
+        "en": "According to CNBC closing data, the S&P 500 rose 0.28% to 7,066.17, the Nasdaq Composite gained 1.09% to 23,587.96, and the Nasdaq 100 rose 1.28% to 26,312.85. The Dow fell 0.31% to 48,993.88, and the VIX dropped 11.36% to 23.25."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.IXIC",
+        "name": "CNBC · Nasdaq Composite"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.SPX",
+          "name": "CNBC · S&P 500 · {{time:spx}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dji}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        }
+      ],
+      "timeRefs": {
+        "spx": {
+          "at": "2026-12-11T21:39:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dji": {
+          "at": "2026-12-11T21:40:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-11T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "oil-settlement",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "נפט · מחירי סליקה",
+        "en": "Oil · settlements"
+      },
+      "headline": {
+        "he": "חוזי WTI ננעלו ב-77.20 דולר וברנט ב-84.77 דולר",
+        "en": "WTI settled at $77.20 and Brent at $84.77"
+      },
+      "summary": {
+        "he": "חוזי WTI ננעלו בירידה של 5.75% ל-77.20 דולר לחבית, לפי FirstSquawk ב-{{time:wti}}, וברנט ננעל בירידה של 6% ל-84.77 דולר לפי FirstSquawk ב-{{time:brent}}. הכלכלן רובין ברוקס ייחס את הירידה בברנט לחששות מפגיעה בביקוש ולהידוק יתר מצד הפד, לפי הניתוח שלו ב-{{time:brooks}}.",
+        "en": "WTI futures settled down 5.75% at $77.20 a barrel, per FirstSquawk at {{time:wti}}, and Brent settled down 6% at $84.77, per FirstSquawk at {{time:brent}}. Economist Robin Brooks attributed Brent's decline to weaker demand expectations and concern that the Fed may be tightening too much, in his analysis at {{time:brooks}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2131473026130862156"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2131478163314331871"
+        },
+        {
+          "name": "@robin_j_brooks · {{time:brooks}}",
+          "url": "https://x.com/robin_j_brooks/status/2131375190131265655"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-11T19:35:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-11T19:56:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brooks": {
+          "at": "2026-12-11T13:06:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "chip-stocks",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "שבבים · ברודקום ואנבידיה",
+        "en": "Chips · Broadcom and NVIDIA"
+      },
+      "headline": {
+        "he": "ברודקום זינקה ב-8.72% והמשיכה לעלות בעקבות הדוחות",
+        "en": "Broadcom jumped 8.72%, extending its post-earnings gains"
+      },
+      "summary": {
+        "he": "מניית ברודקום ננעלה ב-350.80 דולר ומניית NVIDIA עלתה ב-1.56% ל-127.53 דולר, לפי CNBC. ברודקום דיווחה על עלייה של 245% בהכנסות משבבי AI והעלתה את תחזית הכנסות ה-AI לשנת הכספים 2027, לפי wallstengine ב-{{time:earnings}}.",
+        "en": "Broadcom closed at $350.80 and NVIDIA rose 1.56% to $127.53, per CNBC. Broadcom reported 245% growth in AI chip revenue and raised its fiscal 2027 AI revenue outlook, per wallstengine at {{time:earnings}}."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/AVGO",
+        "name": "CNBC · AVGO"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/NVDA",
+          "name": "CNBC · NVDA"
+        },
+        {
+          "name": "@wallstengine · {{time:earnings}}",
+          "url": "https://x.com/wallstengine/status/2131464013137772567"
+        }
+      ],
+      "timeRefs": {
+        "earnings": {
+          "at": "2026-12-11T18:59:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ukraine-truce",
+      "section": "geopolitics",
+      "priority": 4,
+      "kicker": {
+        "he": "אוקראינה · הצעות להפוגה בחגים",
+        "en": "Ukraine · proposed holiday pauses"
+      },
+      "headline": {
+        "he": "טראמפ אמר שפוטין הסכים לשתי הפוגות בחגים; הקרמלין אישר שהציע הפוגה בינואר",
+        "en": "Trump says Putin agreed to two holiday pauses; Kremlin confirms a January proposal"
+      },
+      "summary": {
+        "he": "טראמפ אמר שפוטין הסכים להפוגות מ-31 בדצמבר עד 2 בינואר ומ-6 עד 8 בינואר, לפי DeItaone ב-{{time:trump}}. הקרמלין אמר שפוטין הציע את ההפוגה של 6 עד 8 בינואר, לפי אינטרפקס דרך zerohedge ב-{{time:kremlin}}. הדיווחים נוגעים למועדים עתידיים, לא להפסקת אש שכבר נכנסה לתוקף.",
+        "en": "Trump said Putin agreed to pauses from December 31 to January 2 and from January 6 to 8, per DeItaone at {{time:trump}}. The Kremlin said Putin proposed the January 6 to 8 pause, per Interfax via zerohedge at {{time:kremlin}}. These are proposed future dates, not a ceasefire already in effect."
+      },
+      "source": {
+        "name": "@DeItaone · {{time:trump}}",
+        "url": "https://x.com/DeItaone/status/2131435605699506484"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:kremlin}}",
+          "url": "https://x.com/zerohedge/status/2131439268262215688"
+        }
+      ],
+      "timeRefs": {
+        "trump": {
+          "at": "2026-12-11T17:07:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kremlin": {
+          "at": "2026-12-11T17:21:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "us-stopgap",
+      "section": "geopolitics",
+      "priority": 5,
+      "kicker": {
+        "he": "וושינגטון · מימון ממשלתי",
+        "en": "Washington · government funding"
+      },
+      "headline": {
+        "he": "הסנאט קידם את הצעת המימון הזמני בהצבעה פרוצדורלית",
+        "en": "Senate advanced the stopgap in a procedural vote"
+      },
+      "summary": {
+        "he": "הצעת המימון הזמני עברה משוכה פרוצדורלית בסנאט, לפי zerohedge ב-{{time:senate}}. לפי NBC, ההצבעה הסתיימה ב-85 מול 14. ההצעה כבר עברה בבית הנבחרים ותאריך את המימון עד 19 במרץ אם תהפוך לחוק. ההצבעה הזו לא הייתה אישור סופי.",
+        "en": "The stopgap cleared a procedural hurdle, per zerohedge at {{time:senate}}. NBC reported an 85-14 vote. The bill has already cleared the House and would fund the government through March 19 if enacted. This vote was not final passage."
+      },
+      "source": {
+        "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+        "name": "NBC News"
+      },
+      "secondarySources": [
+        {
+          "name": "@zerohedge · {{time:senate}}",
+          "url": "https://x.com/zerohedge/status/2131441946392424827"
+        }
+      ],
+      "timeRefs": {
+        "senate": {
+          "at": "2026-12-11T17:32:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "fed-reserves",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "הפד · ניהול יתרות",
+        "en": "The Fed · reserve management"
+      },
+      "headline": {
+        "he": "הפד של ניו יורק הודיע על רכישות מתוכננות של כ-10 מיליארד דולר לניהול יתרות",
+        "en": "New York Fed announced about $10 billion in planned reserve-management purchases"
+      },
+      "summary": {
+        "he": "לפי רויטרס, הפד של ניו יורק הודיע על רכישות של מק\"מ אמריקאי בהיקף של כ-10 מיליארד דולר בין 14 בדצמבר ל-14 בינואר, כחלק מניהול היתרות במערכת הבנקאות. בנפרד, נגיד הפד כריסטופר וולר אמר שתמך בהעלאת הריבית ביום רביעי, לפי DeItaone ב-{{time:waller}}.",
+        "en": "The New York Fed announced plans to buy about $10 billion of Treasury bills between December 14 and January 14 to manage banking-system reserves, Reuters reported. Separately, Fed Governor Christopher Waller said he backed Wednesday's rate hike, per DeItaone at {{time:waller}}."
+      },
+      "source": {
+        "url": "https://www.investing.com/news/economy-news/ny-fed-to-restart-reserve-management-purchases-5082624",
+        "name": "Reuters"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:waller}}",
+          "url": "https://x.com/DeItaone/status/2131468751128125822"
+        }
+      ],
+      "timeRefs": {
+        "waller": {
+          "at": "2026-12-11T19:18:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "openai-astra",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "AI · מודל חדש",
+        "en": "AI · new model"
+      },
+      "headline": {
+        "he": "OpenAI החלה להפיץ את GPT-6.3 Astra עם תמיכה ישירה באודיו ובווידאו",
+        "en": "OpenAI began rolling out GPT-6.3 Astra with native audio and video support"
+      },
+      "summary": {
+        "he": "OpenAI הודיעה שהמודל יכול לנתח הקלטות ותנועה בווידאו בלי להסתמך רק על תמליל או תמונות בודדות. החברה החלה להפיץ אותו גם דרך ה-API, לפי הודעתה ולפי FirstSquawk ב-{{time:launch}}.",
+        "en": "OpenAI said the model can analyze sound and motion directly rather than relying only on transcripts or individual frames. The company began rolling it out through the API as well, according to its announcement and FirstSquawk at {{time:launch}}."
+      },
+      "source": {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "name": "OpenAI"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:launch}}",
+          "url": "https://x.com/FirstSquawk/status/2131464698914873693"
+        }
+      ],
+      "timeRefs": {
+        "launch": {
+          "at": "2026-12-11T19:02:39+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "bezeq-yes",
+      "section": "israel",
+      "priority": 8,
+      "kicker": {
+        "he": "ישראל · תקשורת",
+        "en": "Israel · telecoms"
+      },
+      "headline": {
+        "he": "לפי דה מרקר, בזק הגיעה להסכמות לביטול ההפרדה מ-yes ולפיצול לשתי חברות",
+        "en": "TheMarker: Bezeq reached a deal to end its separation from yes and split into two companies"
+      },
+      "summary": {
+        "he": "דה מרקר דיווח ב-{{time:deal}} שבזק הגיעה להסכמות שלפיהן ההפרדה מ-yes תבוטל, ובזק תתפצל לשתי חברות. הדיווח מתאר את ההסכמות, לא פיצול שכבר בוצע.",
+        "en": "TheMarker reported at {{time:deal}} that Bezeq reached an agreement under which its separation from yes would end and Bezeq would split into two companies. The report describes the agreement, not a completed split."
+      },
+      "source": {
+        "name": "@TheMarker · {{time:deal}}",
+        "url": "https://x.com/TheMarker/status/2131448942214717575"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "deal": {
+          "at": "2026-12-11T18:00:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "quanta-lean",
+      "section": "tech",
+      "priority": 9,
+      "kicker": {
+        "he": "מדע · גאומטריה אלגברית",
+        "en": "Science · algebraic geometry"
+      },
+      "headline": {
+        "he": "Quanta: מתמטיקאים בפרינסטון פרסמו קוד אנונימי שלדבריהם מוכיח תוצאה על התרת סינגולריות",
+        "en": "Quanta: Princeton mathematicians released anonymous code they say proves a result on resolution of singularities"
+      },
+      "summary": {
+        "he": "לפי Quanta ובפרסום שלה ב-{{time:quanta}}, יאנוש קולאר ובהרגב בהאט קיבלו ממחבר שלא זוהה בפומבי כ-4.5 מיליון שורות קוד בשפת Lean. השניים דיווחו שהצליחו לקמפל את הקוד ופרסמו אותו. לדבריהם, הקוד מוכיח תוצאה כללית על התרת סינגולריות בגאומטריה אלגברית.",
+        "en": "As Quanta reported and shared at {{time:quanta}}, János Kollár and Bhargav Bhatt received about 4.5 million lines of Lean code from an author who has not been publicly identified. They said they compiled and released the code, which they say proves a general result on resolution of singularities in algebraic geometry."
+      },
+      "source": {
+        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "name": "Quanta Magazine"
+      },
+      "secondarySources": [
+        {
+          "name": "@QuantaMagazine · {{time:quanta}}",
+          "url": "https://x.com/QuantaMagazine/status/2131508578267582861"
+        }
+      ],
+      "timeRefs": {
+        "quanta": {
+          "at": "2026-12-11T21:57:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
