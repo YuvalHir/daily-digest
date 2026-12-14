@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 43,
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט נסגרה בירידות; S&P 500 מתחת ל-7,000",
+    "en": "Wall Street closed lower, with the S&P 500 below 7,000"
+  },
+  "topSummary": {
+    "he": "מדד S&P 500 נסגר מתחת ל-7,000 נקודות אחרי שמחק את העליות מהבוקר. אורקל עקפה את התחזיות בהכנסות וברווח, אבל צבר ההזמנות שלה ירד לעומת הרבעון הקודם.",
+    "en": "The S&P 500 closed below 7,000 after erasing its morning gains. Oracle beat revenue and earnings forecasts, but its backlog fell from last quarter."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "ORCL"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט נסגרה בירידות; S&P 500 מתחת ל-7,000",
+        "en": "Wall Street closed lower, with the S&P 500 back below 7,000"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC ב-{{time:sp}}, מדד S&P 500 נסגר ב-6,984.58 נקודות, ירידה של 1.15%, מתחת לרף ה-7,000. הנאסד״ק המשולב ירד ב-1.18% ל-23,308.75 נקודות, הדאו ג׳ונס ב-1.01% ל-48,499.55 ונאסד״ק 100 ב-1.37% ל-25,951.63. מדד התנודתיות VIX עלה ב-5.85% ל-24.61 ב-{{time:vix}}. הירידות מחקו את העלייה של 0.61% שבה נסחר המדד בבוקר. אלה דפסי ציטוט של ספק הנתונים CNBC אחרי הנעילה, לא נתוני סליקה ישירים מהבורסה; FirstSquawk ב-{{time:fs}} אישר את הירידות.",
+        "en": "In CNBC data at {{time:sp}}, the S&P 500 closed at 6,984.58, down 1.15% and back below 7,000. The Nasdaq Composite fell 1.18% to 23,308.75, the Dow fell 1.01% to 48,499.55 and the Nasdaq 100 fell 1.37% to 25,951.63. The VIX rose 5.85% to 24.61 at {{time:vix}}. The losses erased a 0.61% gain the index held in the morning. These are post-close prints from quote vendor CNBC, not direct exchange settlement data; FirstSquawk corroborated the decline at {{time:fs}}."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fs}}",
+          "url": "https://x.com/FirstSquawk/status/2132592267047452702"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-14T21:53:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-14T21:59:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-14T21:53:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-14T21:59:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-14T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fs": {
+          "at": "2026-12-14T21:43:12+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "oracle-earnings",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "אורקל · דוחות",
+        "en": "Oracle · earnings"
+      },
+      "headline": {
+        "he": "אורקל עקפה את התחזיות בהכנסות וברווח, אבל צבר ההזמנות ירד לעומת הרבעון הקודם",
+        "en": "Oracle beat revenue and earnings forecasts, but its backlog fell from last quarter"
+      },
+      "summary": {
+        "he": "אורקל דיווחה על הכנסות של 22.1 מיליארד דולר ברבעון השני של שנת הכספים 2027, עלייה של 38% לעומת אשתקד, מעל התחזית של 21.32 מיליארד, ועל רווח מתואם של 2.04 דולר למניה מעל תחזית של 1.89, לפי הודעת החברה, LiveSquawk ב-{{time:ls}} ו-FirstSquawk ב-{{time:fs2}}. הכנסות הענן עלו ב-80% ל-14.3 מיליארד דולר. צבר ההתחייבויות (RPO) עמד על 638 מיליארד דולר, עלייה של 115 מיליארד לעומת אשתקד אבל ירידה מ-664 מיליארד ברבעון הקודם, ומתחת לתחזית, לפי CNBC. תזרים המזומנים מפעילות היה 6.4 מיליארד דולר, והתזרים החופשי היה שלילי ב-24.4 מיליארד; החברה הסבירה שאספקה מוקדמת הקדימה הוצאות תשתית. המניה נסגרה ב-98.60 דולר, עלייה של 1.42%.",
+        "en": "Oracle reported fiscal 2027 second-quarter revenue of $22.1 billion, up 38% year over year and above the $21.32 billion consensus, with adjusted EPS of $2.04 against a $1.89 forecast, per the company release, LiveSquawk at {{time:ls}} and FirstSquawk at {{time:fs2}}. Cloud revenue rose 80% to $14.3 billion. Remaining performance obligations stood at $638 billion, up $115 billion from a year ago but down from $664 billion last quarter and below consensus, according to CNBC. Operating cash flow was $6.4 billion while free cash flow was negative $24.4 billion; the company said early deliveries pulled infrastructure spending forward. The stock closed at $98.60, up 1.42%."
+      },
+      "source": {
+        "name": "Oracle · Q2 FY2027 results",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:ls}}",
+          "url": "https://x.com/LiveSquawk/status/2132583510133112878"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fs2}}",
+          "url": "https://x.com/FirstSquawk/status/2132584468787708413"
+        },
+        {
+          "name": "CNBC · earnings article",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "name": "CNBC · Oracle quote",
+          "url": "https://www.cnbc.com/quotes/ORCL"
+        }
+      ],
+      "timeRefs": {
+        "ls": {
+          "at": "2026-12-14T21:08:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fs2": {
+          "at": "2026-12-14T21:12:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "oil-settle",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "סחורות · נפט",
+        "en": "Commodities · oil"
+      },
+      "headline": {
+        "he": "הנפט התייצב: WTI נסגר על 77.52 דולר וברנט על 84.78 דולר",
+        "en": "Oil steadied: WTI settled at $77.52 and Brent at $84.78"
+      },
+      "summary": {
+        "he": "נפט WTI נסגר על 77.52 דולר לחבית, עלייה של 0.41%, וברנט על 84.78 דולר, עלייה של 0.01%, לפי דיווחי סליקה של ספקי נתונים שפורסמו ב-FirstSquawk ב-{{time:wti}} וב-{{time:brnt}}.",
+        "en": "WTI crude settled at $77.52 a barrel, up 0.41%, and Brent settled at $84.78, up 0.01%, according to vendor settlement reports carried by FirstSquawk at {{time:wti}} and {{time:brnt}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2132559018032050634"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brnt}}",
+          "url": "https://x.com/FirstSquawk/status/2132565748958769460"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-14T19:31:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brnt": {
+          "at": "2026-12-14T19:57:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "tase-ta35",
+      "section": "israel",
+      "priority": 4,
+      "kicker": {
+        "he": "ישראל · בורסה",
+        "en": "Israel · stock market"
+      },
+      "headline": {
+        "he": "ת״א-35 עלה ב-1.93%, בהובלת מניות הביטחון, הטכנולוגיה והשבבים",
+        "en": "The TA-35 rose 1.93%, led by defense, technology and chip stocks"
+      },
+      "summary": {
+        "he": "מדד ת״א-35 עלה ב-1.93%, בהובלת מניות הביטחון, הטכנולוגיה והשבבים, לפי הבורסה לניירות ערך בתל אביב ב-{{time:tase}}.",
+        "en": "The TA-35 index rose 1.93%, led by defense, technology and chip names, the Tel Aviv Stock Exchange said at {{time:tase}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2132507450632700327"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-14T16:06:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "spacex-starship",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "מעבר לכותרות · חלל",
+        "en": "Beyond the headlines · space"
+      },
+      "headline": {
+        "he": "ספייס־אקס מכוונת ל-20 בדצמבר לכל המוקדם לניסוי הטיסה ה-16 של סטארשיפ",
+        "en": "SpaceX targets December 20 at the earliest for Starship flight 16"
+      },
+      "summary": {
+        "he": "ספייס־אקס מכוונת ל-20 בדצמבר לכל המוקדם לניסוי הטיסה ה-16 של משגר סטארשיפ, והמועד עדיין כפוף לאישור רגולטורי, לפי SciGuySpace ב-{{time:spx}} ואתר החברה.",
+        "en": "SpaceX is targeting December 20 at the earliest for Starship's 16th test flight, and the date remains subject to regulatory approval, per SciGuySpace at {{time:spx}} and the company's website."
+      },
+      "source": {
+        "name": "@SciGuySpace · {{time:spx}}",
+        "url": "https://x.com/SciGuySpace/status/2132552167458292006"
+      },
+      "secondarySources": [
+        {
+          "name": "SpaceX · Starship flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        },
+        {
+          "name": "Ars Technica · article",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+        }
+      ],
+      "timeRefs": {
+        "spx": {
+          "at": "2026-12-14T19:03:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
