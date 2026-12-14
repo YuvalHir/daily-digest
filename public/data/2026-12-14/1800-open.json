@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 42,
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "הנאסד״ק מוביל עליות בפתיחת וול סטריט",
+    "en": "The Nasdaq leads early gains on Wall Street"
+  },
+  "topSummary": {
+    "he": "הנאסד״ק הוביל עליות בתחילת המסחר בוול סטריט. קורוויב סגרה מימון של 4.3 מיליארד דולר לתשתיות AI, ואילו גיוס האג״ח של טרהוולף עדיין בגדר הצעה.",
+    "en": "The Nasdaq led early gains on Wall Street. CoreWeave closed $4.3 billion of AI infrastructure financing, while TeraWulf's $5.25 billion notes remain a proposal."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "CRWV",
+    "ORCL",
+    "RKLB",
+    "ESLT"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-open",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early session"
+      },
+      "headline": {
+        "he": "הנאסד״ק מוביל עליות בתחילת המסחר בוול סטריט",
+        "en": "The Nasdaq leads early gains on Wall Street"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC ב-{{time:sp}}, מדד S&P 500 עלה ב-0.61% ל-7,109.33 נקודות, הנאסד״ק המשולב ב-0.98% והדאו ג׳ונס ב-0.19%. נאסד״ק 100 עלה ב-1.06%, ומדד התנודתיות VIX ירד ב-2.92% ל-22.57 נקודות ב-{{time:vix}}. אלה מחירי מסחר תוך-יומיים כשעה אחרי הפתיחה, לא מחירי הפתיחה עצמם.",
+        "en": "In CNBC data at {{time:sp}}, the S&P 500 was up 0.61% at 7,109.33, the Nasdaq Composite was up 0.98% and the Dow was up 0.19%. The Nasdaq 100 gained 1.06%, and the VIX fell 2.92% to 22.57 at {{time:vix}}. These are intraday prints about 40 minutes after the open, not opening prices."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-14T15:12:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-14T15:12:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-14T15:12:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-14T15:13:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-14T15:13:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "ai-financing",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "תשתיות AI · מימון",
+        "en": "AI infrastructure · financing"
+      },
+      "headline": {
+        "he": "קורוויב סגרה מסגרת אשראי של 4.3 מיליארד דולר, וטרהוולף הציעה גיוס אג״ח של 5.25 מיליארד",
+        "en": "CoreWeave closed a $4.3 billion facility, while TeraWulf proposed $5.25 billion of notes"
+      },
+      "summary": {
+        "he": "קורוויב סגרה מסגרת אשראי למשיכה מדורגת בדירוג השקעה בהיקף 4.3 מיליארד דולר, עם תשואה גלומה של 7.4% ובגיבוי חוזה ארוך טווח עם לקוח בדירוג השקעה, לפי wallstengine ב-{{time:cw}}. חברת הבת של טרהוולף הציעה בנפרד אג״ח מובטח בהיקף 5.25 מיליארד דולר, כדי לממן חלק מהבנייה של קמפוס מחשוב בקנטקי שמושכר לאנתרופיק ל-20 שנה, לפי wallstengine ב-{{time:tw}}. זו הצעה בלבד, והגיוס טרם נסגר.",
+        "en": "CoreWeave closed a $4.3 billion investment-grade delayed-draw facility with a 7.4% implied yield, backed by a long-term contract with an investment-grade customer, wallstengine reported at {{time:cw}}. Separately, a TeraWulf subsidiary proposed $5.25 billion of senior secured notes to finance part of construction of a Kentucky data campus leased to Anthropic for 20 years, wallstengine reported at {{time:tw}}. That is a proposal only, and the offering has not closed."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:cw}}",
+        "url": "https://x.com/wallstengine/status/2132471881089659162"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:tw}}",
+          "url": "https://x.com/wallstengine/status/2132453198632042584"
+        },
+        {
+          "name": "CoreWeave · press release",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx"
+        },
+        {
+          "name": "TeraWulf · press release",
+          "url": "https://investors.terawulf.com/news-events/press-releases/detail/150/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus"
+        }
+      ],
+      "timeRefs": {
+        "cw": {
+          "at": "2026-12-14T13:44:50+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tw": {
+          "at": "2026-12-14T12:30:36+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "oracle-earnings",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "אורקל · דוחות",
+        "en": "Oracle · earnings"
+      },
+      "headline": {
+        "he": "אורקל תפרסם היום אחרי הנעילה את דוחות הרבעון השני של שנת 2027",
+        "en": "Oracle reports fiscal 2027 second-quarter results today after the close"
+      },
+      "summary": {
+        "he": "אורקל תפרסם את דוחות הרבעון השני של שנת הכספים 2027 היום אחרי נעילת המסחר, לפי הודעת החברה. המשקיעים עוקבים אחרי הדוחות כדי להבין כמה עולה לחברה להרחיב את תשתיות המחשוב שלה, ומה ההכנסות שהן מביאות.",
+        "en": "Oracle will report fiscal 2027 second-quarter results today after the market close, according to the company. Investors are watching the report for how much it costs the company to expand its computing infrastructure, and the revenue that capacity brings in."
+      },
+      "source": {
+        "name": "Oracle · earnings date announcement",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    },
+    {
+      "id": "macro-musalem-canada",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "מאקרו · ריבית ואינפלציה",
+        "en": "Macro · rates and inflation"
+      },
+      "headline": {
+        "he": "מוסאלם מהפד צופה עוד העלאות ריבית עד האביב; האינפלציה בקנדה ירדה ל-2.4%",
+        "en": "The Fed's Musalem expects more hikes through spring; Canadian inflation fell to 2.4%"
+      },
+      "summary": {
+        "he": "אלברטו מוסאלם מהפד אמר שהוא מצפה לעוד העלאות ריבית עד האביב, לפי wallstengine ב-{{time:mus1}} ו-LiveSquawk ב-{{time:mus2}}. זו עמדתו האישית ולא החלטה של הבנק. בנפרד, האינפלציה השנתית בקנדה בנובמבר ירדה ל-2.4%, לעומת 3.1% קודם ותחזית של 2.6%, לפי LiveSquawk ב-{{time:ca1}} ו-DeItaone ב-{{time:ca2}}.",
+        "en": "The Fed's Alberto Musalem said he expects more rate hikes through spring, per wallstengine at {{time:mus1}} and LiveSquawk at {{time:mus2}}. That is his own view, not a Fed decision. Separately, Canada's annual inflation rate fell to 2.4% in November from 3.1% previously, against a forecast of 2.6%, per LiveSquawk at {{time:ca1}} and DeItaone at {{time:ca2}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:mus1}}",
+        "url": "https://x.com/wallstengine/status/2132467549732569104"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:mus2}}",
+          "url": "https://x.com/LiveSquawk/status/2132467071812337681"
+        },
+        {
+          "name": "@LiveSquawk · {{time:ca1}}",
+          "url": "https://x.com/LiveSquawk/status/2132468506058686702"
+        },
+        {
+          "name": "@DeItaone · {{time:ca2}}",
+          "url": "https://x.com/DeItaone/status/2132468892341600528"
+        }
+      ],
+      "timeRefs": {
+        "mus1": {
+          "at": "2026-12-14T13:27:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mus2": {
+          "at": "2026-12-14T13:25:43+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ca1": {
+          "at": "2026-12-14T13:31:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ca2": {
+          "at": "2026-12-14T13:32:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "elbit-mod",
+      "section": "israel",
+      "priority": 5,
+      "kicker": {
+        "he": "ישראל · ביטחון",
+        "en": "Israel · defense"
+      },
+      "headline": {
+        "he": "אלביט אישרה חוזה של כ-500 מיליון דולר עם משרד הביטחון לאורך ארבע שנים",
+        "en": "Elbit confirmed a roughly $500 million, four-year contract with Israel's Defense Ministry"
+      },
+      "summary": {
+        "he": "אלביט אישרה חוזה של כ-500 מיליון דולר לאספקת מערכות הגנה מתקדמות למשרד הביטחון, לאורך ארבע שנים. החברה לא פירטה אילו מערכות. דה מרקר דיווח ב-{{time:tm}} שמדובר במערכת לייזר אווירית; זה דיווח של העיתון ולא אישור של אלביט.",
+        "en": "Elbit confirmed a contract worth about $500 million to supply advanced defense systems to Israel's Ministry of Defense over four years. The company did not specify which systems. TheMarker reported at {{time:tm}} that it is an airborne laser system; that is the newspaper's report, not an Elbit confirmation."
+      },
+      "source": {
+        "name": "@TheMarker · {{time:tm}}",
+        "url": "https://x.com/TheMarker/status/2132490834926862726"
+      },
+      "secondarySources": [
+        {
+          "name": "TheMarker · article",
+          "url": "https://www.themarker.com/news/security/2026-12-14/ty-article/.premium/000001a2-73bf-daf6-a1ab-73bf8e970000"
+        },
+        {
+          "name": "Elbit Systems · press release",
+          "url": "https://www.elbitsystems.com/news/elbit-systems-awarded-approximately-500-million-contract-israel-mod-supply-advanced-defense"
+        }
+      ],
+      "timeRefs": {
+        "tm": {
+          "at": "2026-12-14T15:00:09+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "rocketlab-viasat",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "חלל · חוזה לוויינים",
+        "en": "Space · satellite contract"
+      },
+      "headline": {
+        "he": "רוקט לאב תבנה 160 פלטפורמות לוויין לוויאסאט בחוזה של 591 מיליון דולר",
+        "en": "Rocket Lab will build 160 satellite buses for Viasat in a $591 million contract"
+      },
+      "summary": {
+        "he": "רוקט לאב נבחרה לבנות 160 פלטפורמות לוויין (satellite buses) עבור שירות Equatys של ויאסאט, שמיועד לחיבור ישיר לטלפונים, בחוזה של 591 מיליון דולר, לפי wallstengine ב-{{time:rl}}. החוזה מכסה את הפלטפורמות בלבד, לא לוויינים מוגמרים ולא רשת פעילה. אופציה נוספת בשווי של כמיליארד דולר אינה חלק מההזמנה.",
+        "en": "Rocket Lab was selected to build 160 satellite buses for Viasat's Equatys direct-to-device service in a $591 million contract, wallstengine reported at {{time:rl}}. The award covers the buses only, not completed satellites or a live network. An additional option of roughly $1 billion is not part of the award."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:rl}}",
+        "url": "https://x.com/wallstengine/status/2132469525883035683"
+      },
+      "secondarySources": [
+        {
+          "name": "Rocket Lab · press release",
+          "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-selected-viasat-build-160-satellite-buses-equatys"
+        }
+      ],
+      "timeRefs": {
+        "rl": {
+          "at": "2026-12-14T13:35:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "quanta-alquraishi",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "מעבר לכותרות · AI ומדע",
+        "en": "Beyond the headlines · AI and science"
+      },
+      "headline": {
+        "he": "חוקר החלבונים אלקוריישי מספר איך AlphaFold דחף אותו לשאוף לסימולציה של תא שלם",
+        "en": "Protein researcher AlQuraishi says AlphaFold pushed him toward simulating a whole cell"
+      },
+      "summary": {
+        "he": "במאמר של Quanta Magazine, ב-{{time:q}}, מספר חוקר החלבונים מוחמד אלקוריישי איך AlphaFold שינה את כיוון המחקר שלו אל סימולציה של תא שלם. זו שאיפה ולא תוצאה שכבר הושגה.",
+        "en": "In an interview published by Quanta Magazine, announced at {{time:q}}, protein researcher Mohammed AlQuraishi describes how AlphaFold shifted his research toward whole-cell simulation. That is an ambition, not a result already achieved."
+      },
+      "source": {
+        "name": "@QuantaMagazine · {{time:q}}",
+        "url": "https://x.com/QuantaMagazine/status/2132490934877032497"
+      },
+      "secondarySources": [
+        {
+          "name": "Quanta Magazine · interview",
+          "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+        }
+      ],
+      "timeRefs": {
+        "q": {
+          "at": "2026-12-14T15:00:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
