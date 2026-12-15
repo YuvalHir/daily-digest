@@ -1,0 +1,332 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 45,
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט נסגרה בירידות יום שני ברציפות",
+    "en": "Wall Street closed lower for a second straight day"
+  },
+  "topSummary": {
+    "he": "וול סטריט נסגרה בירידות יום שני ברציפות, בהובלת הפיננסים והאנרגיה. אורקל קפצה אחרי דוחות חזקים מהצפוי, ובדוחה הרבעוני נחשפו התחייבויות תשתית עצומות.",
+    "en": "Wall Street closed lower for a second straight day, dragged by financials and energy. Oracle jumped after stronger-than-expected results, and its quarterly filing revealed enormous infrastructure commitments."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "ORCL",
+    "TSLA",
+    "AZN"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט נסגרה בירידות יום שני ברציפות; הדאו איבד 1.62%",
+        "en": "Wall Street closed lower for a second straight day; the Dow lost 1.62%"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC ב-{{time:sp}}, מדד S&P 500 נסגר ב-6,893.46 נקודות, ירידה של 1.30%. הדאו ג׳ונס ירד ב-1.62% ל-47,713.51 ב-{{time:dow}}, הנאסד״ק המשולב ב-0.87% ל-23,106.43 ונאסד״ק 100 ב-0.86% ל-25,728.48. מדד התנודתיות VIX עלה ב-3.21% ל-25.40 ב-{{time:vix}}. לפי רויטרס, מניות הפיננסים והאנרגיה הובילו את הירידות. אלה דפסי ציטוט של ספק הנתונים CNBC אחרי הנעילה, לא נתוני סליקה ישירים מהבורסה.",
+        "en": "In CNBC data at {{time:sp}}, the S&P 500 closed at 6,893.46, down 1.30%. The Dow fell 1.62% to 47,713.51 at {{time:dow}}, the Nasdaq Composite fell 0.87% to 23,106.43 and the Nasdaq 100 fell 0.86% to 25,728.48. The VIX rose 3.21% to 25.40 at {{time:vix}}. Reuters identified financials and energy stocks as the main drags. These are post-close prints from quote vendor CNBC, not direct exchange settlement data."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100"
+        },
+        {
+          "name": "CNBC · market wrap",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Reuters · market report",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-15T21:34:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-15T21:35:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-15T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "oracle-10q",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "אורקל · אחרי הדוחות",
+        "en": "Oracle · after earnings"
+      },
+      "headline": {
+        "he": "אורקל קפצה ב-9.86%; בדוח הרבעוני נחשפו התחייבויות תשתית של מאות מיליארדי דולרים",
+        "en": "Oracle jumped 9.86%; its quarterly filing reveals hundreds of billions in infrastructure commitments"
+      },
+      "summary": {
+        "he": "אורקל נסגרה ב-108.32 דולר, קפיצה של 9.86%, יום אחרי שפרסמה תוצאות שעקפו את התחזיות. בהודעה הרשמית דיווחה החברה על חוזים חדשים לתשתיות ענן בהיקף 42 מיליארד דולר, עם גוגל, מטא ולקוחות נוספים יחד. לפי הדוח הרבעוני שהוגש לרשות ניירות הערך ופורסם מחדש ב-StreetInsider, החברה התחייבה בעד עד 15.7 מיליארד דולר במסגרת הסכם אשראי עם ספק שאינו נקרא בשמו, ובנוסף על כ-263 מיליארד דולר בהתחייבויות שכירות עתידיות, כמעט כולן למרכזי נתונים ומחוץ למאזן של 30 בנובמבר. על הדיווח ב-FirstSquawk ב-{{time:o1}} וב-wallstengine ב-{{time:o2}}.",
+        "en": "Oracle closed at $108.32, up 9.86%, a day after reporting results that beat expectations. In its official release the company reported $42 billion in new cloud infrastructure contracts, with Google, Meta and other customers combined. Its quarterly filing to the SEC, reproduced by StreetInsider, shows commitments of up to $15.7 billion under a credit agreement with a supplier it does not name, plus about $263 billion in additional future lease commitments, substantially all for data centers and off the November 30 balance sheet, as reported by FirstSquawk at {{time:o1}} and wallstengine at {{time:o2}}."
+      },
+      "source": {
+        "name": "Oracle · Q2 FY2027 results",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:o1}}",
+          "url": "https://x.com/FirstSquawk/status/2132947806898065425"
+        },
+        {
+          "name": "@wallstengine · {{time:o2}}",
+          "url": "https://x.com/wallstengine/status/2132948395644100826"
+        },
+        {
+          "name": "StreetInsider · Oracle 10-Q",
+          "url": "https://www.streetinsider.com/SEC+Filings/Form++10-Q+++++++ORACLE+CORP+++++++++++++++For%3A+Nov+30/27479128.html"
+        },
+        {
+          "name": "CNBC · Oracle quote",
+          "url": "https://www.cnbc.com/quotes/ORCL"
+        }
+      ],
+      "timeRefs": {
+        "o1": {
+          "at": "2026-12-15T21:16:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "o2": {
+          "at": "2026-12-15T21:18:20+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "astrazeneca-rhythm",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "עסקאות · פארמה",
+        "en": "Deals · pharma"
+      },
+      "headline": {
+        "he": "אסטרהזנקה רוכשת את רית׳ם פארמה בעד עד 11.2 מיליארד דולר",
+        "en": "AstraZeneca is buying Rhythm Pharmaceuticals for up to $11.2 billion"
+      },
+      "summary": {
+        "he": "אסטרהזנקה הסכימה לרכוש את רית׳ם פארמסיוטיקלס, המתמחה בתרופות להשמנה נדירה, תמורת כ-10.1 מיליארד דולר מזומן מראש, 128 דולר למניה, ובתוספת תשלום מותנה של עד 1.1 מיליארד דולר נוספים, 14 דולר למניה, הכפוף לאבני דרך רגולטוריות מוגדרות, לפי הודעת החברה והדיווח לרשות ניירות הערך. זו העסקה הגדולה ביותר של אסטרהזנקה מאז אלכסיון ב-2021, לפי wallstengine ב-{{time:az}}.",
+        "en": "AstraZeneca agreed to acquire rare-obesity drugmaker Rhythm Pharmaceuticals for about $10.1 billion in cash upfront, $128 per share, plus a contingent payment of up to $1.1 billion more, $14 per share, subject to specified regulatory milestones, per the company announcement and the SEC filing. It is AstraZeneca's biggest deal since Alexion in 2021, per wallstengine at {{time:az}}."
+      },
+      "source": {
+        "name": "@wallstengine · {{time:az}}",
+        "url": "https://x.com/wallstengine/status/2132776058319667249"
+      },
+      "secondarySources": [
+        {
+          "name": "AstraZeneca · press release",
+          "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+        },
+        {
+          "name": "SEC · 8-K filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm"
+        }
+      ],
+      "timeRefs": {
+        "az": {
+          "at": "2026-12-15T09:53:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "oil-settle",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "סחורות · נפט",
+        "en": "Commodities · oil"
+      },
+      "headline": {
+        "he": "הנפט ירד: WTI נסגר על 76.08 דולר וברנט על 83.17 דולר",
+        "en": "Oil fell: WTI settled at $76.08 and Brent at $83.17"
+      },
+      "summary": {
+        "he": "נפט WTI נסגר על 76.08 דולר לחבית, ירידה של 1.86%, וברנט על 83.17 דולר, ירידה של 1.90%, לפי דיווחי סליקה של ספקי נתונים שפורסמו ב-FirstSquawk ב-{{time:wti}} וב-{{time:brnt}}.",
+        "en": "WTI crude settled at $76.08 a barrel, down 1.86%, and Brent settled at $83.17, down 1.90%, according to vendor settlement reports carried by FirstSquawk at {{time:wti}} and {{time:brnt}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2132922242338328757"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brnt}}",
+          "url": "https://x.com/FirstSquawk/status/2132924755418435857"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-15T19:34:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brnt": {
+          "at": "2026-12-15T19:44:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "tesla-eu-close",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "טכנולוגיה · טסלה",
+        "en": "Technology · Tesla"
+      },
+      "headline": {
+        "he": "טסלה נסגרה בעלייה של 1% אחרי שמדינות האיחוד גיבו את מערכת הנהיגה המסייעת",
+        "en": "Tesla closed up 1% after EU states backed its assisted driving system"
+      },
+      "summary": {
+        "he": "טסלה נסגרה ב-366.18 דולר, עלייה של 1.00%, אחרי שמדינות האיחוד האירופי הצביעו בעד אישור מערכת הנהיגה המסייעת שלה בכל היבשת. ההפעלה בפועל טרם החלה והיא כפופה לפרסום האישור על ידי הנציבות האירופית, לפי הודעת החברה שדווחה ב-LiveSquawk ב-{{time:tls}}. מדובר במערכת סיוע לנהג בפיקוחו, לא בנהיגה עצמאית ללא פיקוח.",
+        "en": "Tesla closed at $366.18, up 1.00%, after EU member states voted to approve its assisted driving system across the continent. The actual rollout has not started and is conditional on the European Commission publishing the approval, per the company statement carried by LiveSquawk at {{time:tls}}. It is a driver-supervised assistance system, not unsupervised self-driving."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:tls}}",
+        "url": "https://x.com/LiveSquawk/status/2132785129131020565"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Tesla quote",
+          "url": "https://www.cnbc.com/quotes/TSLA"
+        }
+      ],
+      "timeRefs": {
+        "tls": {
+          "at": "2026-12-15T10:29:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-cpi",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · אינפלציה ובורסה",
+        "en": "Israel · inflation and markets"
+      },
+      "headline": {
+        "he": "מדד נובמבר ירד ב-0.2%; האינפלציה השנתית עלתה ל-1.4%",
+        "en": "November CPI fell 0.2%; annual inflation rose to 1.4%"
+      },
+      "summary": {
+        "he": "מדד המחירים לצרכן ירד ב-0.2% בנובמבר, והאינפלציה השנתית עלתה ל-1.4% לעומת 1.1% קודם, לפי הלשכה המרכזית לסטטיסטיקה, שדווח בגלובס ב-{{time:cpi}}. בניכוי דיור עומדת האינפלציה השנתית על 0.5% בלבד, לפי הבורסה בתל אביב ב-{{time:inf}}. המסחר בתל אביב נסגר בירידות בהובלת מניות הבנקים, בעוד הבנייה, הביטחון והאנרגיה המתחדשת בלטו בעליות, לפי הבורסה ב-{{time:tase}}.",
+        "en": "The consumer price index fell 0.2% in November while annual inflation rose to 1.4% from 1.1% previously, per the Central Bureau of Statistics, reported by Globes at {{time:cpi}}. Excluding housing, annual inflation stands at just 0.5%, per the Tel Aviv Stock Exchange at {{time:inf}}. Trading in Tel Aviv closed lower, led by bank stocks, while construction, defense and renewable energy names stood out on the upside, per the exchange at {{time:tase}}."
+      },
+      "source": {
+        "name": "@globesnews · {{time:cpi}}",
+        "url": "https://x.com/globesnews/status/2132876064825200953"
+      },
+      "secondarySources": [
+        {
+          "name": "@TASE_IL · {{time:inf}}",
+          "url": "https://x.com/TASE_IL/status/2132894996055359984"
+        },
+        {
+          "name": "@TASE_IL · {{time:tase}}",
+          "url": "https://x.com/TASE_IL/status/2132872798230249873"
+        },
+        {
+          "name": "Globes · article",
+          "url": "https://en.globes.co.il/en/article-cpi-down-in-november-but-home-prices-resume-rise-1001567678"
+        },
+        {
+          "name": "Times of Israel · liveblog",
+          "url": "https://www.timesofisrael.com/liveblog_entry/consumer-price-index-falls-by-0-2-annual-inflation-at-1-4/"
+        }
+      ],
+      "timeRefs": {
+        "cpi": {
+          "at": "2026-12-15T16:30:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "inf": {
+          "at": "2026-12-15T17:46:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tase": {
+          "at": "2026-12-15T16:17:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
