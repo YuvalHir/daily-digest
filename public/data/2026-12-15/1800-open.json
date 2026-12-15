@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 44,
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "המסחר בוול סטריט נפתח מעורב אחרי שעליות מוקדמות נמחקו",
+    "en": "Wall Street opened mixed after early gains faded"
+  },
+  "topSummary": {
+    "he": "המסחר בוול סטריט נפתח מעורב: הנאסד״ק עלה והדאו ירד, אחרי שעליות מוקדמות נמחקו. מדד המחירים ליצרן האט בנובמבר מתחת לתחזית, אבל הליבה החודשית עלתה מעל הצפי.",
+    "en": "Wall Street opened mixed, with the Nasdaq up and the Dow down after early gains faded. Producer inflation slowed below forecast in November, but monthly core came in above it."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "NVDA",
+    "TSLA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-open",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early session"
+      },
+      "headline": {
+        "he": "המסחר בוול סטריט נפתח מעורב: הנאסד״ק עלה, הדאו ירד",
+        "en": "Wall Street opened mixed: the Nasdaq rose, the Dow fell"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC ב-{{time:sp}}, מדד S&P 500 ירד ב-0.12% ל-6,976.11 נקודות, הנאסד״ק המשולב עלה ב-0.49% ל-23,422.29 נקודות, הדאו ג׳ונס ירד ב-0.59% ל-48,215.67 ונאסד״ק 100 עלה ב-0.42% ל-26,061.78. החוזים העתידיים עלו ב-0.6% עד 0.7% לפני הפתיחה, לפי FirstSquawk ב-{{time:fut}}, והמדדים אכן נפתחו בעליות: S&P 500 עלה ב-0.5% בפתיחה עצמה, ב-{{time:open}}, אבל העליות נמחקו תוך כדי המסחר. אלה מחירי מסחר תוך-יומיים כשעה אחרי הפתיחה, לא מחירי סגירה.",
+        "en": "In CNBC data at {{time:sp}}, the S&P 500 was down 0.12% at 6,976.11, the Nasdaq Composite was up 0.49% at 23,422.29, the Dow was down 0.59% at 48,215.67 and the Nasdaq 100 was up 0.42% at 26,061.78. Futures rose 0.6% to 0.7% before the open, per FirstSquawk at {{time:fut}}, and the indexes did open higher, with the S&P 500 up 0.5% at the open itself at {{time:open}}, but the early gains faded. These are intraday prints about an hour into the session, not closing prices."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fut}}",
+          "url": "https://x.com/FirstSquawk/status/2132763672900678081"
+        },
+        {
+          "name": "@FirstSquawk · {{time:open}}",
+          "url": "https://x.com/FirstSquawk/status/2132846382902034803"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-15T15:25:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-15T15:24:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-15T15:25:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-15T15:25:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fut": {
+          "at": "2026-12-15T09:04:19+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "open": {
+          "at": "2026-12-15T14:32:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "ppi-november",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "מאקרו · אינפלציה",
+        "en": "Macro · inflation"
+      },
+      "headline": {
+        "he": "מדד המחירים ליצרן האט ל-5.7% בנובמבר, מתחת לתחזית, אבל הליבה החודשית עלתה ב-0.4%",
+        "en": "Producer inflation slowed to 5.7% in November, below forecast, but monthly core rose 0.4%"
+      },
+      "summary": {
+        "he": "מדד המחירים ליצרן בארה״ב ירד ב-0.1% בנובמבר לעומת אוקטובר, כצפוי, והשער השנתי האט ל-5.7%, מתחת לתחזית של 5.9% ול-6.5% שנרשם קודם, לפי FirstSquawk ב-{{time:ppi1}} וב-{{time:ppi2}}. לעומת זאת, הליבה החודשית עלתה ב-0.4%, מעל התחזית של 0.2%, ב-{{time:ppi3}}. לפי Kobeissi Letter ב-{{time:kob}}, נתון אוקטובר תוקן כלפי מטה ל-6.3%, הליבה השנתית עמדה על 4.9% מתחת לתחזית של 5.1%, וזו הפעם הראשונה מאז אוגוסט שהשער השנתי יורד.",
+        "en": "The US producer price index fell 0.1% in November from October, as expected, and the annual rate slowed to 5.7%, below the 5.9% forecast and the previous 6.5%, per FirstSquawk at {{time:ppi1}} and {{time:ppi2}}. Core PPI, however, rose 0.4% on the month, above the 0.2% forecast, at {{time:ppi3}}. According to the Kobeissi Letter at {{time:kob}}, October was revised down to 6.3%, annual core came in at 4.9% against a 5.1% forecast, and this was the first time the annual rate has fallen since August."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:ppi1}}",
+        "url": "https://x.com/FirstSquawk/status/2132830655067344997"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ppi2}}",
+          "url": "https://x.com/FirstSquawk/status/2132830847984415162"
+        },
+        {
+          "name": "@FirstSquawk · {{time:ppi3}}",
+          "url": "https://x.com/FirstSquawk/status/2132830970944618989"
+        },
+        {
+          "name": "@KobeissiLetter · {{time:kob}}",
+          "url": "https://x.com/KobeissiLetter/status/2132831312017035292"
+        }
+      ],
+      "timeRefs": {
+        "ppi1": {
+          "at": "2026-12-15T13:30:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ppi2": {
+          "at": "2026-12-15T13:31:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ppi3": {
+          "at": "2026-12-15T13:31:44+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "kob": {
+          "at": "2026-12-15T13:33:05+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "nvidia",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "טכנולוגיה · אנבידיה",
+        "en": "Technology · Nvidia"
+      },
+      "headline": {
+        "he": "אנבידיה משהית שיגורי שבבי AI לסין, ונתנה לאמזון עד שנה לשלם",
+        "en": "Nvidia suspended some China AI-chip shipments and gave Amazon up to a year to pay"
+      },
+      "summary": {
+        "he": "אנבידיה הודיעה ללקוחות בסין שהיא משהה שיגורים של כמה מדגמי שבבי AI, כולל דגמים שעומדים בכללי הייצוא האמריקאיים, לפי רויטרס, שדווח ב-unusual_whales ב-{{time:reu}}. בנפרד, אנבידיה נתנה לאמזון עד 364 ימים לשלם על שבבי AI בעשרות מיליארדי דולרים, ולמטא 90 ימים, לפי ה-FT, שדווח ב-Kobeissi Letter ב-{{time:ft}}. הרגולטור הצרפתי אמר שהחקירה נגד החברה מתקדמת היטב, ב-{{time:fr}}, והמניה ירדה ב-0.7% ונסחרת כמעט 50% מתחת לשיא הסגירה שלה, לפי DeItaone ב-{{time:px}}.",
+        "en": "Nvidia told Chinese customers it is suspending shipments of several AI chip models, including ones that comply with US export rules, Reuters reported, carried by unusual_whales at {{time:reu}}. Separately, Nvidia gave Amazon up to 364 days to pay for tens of billions of dollars of AI chips, and Meta 90 days, the FT reported, carried by the Kobeissi Letter at {{time:ft}}. France's competition regulator said its probe into the company is making good progress, at {{time:fr}}, and the stock fell 0.7% on the day and trades almost 50% below its record closing high, per DeItaone at {{time:px}}."
+      },
+      "source": {
+        "name": "@unusual_whales · {{time:reu}}",
+        "url": "https://x.com/unusual_whales/status/2132798070887002293"
+      },
+      "secondarySources": [
+        {
+          "name": "@KobeissiLetter · {{time:ft}}",
+          "url": "https://x.com/KobeissiLetter/status/2132706969311973501"
+        },
+        {
+          "name": "@FirstSquawk · {{time:fr}}",
+          "url": "https://x.com/FirstSquawk/status/2132783827110228258"
+        },
+        {
+          "name": "@DeItaone · {{time:px}}",
+          "url": "https://x.com/DeItaone/status/2132854058415235548"
+        }
+      ],
+      "timeRefs": {
+        "reu": {
+          "at": "2026-12-15T11:21:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ft": {
+          "at": "2026-12-15T05:18:59+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "fr": {
+          "at": "2026-12-15T10:24:24+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "px": {
+          "at": "2026-12-15T15:03:28+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "tesla-eu",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "טכנולוגיה · טסלה",
+        "en": "Technology · Tesla"
+      },
+      "headline": {
+        "he": "מדינות האיחוד גיבו את מערכת הנהיגה המסייעת של טסלה; ההפעלה תחל רק אחרי פרסום הנציבות",
+        "en": "EU states backed Tesla's assisted driving system; rollout starts only after Commission publication"
+      },
+      "summary": {
+        "he": "מדינות האיחוד האירופי הצביעו בעד אישור מערכת הנהיגה המסייעת של טסלה בכל היבשת, וההפעלה בפועל תחל רק אחרי שהנציבות האירופית תפרסם את האישור, לפי הודעת טסלה שדווחה ב-LiveSquawk ב-{{time:tls}}. לפי גורם באיחוד שצוטט ב-DeItaone ב-{{time:tde}}, 22 מדינות הצביעו בעד ואחת נמנעה, והאישור המלא צפוי עד סוף ינואר 2027 לכל המאוחר. המניה עלתה ב-4.1%, לפי FirstSquawk ב-{{time:tfs}}.",
+        "en": "EU member states voted to approve Tesla's assisted driving system across the continent, and the actual rollout will begin only once the European Commission publishes the approval, according to a Tesla statement carried by LiveSquawk at {{time:tls}}. Per an EU official quoted by DeItaone at {{time:tde}}, 22 states voted in favor and one abstained, with full approval expected by the end of January 2027 at the latest. The shares rose 4.1%, per FirstSquawk at {{time:tfs}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:tls}}",
+        "url": "https://x.com/LiveSquawk/status/2132785129131020565"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:tde}}",
+          "url": "https://x.com/DeItaone/status/2132831805182996603"
+        },
+        {
+          "name": "@FirstSquawk · {{time:tfs}}",
+          "url": "https://x.com/FirstSquawk/status/2132848700632576100"
+        }
+      ],
+      "timeRefs": {
+        "tls": {
+          "at": "2026-12-15T10:29:34+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tde": {
+          "at": "2026-12-15T13:35:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tfs": {
+          "at": "2026-12-15T14:42:11+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "hormuz-ukmto",
+      "section": "geopolitics",
+      "priority": 5,
+      "kicker": {
+        "he": "גאופוליטיקה · מצר הורמוז",
+        "en": "Geopolitics · Strait of Hormuz"
+      },
+      "headline": {
+        "he": "דיווח בריטי: אוניית צבר נפגעה מקליע ליד חסאב שבעומאן; איראן טוענת ששתי מכליות פגעו במוקשים",
+        "en": "UK agency reports a bulk carrier struck by a projectile off Oman; Iran claims two tankers hit mines"
+      },
+      "summary": {
+        "he": "הסוכנות הבריטית לתקריות ימיות (UKMTO) קיבלה דיווח על אוניית צבר שנפגעה מקליע 17 מייל ימיים צפון-מזרחית לחסאב שבעומאן, לפי FirstSquawk ב-{{time:uk1}} ובתיקון הדיווח ב-{{time:ukc}}; התקרית אירעה ב-14 בדצמבר ומצב הצוות לא אושר. בנפרד, אוניית צבר אחרת דווחה כשסירה לא מזוהה ניגשה אליה 98 מייל ימיים דרומית לנישטון שבתימן, והקפטן והצוות התכנסו במבצר המוגן, לפי LiveSquawk ב-{{time:yem}}. במקביל, זרוע הים של משמרות המהפכה טענה ששתי מכליות עלו על מוקשים ימיים במצר הורמוז במהלך הלילה ועלו באש, לפי סוכנות פארס האיראנית, שדווח ב-FirstSquawk ב-{{time:irn}}. זו טענה איראנית ממקור יחיד, שלא אושרה באופן עצמאי.",
+        "en": "Britain's UKMTO maritime agency received a report of a bulk carrier struck by a projectile 17 nautical miles northeast of Khasab, Oman, per FirstSquawk at {{time:uk1}} and a report correction at {{time:ukc}}; the incident occurred on December 14 and the crew's status is unconfirmed. Separately, another bulk carrier was approached by an unknown small craft 98 nautical miles south of Nishtun, Yemen, with the master and crew mustered in the citadel, per LiveSquawk at {{time:yem}}. Meanwhile, Iran's Revolutionary Guards navy claimed two tankers hit naval mines in the Strait of Hormuz overnight and caught fire, per Iran's Fars news agency, carried by FirstSquawk at {{time:irn}}. That is a single-source Iranian claim that has not been independently confirmed."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:uk1}}",
+        "url": "https://x.com/FirstSquawk/status/2132814212972089636"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:ukc}}",
+          "url": "https://x.com/FirstSquawk/status/2132814882622034328"
+        },
+        {
+          "name": "@LiveSquawk · {{time:yem}}",
+          "url": "https://x.com/LiveSquawk/status/2132775909551690192"
+        },
+        {
+          "name": "@FirstSquawk · {{time:irn}}",
+          "url": "https://x.com/FirstSquawk/status/2132770837967298719"
+        }
+      ],
+      "timeRefs": {
+        "uk1": {
+          "at": "2026-12-15T12:25:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ukc": {
+          "at": "2026-12-15T12:27:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "yem": {
+          "at": "2026-12-15T09:52:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "irn": {
+          "at": "2026-12-15T09:32:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-budget-horizon",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · כלכלה ומדיניות",
+        "en": "Israel · economy and policy"
+      },
+      "headline": {
+        "he": "נגיד בנק ישראל: תקציב הביטחון בלתי בר-קיימא; האיחוד השהה הצעה להגביל את השתתפות הטכנולוגיה הישראלית בהורייזן",
+        "en": "Bank of Israel governor calls the defense budget unsustainable; the EU paused a proposal to restrict Israeli tech participation in Horizon"
+      },
+      "summary": {
+        "he": "נגיד בנק ישראל הזהיר את הממשלה שתקציב הביטחון בלתי בר-קיימא, לפי גלובס ב-{{time:boi}}; לפי כלכליסט ב-{{time:vat}}, התקציב יחייב העלאת שיעור המע״מ ל-25%. בנפרד, האיחוד האירופי השהה את ההצעה לנתק את הטכנולוגיה הישראלית מתוכנית הורייזן הדגל שלו, לפי כלכליסט ב-{{time:hor}}.",
+        "en": "The Bank of Israel governor warned the government that the defense budget is unsustainable, per Globes at {{time:boi}}; according to Calcalist at {{time:vat}}, the budget would require raising the VAT rate to 25%. Separately, the European Union put on hold the proposal to cut Israeli technology out of its flagship Horizon program, per Calcalist at {{time:hor}}."
+      },
+      "source": {
+        "name": "@globesnews · {{time:boi}}",
+        "url": "https://x.com/globesnews/status/2132754786055323806"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:vat}}",
+          "url": "https://x.com/calcalist/status/2132756010653610001"
+        },
+        {
+          "name": "@calcalist · {{time:hor}}",
+          "url": "https://x.com/calcalist/status/2132845944915775844"
+        }
+      ],
+      "timeRefs": {
+        "boi": {
+          "at": "2026-12-15T08:29:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vat": {
+          "at": "2026-12-15T08:33:52+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "hor": {
+          "at": "2026-12-15T14:31:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "berger-launch-crisis",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "מעבר לכותרות · חלל",
+        "en": "Beyond the headlines · space"
+      },
+      "headline": {
+        "he": "אריק ברגר: למערב יש משבר שיגורים",
+        "en": "Eric Berger: the West has a launch crisis"
+      },
+      "summary": {
+        "he": "אריק ברגר, כתב החלל של Ars Technica, הודיע על מאמר חדש שבמרכזו הטענה שלמערב יש משבר ביכולות השיגור, לצד ההצעות שלו להתמודד איתו, ב-{{time:bg}}.",
+        "en": "Ars Technica space reporter Eric Berger announced a new piece arguing that \"the West has a launch crisis,\" along with his proposed fixes, at {{time:bg}}."
+      },
+      "source": {
+        "name": "@SciGuySpace · {{time:bg}}",
+        "url": "https://x.com/SciGuySpace/status/2132852672583614791"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "bg": {
+          "at": "2026-12-15T14:57:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
