@@ -1,0 +1,371 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 47,
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט נסגרה בעליות חדות בראשות השבבים",
+    "en": "Wall Street closed sharply higher, led by chips"
+  },
+  "topSummary": {
+    "he": "וול סטריט נסגרה בעליות חדות בראשות מניות השבבים, היום הטוב כמעט בשלושה שבועות. אנתרופיק במגעים לגיוס חוב ענק לרכישת שבבים, ו-OpenAI מתקשה להשלים את סבב הגיוס שלה.",
+    "en": "Wall Street closed sharply higher, led by chip stocks, its best day in nearly three weeks. Anthropic is in talks for a giant debt raise to buy chips, and OpenAI is struggling to complete its funding round."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "MU",
+    "AMD",
+    "ANT",
+    "AVGO"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · סגירה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט נסגרה בעליות חדות בראשות השבבים, היום הטוב כמעט בשלושה שבועות",
+        "en": "Wall Street closed sharply higher, led by chips, its best day in nearly three weeks"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC ב-{{time:sp}}, מדד S&P 500 נסגר ב-6,974.08 נקודות, עלייה של 1.17%, והדאו ג׳ונס עלה ב-0.43% ל-47,916.42 ב-{{time:dow}} ושבר רצף של חמישה ימי ירידות. הנאסד״ק המשולב עלה ב-1.48% ל-23,448.50 ונאסד״ק 100 ב-2.04% ל-26,252.68, ומדד ה-VIX ירד ב-6.42% ל-23.77 ב-{{time:vix}}. הטכנולוגיה הובילה את העליות החזקות ביותר כמעט בשלושה שבועות, לפי FirstSquawk ב-{{time:wrap}}, ומדד השבבים קפץ ב-6%, לפי wallstengine ב-{{time:chips}}. מיקרון נסגרה ב-801.79 דולר, עלייה של 7.87%, ו-AMD ב-454.45 דולר, עלייה של 9.30%. ג׳אביל קפצה ב-20.99% ל-287.42 דולר אחרי שהעלתה את תחזית ההכנסות השנתית ל-50.4 מיליארד דולר מ-44.5 מיליארד, מעל התחזית של 44.75 מיליארד, ב-{{time:jab}}. אלה דפסי ציטוט של ספק הנתונים CNBC אחרי הנעילה, לא נתוני סליקה ישירים מהבורסה.",
+        "en": "In CNBC data at {{time:sp}}, the S&P 500 closed at 6,974.08, up 1.17%, and the Dow rose 0.43% to 47,916.42 at {{time:dow}}, snapping a five-day losing streak. The Nasdaq Composite rose 1.48% to 23,448.50 and the Nasdaq 100 rose 2.04% to 26,252.68, while the VIX fell 6.42% to 23.77 at {{time:vix}}. Technology drove the biggest gains in nearly three weeks, per FirstSquawk at {{time:wrap}}, and the chip index jumped 6%, per wallstengine at {{time:chips}}. Micron closed at $801.79, up 7.87%, and AMD at $454.45, up 9.30%. Jabil jumped 20.99% to $287.42 after raising its fiscal-year revenue guidance to $50.4 billion from $44.5 billion, above the $44.75 billion estimate, at {{time:jab}}. These are post-close prints from quote vendor CNBC, not direct exchange settlement data."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        },
+        {
+          "name": "@FirstSquawk · {{time:wrap}}",
+          "url": "https://x.com/FirstSquawk/status/2133309908636582268"
+        },
+        {
+          "name": "@wallstengine · {{time:chips}}",
+          "url": "https://x.com/wallstengine/status/2133308981091381578"
+        },
+        {
+          "name": "@FirstSquawk · {{time:jab}}",
+          "url": "https://x.com/FirstSquawk/status/2133179367836803279"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/MU",
+          "name": "CNBC · Micron"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/AMD",
+          "name": "CNBC · AMD"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/JBL",
+          "name": "CNBC · Jabil"
+        },
+        {
+          "name": "CNBC · close report",
+          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-16T21:36:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-16T21:36:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-16T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "wrap": {
+          "at": "2026-12-16T21:14:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "chips": {
+          "at": "2026-12-16T21:11:10+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "jab": {
+          "at": "2026-12-16T12:36:08+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "china-chip-policy",
+      "section": "geopolitics",
+      "priority": 2,
+      "kicker": {
+        "he": "גאופוליטיקה · שבבים",
+        "en": "Geopolitics · chips"
+      },
+      "headline": {
+        "he": "טראמפ הביע נכונות לשתף פעולה עם סין בשבבים פחות מתקדמים; בסנט ציין את H200 כרף",
+        "en": "Trump signals openness to chip cooperation with China; Bessent cites H200 as the cutoff"
+      },
+      "summary": {
+        "he": "נשיא ארה״ב דונלד טראמפ אמר לרויטרס שהוא מוכן לשתף פעולה עם סין בתחום השבבים הפחות מתקדמים. לדבריו, הוא שוחח עם שי ג׳ינפינג גם על אמצעי בטיחות בבינה מלאכותית, והשניים טרם החליטו אם לקדם אותם יחד או בנפרד, לפי FirstSquawk ב-{{time:trump}}. לפי wallstengine ב-{{time:bes}}, מזכיר האוצר סקוט בסנט תיאר מדיניות שלפיה ניתן לשקול מכירה לסין של שבבי H200 של אנבידיה או שבבים פחות מתקדמים. הדברים אינם הודעה על שינוי שנכנס לתוקף בכללי היצוא.",
+        "en": "US President Donald Trump told Reuters he was open to working with China on less advanced chips. He said he also discussed AI safeguards with Xi Jinping and that the two sides had yet to decide whether to pursue them together or separately, according to FirstSquawk at {{time:trump}}. Treasury Secretary Scott Bessent described a policy under which US sales to China of Nvidia H200 chips or less advanced chips could be considered, per wallstengine at {{time:bes}}. The remarks did not announce a new export rule taking effect."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:trump}}",
+        "url": "https://x.com/FirstSquawk/status/2133309173945475571"
+      },
+      "secondarySources": [
+        {
+          "name": "@wallstengine · {{time:bes}}",
+          "url": "https://x.com/wallstengine/status/2133299471614406986"
+        }
+      ],
+      "timeRefs": {
+        "trump": {
+          "at": "2026-12-16T21:11:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bes": {
+          "at": "2026-12-16T20:33:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ai-funding",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "בינה מלאכותית · מימון ותשתיות",
+        "en": "AI · funding and infrastructure"
+      },
+      "headline": {
+        "he": "אנתרופיק במגעים לגיוס חוב של 17 מיליארד דולר לרכישת שבבים; OpenAI גייסה רק 11 מיליארד מתוך 20",
+        "en": "Anthropic is in talks to raise $17 billion of debt for chips; OpenAI has raised only $11 billion of a $20 billion target"
+      },
+      "summary": {
+        "he": "אנתרופיק נמצאת במגעים עם מלווים לגיוס חוב של כ-17 מיליארד דולר לרכישת שבבי אנבידיה, וגולדמן זאקס, אפולו ובלאקסטון מעורבים בסידור המימון, לפי בלומברג, שדווח ב-Kobeissi Letter ב-{{time:anth}}. במקביל, OpenAI גייסה עד כה רק 11 מיליארד דולר מתוך סבב מתוכנן של 20 מיליארד בשווי של 1.25 טריליון דולר, כ-9 מיליארד פחות מהיעד, לפי פורצ׳ן, שדווח ב-StockMKTNewz ב-{{time:oai}}. מטא תציב בינואר תקציבי שימוש חודשיים ב-AI לעובדים, במטרה לרסן עלויות, לפי The Information, שדווח ב-LiveSquawk ב-{{time:meta}}. ובתשתיות, ספייס־אקס מפתחת שבב AI ביתי עם ברודקום, בייצור TSMC, לפי רויטרס, שדווח ב-StockMKTNewz ב-{{time:spx}}.",
+        "en": "Anthropic is in talks with lenders to raise about $17 billion of debt to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone reportedly arranging the financing, per Bloomberg, carried by the Kobeissi Letter at {{time:anth}}. Meanwhile, OpenAI has raised only $11 billion of a targeted $20 billion round at a $1.25 trillion valuation, leaving roughly $9 billion unfilled, per Fortune, carried by StockMKTNewz at {{time:oai}}. Meta will roll out monthly AI token budgets for employees in January to rein in costs, per The Information, carried by LiveSquawk at {{time:meta}}. And in infrastructure, SpaceX is developing an in-house AI chip with Broadcom, manufactured by TSMC, per Reuters, carried by StockMKTNewz at {{time:spx}}."
+      },
+      "source": {
+        "name": "@KobeissiLetter · {{time:anth}}",
+        "url": "https://x.com/KobeissiLetter/status/2133240689022386187"
+      },
+      "secondarySources": [
+        {
+          "name": "@StockMKTNewz · {{time:oai}}",
+          "url": "https://x.com/StockMKTNewz/status/2133312315001025006"
+        },
+        {
+          "name": "@LiveSquawk · {{time:meta}}",
+          "url": "https://x.com/LiveSquawk/status/2133307032078078188"
+        },
+        {
+          "name": "@StockMKTNewz · {{time:spx}}",
+          "url": "https://x.com/StockMKTNewz/status/2133304889921155405"
+        }
+      ],
+      "timeRefs": {
+        "anth": {
+          "at": "2026-12-16T16:39:48+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oai": {
+          "at": "2026-12-16T21:24:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "meta": {
+          "at": "2026-12-16T21:03:26+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "spx": {
+          "at": "2026-12-16T20:54:55+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "oil-settle",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "סחורות · נפט",
+        "en": "Commodities · oil"
+      },
+      "headline": {
+        "he": "הנפט קפץ כ-3%: WTI נסגר על 78.34 דולר וברנט על 86.18 דולר",
+        "en": "Oil jumped about 3%: WTI settled at $78.34 and Brent at $86.18"
+      },
+      "summary": {
+        "he": "נפט WTI נסגר על 78.34 דולר לחבית, עלייה של 2.97%, וברנט על 86.18 דולר, עלייה של 3.62%, לפי דיווחי סליקה של ספקי נתונים שפורסמו ב-FirstSquawk ב-{{time:wti}} וב-{{time:brnt}}. מזכ״ל אופ״ק אמר שלא נראים סימנים לעודף נפט עולמי ב-2027, בניגוד להערכות סוכנות האנרגיה הבינלאומית ואחרים, לפי חאבייר בלאס ב-{{time:opec}}.",
+        "en": "WTI crude settled at $78.34 a barrel, up 2.97%, and Brent settled at $86.18, up 3.62%, according to vendor settlement reports carried by FirstSquawk at {{time:wti}} and {{time:brnt}}. OPEC's secretary-general said he sees absolutely no sign of an impending global oil surplus in 2027, contrary to International Energy Agency estimates, per Javier Blas at {{time:opec}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2133283959769628937"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brnt}}",
+          "url": "https://x.com/FirstSquawk/status/2133287197898064296"
+        },
+        {
+          "name": "@JavierBlas · {{time:opec}}",
+          "url": "https://x.com/JavierBlas/status/2133222883417846087"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-16T19:31:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brnt": {
+          "at": "2026-12-16T19:44:37+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "opec": {
+          "at": "2026-12-16T15:29:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-tase-startups",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · בורסה ויזמות",
+        "en": "Israel · markets and startups"
+      },
+      "headline": {
+        "he": "ת״א-35 עלה ב-0.43% בתמיכת השבבים; מחקר: רבע מהיזמים שהקימו סטארט־אפ ב-2024 עברו לחו״ל",
+        "en": "The TA-35 rose 0.43% on chip strength; a study says one in four 2024 startup founders moved abroad"
+      },
+      "summary": {
+        "he": "מדד ת״א-35 עלה ב-0.43% ומדד ת״א-125 ב-0.23%, בתמיכת מניות הטכנולוגיה והשבבים, בעוד החולשה בנדל״ן ובבנייה הכבידה על מדד ת״א-90, לפי הבורסה לניירות ערך בתל אביב ב-{{time:tase}}. מחקר של רשות החדשנות מצא שאחד מכל ארבעה יזמים שהקימו סטארט־אפ ב-2024 עבר לחו״ל, זינוק של 58% תוך שנתיים, ושל-71% מהחברות שכל מייסדיהן עזבו אין עובדים בישראל, לפי כלכליסט ב-{{time:iia}}. בנפרד, קיסרסטון הגישה בקשה להגנה מפני נושים בארה״ב, לפי כלכליסט ב-{{time:cae}}.",
+        "en": "The TA-35 rose 0.43% and the TA-125 rose 0.23%, supported by technology and chip stocks, while real estate and construction weighed on the TA-90, per the Tel Aviv Stock Exchange at {{time:tase}}. An Israel Innovation Authority study found that one in four entrepreneurs who founded a startup in 2024 moved abroad, a 58% jump in two years, and that 71% of companies whose founders all left have no employees in Israel, per Calcalist at {{time:iia}}. Separately, Caesarstone filed for bankruptcy protection in the US, per Calcalist at {{time:cae}}."
+      },
+      "source": {
+        "name": "@TASE_IL · {{time:tase}}",
+        "url": "https://x.com/TASE_IL/status/2133233072317284520"
+      },
+      "secondarySources": [
+        {
+          "name": "@calcalist · {{time:iia}}",
+          "url": "https://x.com/calcalist/status/2133083452270588132"
+        },
+        {
+          "name": "@calcalist · {{time:cae}}",
+          "url": "https://x.com/calcalist/status/2133114331089043940"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-16T16:09:32+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "iia": {
+          "at": "2026-12-16T06:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cae": {
+          "at": "2026-12-16T08:17:42+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "quanta-pacinian",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "מעבר לכותרות · מדע",
+        "en": "Beyond the headlines · science"
+      },
+      "headline": {
+        "he": "התאים שמרגישים רטט עשויים להסביר מדוע מוסיקה חיה מורגשת בגוף",
+        "en": "The cells that sense vibration may explain why live music is felt in the body"
+      },
+      "summary": {
+        "he": "תאי העצב הפציניאניים פועלים כמו מעין שתלים שבלתיים זעירים בכל הגוף, לדברי החוקר דייויד גינטי, וכשהם מופעלים המוח מגיב לצלילים חזק יותר, מה שעשוי להסביר מדוע מוסיקה חיה מורגשת גם בגוף, לפי Quanta Magazine ב-{{time:q}}.",
+        "en": "Pacinian neurons act like \"little cochlear implants all over the body,\" neuroscientist David Ginty said, and when they are activated the brain responds to sounds more strongly, which could explain why live music is felt physically, per Quanta Magazine at {{time:q}}."
+      },
+      "source": {
+        "name": "@QuantaMagazine · {{time:q}}",
+        "url": "https://x.com/QuantaMagazine/status/2133314981806461436"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "q": {
+          "at": "2026-12-16T21:35:01+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
