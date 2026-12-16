@@ -1,0 +1,436 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 46,
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "וול סטריט נפתחה בעליות בראשות השבבים",
+    "en": "Wall Street opened higher, led by chips"
+  },
+  "topSummary": {
+    "he": "וול סטריט נפתחה בעליות בהובלת מניות השבבים, בניסיון להתאושש מהירידות בתחילת השבוע. אפל ומיקרון הודיעו על הרחבת שיתוף הפעולה בתחום הזיכרון מתוצרת ארה״ב.",
+    "en": "Wall Street opened higher, led by chip stocks, in a rebound attempt after the declines earlier this week. Apple and Micron announced an expanded US-made memory partnership."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "AMD",
+    "MU",
+    "AAPL",
+    "ANT"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-open",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early session"
+      },
+      "headline": {
+        "he": "וול סטריט נפתחה בעליות בראשות השבבים, בניסיון התאוששות אחרי הירידות",
+        "en": "Wall Street opened higher, led by chips, in a rebound attempt after the declines"
+      },
+      "summary": {
+        "he": "לפי נתוני CNBC ב-{{time:sp}}, מדד S&P 500 עלה ב-0.48% ל-6,926.65 נקודות, הנאסד״ק המשולב ב-0.79% ל-23,287.71, הדאו ג׳ונס ב-0.07% ל-47,746.34 ונאסד״ק 100 ב-1.31% ל-26,065.14, ומדד ה-VIX ירד ב-2.99% ל-24.64. לפי הבלוק החי של CNBC, זה ניסיון התאוששות בראשות מניות השבבים, אחרי שהדאו והנאסד״ק מחקו אתמול את עליות 2026. סוכנות הידיעות הממלכתית של סין, שינחואה, דיווחה שהמנהיגים דנו בשיתוף פעולה בתחום השבבים ושנשיא ארה״ב אמר שהוא מוכן לייצא עוד שבבים לסין (דרך wallstengine ב-{{time:xi}}). גם CNBC הסתמכה על שינחואה. AMD עלתה ב-6.52% ל-442.88 דולר ומיקרון ב-6.71% ל-793.17 דולר ב-{{time:mu}}, וברודקום עלתה כ-4%, לפי CNBC. אלה מחירי מסחר תוך-יומיים כשעה אחרי הפתיחה, לא מחירי סגירה.",
+        "en": "In CNBC data at {{time:sp}}, the S&P 500 was up 0.48% at 6,926.65, the Nasdaq Composite was up 0.79% at 23,287.71, the Dow was up 0.07% at 47,746.34 and the Nasdaq 100 was up 1.31% at 26,065.14, while the VIX fell 2.99% to 24.64. Per CNBC's live blog, this is a rebound attempt led by chip stocks after the Dow and the Nasdaq erased their 2026 gains in the previous session. China’s state news agency Xinhua reported that the leaders discussed chip cooperation and that the US president said he was willing to export more chips to China (via wallstengine at {{time:xi}}). CNBC reported the same account, citing Xinhua. AMD rose 6.52% to $442.88 and Micron rose 6.71% to $793.17 at {{time:mu}}, with Broadcom up about 4%, per CNBC. These are intraday prints about an hour into the session, not closing prices."
+      },
+      "source": {
+        "url": "https://www.cnbc.com/quotes/.SPX",
+        "name": "CNBC · S&P 500 · {{time:sp}}"
+      },
+      "secondarySources": [
+        {
+          "url": "https://www.cnbc.com/quotes/.IXIC",
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.DJI",
+          "name": "CNBC · Dow Jones · {{time:dow}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.NDX",
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/.VIX",
+          "name": "CNBC · VIX · {{time:vix}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/AMD",
+          "name": "CNBC · AMD · {{time:amd}}"
+        },
+        {
+          "url": "https://www.cnbc.com/quotes/MU",
+          "name": "CNBC · Micron · {{time:mu}}"
+        },
+        {
+          "name": "@wallstengine · {{time:xi}}",
+          "url": "https://x.com/wallstengine/status/2133093027019375076"
+        },
+        {
+          "name": "CNBC · live blog",
+          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "CNBC · Xinhua account of chip talks",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-16T15:27:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-16T15:27:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-16T15:27:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-16T15:27:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-16T15:27:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "amd": {
+          "at": "2026-12-16T15:27:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "mu": {
+          "at": "2026-12-16T15:28:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "xi": {
+          "at": "2026-12-16T06:53:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "apple-micron-samsung",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "שבבים · ייצור בארה״ב",
+        "en": "Chips · US manufacturing"
+      },
+      "headline": {
+        "he": "אפל ומיקרון מרחיבות שיתוף פעולה בזיכרון מתוצרת ארה״ב; סמסונג מגדילה את ההשקעה בטקסס ל-133 מיליארד דולר",
+        "en": "Apple and Micron expand their US-made memory partnership; Samsung raises its Texas investment to $133 billion"
+      },
+      "summary": {
+        "he": "אפל התחייבה לכ-8.5 מיליארד דולר בהתחייבויות פיננסיות ישירות עבור מוצרי זיכרון של מיקרון ממנאסס שבוירג׳יניה, לפי הודעת אפל, שדווחה ב-LiveSquawk ב-{{time:am}}. מיקרון תייצר לראשונה בארה״ב זיכרון LPDDR5X בטכנולוגיית התהליך 1α, הייצור צפוי להתחיל ב-2028 ולהימשך מעבר ל-2030, ומיקרון תשקיע במתקן יותר ממיליארד דולר. בנפרד, סמסונג מגדילה את ההשקעה שלה בטקסס ל-133 מיליארד דולר ותבנה שלושה מפעלי שבבים נוספים ב-2 ננומטר או משוכלל יותר, לפי CNBC, שדווח ב-LiveSquawk ב-{{time:sam}}.",
+        "en": "Apple is making approximately $8.5 billion in direct financial commitments for Micron memory products from Manassas, Virginia, per Apple's announcement, carried by LiveSquawk at {{time:am}}. Micron will produce the first US-made LPDDR5X memory on its 1-alpha process technology, production is expected to begin in 2028 and run beyond 2030, and Micron will invest more than $1 billion in the site. Separately, Samsung is raising its Texas investment to $133 billion and will build three more chip fabs at 2 nanometers or better, per CNBC, carried by LiveSquawk at {{time:sam}}."
+      },
+      "source": {
+        "name": "Apple · newsroom announcement",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:am}}",
+          "url": "https://x.com/LiveSquawk/status/2133205176408256661"
+        },
+        {
+          "name": "@LiveSquawk · {{time:sam}}",
+          "url": "https://x.com/LiveSquawk/status/2133220713083314669"
+        },
+        {
+          "name": "CNBC · Samsung Texas expansion",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+        },
+        {
+          "name": "@FirstSquawk · Apple-Micron",
+          "url": "https://x.com/FirstSquawk/status/2133206345847587219"
+        }
+      ],
+      "timeRefs": {
+        "am": {
+          "at": "2026-12-16T14:18:41+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "sam": {
+          "at": "2026-12-16T15:20:25+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "macro-data-bowman",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "מאקרו · נתונים ופד",
+        "en": "Macro · data and the Fed"
+      },
+      "headline": {
+        "he": "נתוני מאקרו בארה״ב ברובם חלשים מהצפוי; באומן מהפד מזהירה מאינפלציה עקשנית",
+        "en": "US data mostly softer than forecast; the Fed's Bowman warns inflation is more persistent"
+      },
+      "summary": {
+        "he": "מכירות הקמעונאות בארה״ב לא השתנו בנובמבר, כצפוי, ונתון אוקטובר תוקן כלפי מטה ל-0.2%, לפי FirstSquawk ב-{{time:ret}}; קבוצת הבקרה עלתה ב-0.7%, מעל התחזית של 0.4%, לפי LiveSquawk ב-{{time:ret2}}. מדדי ה-PMI המוקדמים של S&P Global לדצמבר החמיצו את התחזיות: התעשייה ירד ל-52.2 מול תחזית של 54.0 והשירותים ל-51.7 מול 54.4, ב-{{time:pmi}}. נגידת הפד מישל באומן אמרה שהאינפלציה נותרה גבוהה ועקשנית יותר ממה שציפתה, ושהיא תמכה בהעלאת הריבית בשבוע שעבר, ב-{{time:bow}}; לפי הבלוק של CNBC, היא הזהירה שתשואות מאכזבות על ההשקעות ב-AI עלולות לגרום לתיקון חד בהערכות השווי בשוק.",
+        "en": "US retail sales were flat in November, as expected, and the October figure was revised down to 0.2%, per FirstSquawk at {{time:ret}}; the control group rose 0.7%, above the 0.4% forecast, per LiveSquawk at {{time:ret2}}. S&P Global's flash December PMIs missed forecasts: manufacturing fell to 52.2 against 54.0 expected and services to 51.7 against 54.4, at {{time:pmi}}. Fed Governor Michelle Bowman said inflation remains elevated and more persistent than she expected, and that she supported last week's rate hike, at {{time:bow}}; per CNBC's live blog, she warned that disappointing returns on AI investment could cause a large correction in equity valuations."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:ret}}",
+        "url": "https://x.com/FirstSquawk/status/2133193060792385686"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:ret2}}",
+          "url": "https://x.com/LiveSquawk/status/2133193299959918940"
+        },
+        {
+          "name": "@LiveSquawk · {{time:pmi}}",
+          "url": "https://x.com/LiveSquawk/status/2133211988545413488"
+        },
+        {
+          "name": "@FirstSquawk · {{time:bow}}",
+          "url": "https://x.com/FirstSquawk/status/2133206249089200515"
+        }
+      ],
+      "timeRefs": {
+        "ret": {
+          "at": "2026-12-16T13:30:33+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ret2": {
+          "at": "2026-12-16T13:31:30+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "pmi": {
+          "at": "2026-12-16T14:45:45+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "bow": {
+          "at": "2026-12-16T14:22:57+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ai-sector",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "בינה מלאכותית · מניות ואשראי",
+        "en": "AI · stocks and credit"
+      },
+      "headline": {
+        "he": "פייפר סנדלר יזמה כיסוי באנתרופיק עם יעד של 170 דולר; OpenAI נתקלת בהתנגדות בנקים להרחבת אשראי",
+        "en": "Piper Sandler starts Anthropic at Overweight with a $170 target; OpenAI meets bank resistance on more credit"
+      },
+      "summary": {
+        "he": "פייפר סנדלר יזמה כיסוי באנתרופיק בהמלצת Overweight ויעד מחיר של 170 דולר, תוך ציון הזדמנויות נוספות למוניטיזציה של AI, לפי DeItaone ב-{{time:pip}}. בנפרד, OpenAI נתקלת בהתנגדות של חלק מהבנקים הגדולים להרחבת מסגרת האשראי החוזרת שלה, שעומדת על 5.2 מיליארד דולר, על רקע חשש המלווים מההוצאות הכבדות של חברות ה-AI, לפי רויטרס, שדווח ב-DeItaone ב-{{time:oa}}.",
+        "en": "Piper Sandler initiated coverage of Anthropic with an Overweight rating and a $170 price target, citing further AI monetization opportunities, per DeItaone at {{time:pip}}. Separately, OpenAI is facing pushback from some major banks as it seeks to expand its $5.2 billion revolving credit facility, with lenders concerned about AI companies' heavy spending, Reuters reported, carried by DeItaone at {{time:oa}}."
+      },
+      "source": {
+        "name": "Nasdaq · Anthropic listing",
+        "url": "https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq"
+      },
+      "secondarySources": [
+        {
+          "name": "@DeItaone · {{time:pip}}",
+          "url": "https://x.com/DeItaone/status/2133192512265130268"
+        },
+        {
+          "name": "@DeItaone · {{time:oa}}",
+          "url": "https://x.com/DeItaone/status/2133220636075884973"
+        },
+        {
+          "name": "The Fly · Piper Sandler rating",
+          "url": "https://www.tipranks.com/news/the-fly/anthropic-initiated-with-an-overweight-at-piper-sandler-thefly-news"
+        },
+        {
+          "name": "Reuters via StreetInsider · OpenAI credit",
+          "url": "https://www.streetinsider.com/Reuters/OpenAI+faces+resistance+from+banks+in+bid+for+additional+credit%2C+sources+say/27483268.html"
+        }
+      ],
+      "timeRefs": {
+        "pip": {
+          "at": "2026-12-16T13:28:22+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "oa": {
+          "at": "2026-12-16T15:20:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "russia-ukraine",
+      "section": "geopolitics",
+      "priority": 5,
+      "kicker": {
+        "he": "גאופוליטיקה · רוסיה־אוקראינה",
+        "en": "Geopolitics · Russia-Ukraine"
+      },
+      "headline": {
+        "he": "משלחות מארה״ב, רוסיה ואוקראינה החלו פגישה; דווח על חילופי שבויים נוספים של 700 חיילים",
+        "en": "US, Russian and Ukrainian delegations began a meeting; another 700-serviceman prisoner swap reported"
+      },
+      "summary": {
+        "he": "משלחות מארה״ב, רוסיה ואוקראינה החלו פגישה, לפי סוכנות טאס הרוסית, שדווח ב-FirstSquawk ב-{{time:meet}}. לפי טאס, ב-{{time:swap}}, מתוכנן חילופי שבויים נוסף של 700 חיילים בין רוסיה לאוקראינה עד סוף השנה. לפי גורם במו״מ, ב-{{time:rep}}, אוקראינה תשיב 502 איש משבי רוסי בשלב השני של עסקת החילופין הגדולה במלחמה. הדיווחים על הפגישה והחילופין מבוססים על סוכנות המדינה הרוסית ועל גורם במו״מ, ולא אושרו ממקור עצמאי.",
+        "en": "Delegations from the US, Russia and Ukraine have begun a meeting, Russia's state agency TASS reported, carried by FirstSquawk at {{time:meet}}. Per TASS at {{time:swap}}, another prisoner swap of 700 servicemen between Russia and Ukraine is planned before year-end. A negotiator said at {{time:rep}} that Ukraine will repatriate 502 people from Russian captivity in the second phase of the war's largest swap. The meeting and swap reports rely on Russian state media and a negotiator and have not been independently confirmed."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:meet}}",
+        "url": "https://x.com/FirstSquawk/status/2133160377425014933"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:swap}}",
+          "url": "https://x.com/FirstSquawk/status/2133171305054863785"
+        },
+        {
+          "name": "@FirstSquawk · {{time:rep}}",
+          "url": "https://x.com/FirstSquawk/status/2133180120076800493"
+        }
+      ],
+      "timeRefs": {
+        "meet": {
+          "at": "2026-12-16T11:20:40+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "swap": {
+          "at": "2026-12-16T12:04:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "rep": {
+          "at": "2026-12-16T12:39:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-shekel-cyera",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · שקל וחברות",
+        "en": "Israel · shekel and companies"
+      },
+      "headline": {
+        "he": "הדולר סביב 3.4 שקלים, והשקל נחלש ב-8.5% מאז אוקטובר; Cyera שווה 20 מיליארד דולר",
+        "en": "The dollar is around 3.4 shekels, with the shekel down 8.5% since October; Cyera is now worth $20 billion"
+      },
+      "summary": {
+        "he": "הדולר התחזק לסביבות 3.4 שקלים על רקע פערי הריבית והירידות בוול סטריט, לפי גלובס ב-{{time:ils}}; מאז אוקטובר נחלש השקל בכ-8.5% מול הדולר, ההיחלשות השלישית בגודלה מבין 45 מטבעות שנבדקו, לפי הבורסה לניירות ערך בתל אביב ב-{{time:tase}}. בנפרד, חברת הסייבר הישראלית Cyera הגיעה לשווי של 20 מיליארד דולר, פי 40 בתוך שלוש שנים, לפי כלכליסט ב-{{time:cy}}.",
+        "en": "The dollar strengthened to around 3.4 shekels on rate differentials and Wall Street declines, per Globes at {{time:ils}}; since October the shekel has weakened about 8.5% against the dollar, the third-largest depreciation among 45 currencies examined, per the Tel Aviv Stock Exchange at {{time:tase}}. Separately, Israeli cybersecurity company Cyera reached a $20 billion valuation, fortyfold in three years, per Calcalist at {{time:cy}}."
+      },
+      "source": {
+        "name": "@globesnews · {{time:ils}}",
+        "url": "https://x.com/globesnews/status/2133118445650608627"
+      },
+      "secondarySources": [
+        {
+          "name": "@TASE_IL · {{time:tase}}",
+          "url": "https://x.com/TASE_IL/status/2133173036132233317"
+        },
+        {
+          "name": "@calcalist · {{time:cy}}",
+          "url": "https://x.com/calcalist/status/2133167459419005303"
+        }
+      ],
+      "timeRefs": {
+        "ils": {
+          "at": "2026-12-16T08:34:03+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "tase": {
+          "at": "2026-12-16T12:10:58+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "cy": {
+          "at": "2026-12-16T11:48:49+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "quanta-asteroids",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "מעבר לכותרות · מדע",
+        "en": "Beyond the headlines · science"
+      },
+      "headline": {
+        "he": "אסטרואידים גדולים מסתובבים במהירות שהייתה אמורה לקרוע אותם, והמדענים מחפשים הסבר חדש",
+        "en": "Large asteroids are spinning fast enough that they should tear apart, forcing new explanations"
+      },
+      "summary": {
+        "he": "אסטרונומים זיהו לאחרונה עשרות אסטרואידים גדולים המסתובבים במהירות שלפי התיאוריה הייתה צריכה לקרוע אותם, והתצפיות משנות את ההבנה המדעית של הגופים האלה, לפי Quanta Magazine ב-{{time:q}}.",
+        "en": "Astronomers recently spotted dozens of large asteroids spinning at speeds that should tear them apart, and the observations are changing scientists' understanding of these bodies, per Quanta Magazine at {{time:q}}."
+      },
+      "source": {
+        "name": "@QuantaMagazine · {{time:q}}",
+        "url": "https://x.com/QuantaMagazine/status/2133216358393684460"
+      },
+      "secondarySources": [],
+      "timeRefs": {
+        "q": {
+          "at": "2026-12-16T15:03:07+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
