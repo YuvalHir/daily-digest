@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 49,
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "מניות הטכנולוגיה הובילו עליות חדות בנעילת וול סטריט",
+    "en": "Tech stocks led a sharp Wall Street rally"
+  },
+  "topSummary": {
+    "he": "מניות הטכנולוגיה הובילו עליות חדות בוול סטריט, ו-S&P 500 רשם את היום השני בטיבו השנה. אחרי הנעילה מיקרון דיווחה על תוצאות מעל התחזיות.",
+    "en": "Tech stocks led a sharp Wall Street rally, and the S&P 500 had its second-best day of the year. After the bell, Micron reported better-than-expected results."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "NVDA",
+    "MU",
+    "NKE"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · נעילה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "הנאסד״ק זינק ב-4.14%, ו-S&P 500 רשם את היום השני בטיבו השנה",
+        "en": "The Nasdaq jumped 4.14%, and the S&P 500 had its second-best day of the year"
+      },
+      "summary": {
+        "he": "מדד S&P 500 נסגר בעלייה של 3.19% ל-7,196.60 נקודות והדאו ג׳ונס עלה ב-2.21% ל-48,973.79, לפי נתוני הסגירה שפרסמה CNBC ב-{{time:sp}}. הנאסד״ק המשולב עלה ב-4.14% ל-24,420.18 נקודות, ונאסד״ק 100 עלה ב-4.39%. מדד התנודתיות VIX ירד ב-14.26% ל-20.38, לפי נתוני CNBC ב-{{time:vix}}. מניות הטכנולוגיה הובילו את העליות, ואנבידיה נסגרה ב-137.77 דולר, עלייה של 11.75%. לפי AP, זה היה היום השני בטיבו של S&P 500 ב-2026.",
+        "en": "The S&P 500 closed up 3.19% at 7,196.60 and the Dow rose 2.21% to 48,973.79, according to CNBC's closing figures posted at {{time:sp}}. The Nasdaq Composite gained 4.14% to 24,420.18 and the Nasdaq 100 rose 4.39%. The VIX fell 14.26% to 20.38 in CNBC's data at {{time:vix}}. Technology stocks led the rally, and Nvidia closed up 11.75% at $137.77. It was the S&P 500's second-best day of 2026, according to AP."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq Composite",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Nasdaq 100",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "CNBC · Nvidia regular close",
+          "url": "https://www.cnbc.com/quotes/NVDA"
+        },
+        {
+          "name": "Associated Press · closing report",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33"
+        },
+        {
+          "name": "Yahoo Finance · market wrap",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-17T21:20:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-17T21:20:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-17T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "micron-earnings",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "שבבים · דוחות מיקרון",
+        "en": "Chips · Micron earnings"
+      },
+      "headline": {
+        "he": "מיקרון עקפה את תחזיות הרבעון והציגה תחזית רווח מתואם של 43.50 דולר למניה",
+        "en": "Micron beat quarterly estimates and guided to $43.50 in adjusted earnings per share"
+      },
+      "summary": {
+        "he": "מיקרון דיווחה ברבעון הראשון של שנת הכספים 2027 על הכנסות של 63.613 מיליארד דולר ורווח מתואם של 39.93 דולר למניה, מעל תחזיות LSEG שצוטטו ב-CNBC, 62.12 מיליארד דולר ו-38.34 דולר למניה. תחזית החברה לרבעון השני היא הכנסות של 68 מיליארד דולר, בטווח של 1.5 מיליארד דולר לכל כיוון, ורווח מתואם (non-GAAP) של 43.50 דולר למניה. תחזית הרווח לפי GAAP היא 43.15 דולר למניה. טווח שתי תחזיות הרווח הוא דולר אחד לכל כיוון. מניית מיקרון נסגרה ב-859.81 דולר, עלייה של 7.24% לפני פרסום הדוח.",
+        "en": "Micron reported fiscal first-quarter revenue of $63.613 billion and adjusted earnings of $39.93 per share, above the LSEG estimates cited by CNBC of $62.12 billion and $38.34 per share. For fiscal Q2, Micron forecasts $68 billion in revenue, plus or minus $1.5 billion, and adjusted (non-GAAP) earnings of $43.50 per share. Its GAAP earnings forecast is $43.15 per share. Both EPS figures are midpoints with a range of $1 on either side. Micron closed up 7.24% at $859.81 before the report."
+      },
+      "source": {
+        "name": "Micron · fiscal Q1 results and guidance",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · LSEG consensus",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "name": "CNBC · Micron regular close",
+          "url": "https://www.cnbc.com/quotes/MU"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "nike-earnings",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "חברות · דוחות נייקי",
+        "en": "Companies · Nike earnings"
+      },
+      "headline": {
+        "he": "הכנסות נייקי ירדו ב-11% והרווח הנקי ירד ב-31%",
+        "en": "Nike's revenue fell 11% and its net income fell 31%"
+      },
+      "summary": {
+        "he": "נייקי דיווחה אחרי הנעילה על הכנסות של 11.023 מיליארד דולר ברבעון השני של שנת הכספים 2027, לעומת צפי של 11.10 מיליארד דולר לפי CNBC. הרווח הנקי ירד ל-543 מיליון דולר והרווח המדולל עמד על 0.37 דולר למניה. במסחר הרגיל, לפני הדוחות, המניה נסגרה בעלייה של 1.25% ל-34.01 דולר.",
+        "en": "Nike reported fiscal second-quarter revenue of $11.023 billion after the bell, against $11.10 billion expected according to CNBC. Net income fell to $543 million and diluted earnings were $0.37 per share. In regular trading before the results, the stock closed up 1.25% at $34.01."
+      },
+      "source": {
+        "name": "Nike · fiscal Q2 results",
+        "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · revenue consensus",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+        },
+        {
+          "name": "CNBC · Nike regular close",
+          "url": "https://www.cnbc.com/quotes/NKE"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "oil-settlements",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "אנרגיה · סגירת חוזים",
+        "en": "Energy · futures settlements"
+      },
+      "headline": {
+        "he": "חוזי הנפט עלו בכ-4%: WTI נסגר ב-81.51 דולר וברנט ב-89.66 דולר",
+        "en": "Oil futures gained about 4%, with WTI settling at $81.51 and Brent at $89.66"
+      },
+      "summary": {
+        "he": "חוזי WTI נסגרו ב-81.51 דולר לחבית, עלייה של 4.05%, וחוזי ברנט נסגרו ב-89.66 דולר לחבית, עלייה של 4.04%, לפי דיווחי הסליקה של FirstSquawk ב-{{time:wti}} וב-{{time:brent}}. CNBC דיווחה על אותם מחירי סגירה.",
+        "en": "WTI futures settled at $81.51 a barrel, up 4.05%, and Brent settled at $89.66, up 4.04%, according to FirstSquawk's settlement reports at {{time:wti}} and {{time:brent}}. CNBC reported the same settlement prices."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2133646687143129343"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2133650012110454850"
+        },
+        {
+          "name": "CNBC · oil settlements",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-17T19:33:06+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-17T19:46:18+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "central-banks",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "מאקרו · החלטות ריבית",
+        "en": "Macro · rate decisions"
+      },
+      "headline": {
+        "he": "הבנק המרכזי האירופי העלה את הריבית ברבע נקודת אחוז, ובנק אנגליה השאיר אותה על 4%",
+        "en": "The ECB opted to raise rates by a quarter point, while the Bank of England held at 4%"
+      },
+      "summary": {
+        "he": "הבנק המרכזי האירופי החליט להעלות את ריבית הפיקדונות ל-2.75%, החל מ-23 בדצמבר. בנק אנגליה השאיר את הריבית על 4% בהצבעה של חמישה מול ארבעה. ארבעת המתנגדים העדיפו להעלות את הריבית.",
+        "en": "The ECB decided to raise its deposit rate to 2.75%, effective December 23. The Bank of England voted 5-4 to hold its rate at 4%, with all four dissenters favoring an increase."
+      },
+      "source": {
+        "name": "ECB · monetary policy decision",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      "secondarySources": [
+        {
+          "name": "Bank of England · policy minutes",
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "ai-math-breakthrough",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "מעבר לכותרות · מתמטיקה",
+        "en": "Beyond the headlines · mathematics"
+      },
+      "headline": {
+        "he": "Science בחר בהתקדמות של בינה מלאכותית במתמטיקה לפריצת הדרך של 2026",
+        "en": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year"
+      },
+      "summary": {
+        "he": "כתב העת Science בחר בהשפעת הבינה המלאכותית על המחקר במתמטיקה לפריצת הדרך של 2026. בדוגמה נפרדת שסיקר Quanta Magazine, שתי קבוצות נעזרו במודלים של בינה מלאכותית כדי לבנות באופן מתמטי את שדה יאנג-מילס. אף אחת מהבניות לא פתרה את בעיית המילניום במלואה: פער המסה עדיין לא הוכח.",
+        "en": "Science named AI's impact on mathematical research its 2026 Breakthrough of the Year. In a separate example covered by Quanta Magazine, two groups used AI models to construct the Yang-Mills field mathematically. Neither construction solves the full Millennium Prize Problem: the mass gap remains unproved."
+      },
+      "source": {
+        "name": "Science · Breakthrough of the Year",
+        "url": "https://science.org/content/article/breakthrough-2026"
+      },
+      "secondarySources": [
+        {
+          "name": "Quanta Magazine · Yang-Mills",
+          "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+        }
+      ],
+      "timeRefs": {}
+    }
+  ]
+}
