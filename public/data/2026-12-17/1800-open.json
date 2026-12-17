@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 48,
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "וול סטריט עלתה בתחילת המסחר, בהובלת הנאסד״ק",
+    "en": "The Nasdaq led an early rally on Wall Street"
+  },
+  "topSummary": {
+    "he": "הנאסד״ק הוביל עליות חדות בתחילת המסחר בוול סטריט. הבנק המרכזי האירופי העלה את הריבית, ובנק אנגליה השאיר אותה ללא שינוי.",
+    "en": "The Nasdaq led a sharp early rally on Wall Street. The ECB raised rates, while the Bank of England held its rate steady."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "MU",
+    "NVDA",
+    "AVGO",
+    "PANW"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-open",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early trading"
+      },
+      "headline": {
+        "he": "וול סטריט עלתה בתחילת המסחר, והנאסד״ק טיפס בכ-3%",
+        "en": "Wall Street rallied in early trading, with the Nasdaq up about 3%"
+      },
+      "summary": {
+        "he": "כ-45 דקות אחרי הפתיחה, מדד S&P 500 עלה ב-2.29% ל-7,133.88 נקודות, הדאו ג׳ונס ב-1.30% ונאסד״ק 100 ב-3.12%, לפי נתוני CNBC ב-{{time:sp}}. הנאסד״ק המשולב עלה ב-2.99% ל-24,150.39 נקודות ומדד התנודתיות VIX ירד ב-10.69% ל-21.23 ב-{{time:nas}}. אנבידיה עלתה ב-8.34% באותה שעה. אלה נתונים מתחילת המסחר, לא שערי פתיחה או נעילה.",
+        "en": "About 45 minutes into the session, the S&P 500 was up 2.29% at 7,133.88, the Dow was up 1.30% and the Nasdaq 100 was up 3.12%, per CNBC at {{time:sp}}. The Nasdaq Composite was up 2.99% at 24,150.39 and the VIX was down 10.69% at 21.23 at {{time:nas}}. Nvidia was up 8.34% at the same time. These are early-session snapshots, not opening or closing prices."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "CNBC · Nvidia · {{time:nvda}}",
+          "url": "https://www.cnbc.com/quotes/NVDA"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-17T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-17T15:16:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-17T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-17T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-17T15:16:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvda": {
+          "at": "2026-12-17T15:16:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "central-banks",
+      "section": "markets",
+      "priority": 2,
+      "kicker": {
+        "he": "מאקרו · ריבית",
+        "en": "Macro · rates"
+      },
+      "headline": {
+        "he": "הבנק המרכזי האירופי העלה את ריבית הפיקדונות ל-2.75%, ובנק אנגליה השאיר את הריבית על 4%",
+        "en": "The ECB raised its deposit rate to 2.75%, while the Bank of England held at 4%"
+      },
+      "summary": {
+        "he": "הבנק המרכזי האירופי החליט להעלות את שלוש הריביות שלו ב-0.25 נקודת אחוז, ובהן ריבית הפיקדונות שתעלה ל-2.75% ב-23 בדצמבר. בנק אנגליה השאיר את הריבית על 4% בהצבעה של 5 מול 4, כשארבעת המתנגדים העדיפו העלאה.",
+        "en": "The ECB raised its three key rates by a quarter point, with the deposit rate rising to 2.75% effective December 23. The Bank of England held its rate at 4% in a 5-4 vote, with all four dissenters favoring a hike."
+      },
+      "source": {
+        "name": "ECB · monetary policy decision",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      "secondarySources": [
+        {
+          "name": "Bank of England · decision and minutes",
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "micron-packaging",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "שבבים · ייצור בארה״ב",
+        "en": "Chips · US manufacturing"
+      },
+      "headline": {
+        "he": "מיקרון מתכננת להשקיע 25 מיליארד דולר במתקן אריזה מתקדם לשבבי זיכרון בניו יורק",
+        "en": "Micron plans a $25 billion advanced memory packaging site in New York"
+      },
+      "summary": {
+        "he": "מיקרון הודיעה על תוכנית להשקיע 25 מיליארד דולר במתקן במארסי שבמדינת ניו יורק, שישמש לאריזה מתקדמת של שבבי זיכרון ברוחב פס גבוה החל מ-2031. עד אז היא מתכננת להקים קו ניסוי במתקן של וולפספיד החל מ-2028. שיתוף הפעולה בין החברות הוא בהיקף של 600 מיליון דולר, שכולל השקעה במניות בסך 200 מיליון דולר. מניית מיקרון עלתה ב-3.62% ל-830.83 דולר ב-{{time:mu}}, לפני הדוחות הצפויים אחרי הנעילה.",
+        "en": "Micron announced plans to invest $25 billion in a site in Marcy, New York, to support advanced packaging for high-bandwidth memory starting in 2031. It plans a pilot line at Wolfspeed's site starting in 2028 as a bridge. The $600 million collaboration includes a $200 million equity investment. Micron was up 3.62% at $830.83 at {{time:mu}}, ahead of earnings due after the close."
+      },
+      "source": {
+        "name": "Micron · Marcy announcement",
+        "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-invest-25-billion-marcy-new-york-its-first-us-advanced"
+      },
+      "secondarySources": [
+        {
+          "name": "Wolfspeed · collaboration announcement",
+          "url": "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx"
+        },
+        {
+          "name": "CNBC · Micron · {{time:mu}}",
+          "url": "https://www.cnbc.com/quotes/MU"
+        },
+        {
+          "name": "CNBC · earnings schedule",
+          "url": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+        }
+      ],
+      "timeRefs": {
+        "mu": {
+          "at": "2026-12-17T15:16:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "spacex-broadcom-disputed",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "שבבים · דיווח במחלוקת",
+        "en": "Chips · disputed report"
+      },
+      "headline": {
+        "he": "אילון מאסק הכחיש את דיווח רויטרס על פיתוח שבב AI של ספייס־אקס עם ברודקום",
+        "en": "Elon Musk denied Reuters' report that SpaceX is developing an AI chip with Broadcom"
+      },
+      "summary": {
+        "he": "רויטרס דיווחה ביום רביעי שספייס־אקס מפתחת שבב AI משלה עם ברודקום, על סמך שני אנשים שתודרכו על התוכנית. מנכ״ל ספייס־אקס אילון מאסק הגיב ב-X שהדיווח אינו נכון, בלי לפרט, לפי Yahoo Finance. לא ברור אילו פרטים הוא דוחה, ופיתוח משותף לא אושר.",
+        "en": "Reuters reported Wednesday, citing two people briefed on the plans, that SpaceX was developing an in-house AI chip with Broadcom. SpaceX CEO Elon Musk said on X that the report was not true, without elaborating, according to Yahoo Finance. It is unclear which details he disputes, and the joint development has not been confirmed."
+      },
+      "source": {
+        "name": "Reuters · original report (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932"
+      },
+      "secondarySources": [
+        {
+          "name": "Yahoo Finance · Musk response",
+          "url": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "us-claims-housing",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "מאקרו · ארה״ב",
+        "en": "Macro · US data"
+      },
+      "headline": {
+        "he": "פחות אמריקאים הגישו בקשות חדשות לדמי אבטלה מהצפוי, והתחלות הבנייה ירדו",
+        "en": "US jobless claims came in below forecasts, while housing starts fell"
+      },
+      "summary": {
+        "he": "מספר הבקשות הראשונות לדמי אבטלה בארה״ב עמד על 181 אלף, לעומת תחזית של 195 אלף, ומספר הבקשות המתמשכות עלה ל-1.683 מיליון, לפי LiveSquawk ב-{{time:claims}}. התחלות הבנייה ירדו ב-7.1% לקצב שנתי של 1.191 מיליון יחידות, לפי הדיווח ב-{{time:housing}}.",
+        "en": "US initial jobless claims came in at 181,000 versus 195,000 expected, while continuing claims rose to 1.683 million, per LiveSquawk at {{time:claims}}. Housing starts fell 7.1% to a 1.191 million annualized rate, per the report at {{time:housing}}."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:claims}}",
+        "url": "https://x.com/LiveSquawk/status/2133556415562387738"
+      },
+      "secondarySources": [
+        {
+          "name": "@LiveSquawk · {{time:housing}}",
+          "url": "https://x.com/LiveSquawk/status/2133556378526441801"
+        },
+        {
+          "name": "Yahoo Finance · market coverage",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        }
+      ],
+      "timeRefs": {
+        "claims": {
+          "at": "2026-12-17T13:34:23+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "housing": {
+          "at": "2026-12-17T13:34:14+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "clutch-acquisition",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · סייבר",
+        "en": "Israel · cybersecurity"
+      },
+      "headline": {
+        "he": "פאלו אלטו נטוורקס הודיעה על כוונתה לרכוש את קלאץ׳ סקיוריטי הישראלית",
+        "en": "Palo Alto Networks announced plans to acquire Israel's Clutch Security"
+      },
+      "summary": {
+        "he": "פאלו אלטו נטוורקס הודיעה שתרכוש את קלאץ׳ סקיוריטי, שמפתחת כלים לזיהוי ולאבטחת זהויות שמשמשות סוכני AI. העסקה עדיין כפופה לתנאי סגירה. החברות לא פרסמו את תנאי העסקה; לפי CTech, כלכליסט דיווח בנובמבר על מגעים לפי מחיר של כ-500 מיליון דולר.",
+        "en": "Palo Alto Networks announced plans to acquire Clutch Security, which makes tools for discovering and securing identities used by AI agents. The deal is still subject to closing conditions. The companies did not disclose terms; CTech said Calcalist reported in November that the talks were for about $500 million."
+      },
+      "source": {
+        "name": "Palo Alto Networks · acquisition announcement",
+        "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
+      },
+      "secondarySources": [
+        {
+          "name": "CTech · prior reported price",
+          "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "oil-coal",
+      "section": "markets",
+      "priority": 7,
+      "kicker": {
+        "he": "אנרגיה · נפט ופחם",
+        "en": "Energy · oil and coal"
+      },
+      "headline": {
+        "he": "חוזי WTI עלו ביותר מ-3%, וסוכנות האנרגיה צופה שיא בביקוש לפחם השנה",
+        "en": "WTI futures rose more than 3%, and the IEA expects record coal demand this year"
+      },
+      "summary": {
+        "he": "חוזי WTI עלו ב-3.36% ל-80.97 דולר לחבית ב-{{time:wti}}, לפי נתוני CNBC מתחילת המסחר. בנפרד, סוכנות האנרגיה הבינלאומית מעריכה שהביקוש העולמי לפחם יגיע לשיא של 8.9 מיליארד טונות ב-2026. זו הערכה, לא נתון סופי.",
+        "en": "WTI futures were up 3.36% at $80.97 per barrel at {{time:wti}} in CNBC's intraday data. Separately, the International Energy Agency estimates global coal demand will reach a record 8.9 billion tonnes in 2026. That is an estimate, not a final figure."
+      },
+      "source": {
+        "name": "CNBC · WTI futures · {{time:wti}}",
+        "url": "https://www.cnbc.com/quotes/@CL.1"
+      },
+      "secondarySources": [
+        {
+          "name": "IEA · Coal 2026 outlook",
+          "url": "https://www.iea.org/reports/coal-2026/executive-summary"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-17T15:06:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    }
+  ]
+}
