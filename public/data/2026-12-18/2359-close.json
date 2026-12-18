@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 51,
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "וול סטריט סיימה שבוע חיובי עם יום שלישי ברציפות של עליות",
+    "en": "Wall Street finished a positive week with a third straight day of gains"
+  },
+  "topSummary": {
+    "he": "וול סטריט עלתה יום שלישי ברציפות, והנאסד״ק הוביל בסיכום השבוע. אנתרופיק זינקה לקראת הצטרפותה לנאסד״ק 100 ביום שני, בעוד מיקרון ירדה אחרי הדוחות.",
+    "en": "Wall Street rose for a third straight session, with the Nasdaq leading weekly gains. Anthropic jumped ahead of its Monday entry into the Nasdaq 100, while Micron fell after earnings."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "ANT",
+    "MU",
+    "PANW",
+    "DRI",
+    "GOOGL"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · נעילה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "וול סטריט עלתה יום שלישי ברציפות, והנאסד״ק סיים את השבוע בעלייה של 5.51%",
+        "en": "Wall Street rose for a third straight day, and the Nasdaq ended the week up 5.51%"
+      },
+      "summary": {
+        "he": "מדד S&P 500 נסגר ב-7,301.33 נקודות, עלייה של 1.46%, והדאו ג׳ונס עלה ב-1.23% ל-49,574.63, לפי נתוני הסגירה שהציגה CNBC ב-{{time:sp}}. הנאסד״ק המשולב עלה ב-1.92% ל-24,888.18 ונאסד״ק 100 עלה ב-1.53% ל-27,826.76. מדד התנודתיות VIX ירד ב-14.67% ל-17.39, לפי CNBC ב-{{time:vix}}. לפי רויטרס, בסיכום השבוע עלה הנאסד״ק המשולב ב-5.51%, S&P 500 ב-3.33% והדאו ב-1.19%.",
+        "en": "The S&P 500 closed up 1.46% at 7,301.33 and the Dow gained 1.23% to 49,574.63, according to CNBC's closing data displayed at {{time:sp}}. The Nasdaq Composite rose 1.92% to 24,888.18 and the Nasdaq 100 rose 1.53% to 27,826.76. The VIX fell 14.67% to 17.39 in CNBC's data at {{time:vix}}. For the week, the Nasdaq Composite gained 5.51%, the S&P 500 gained 3.33% and the Dow rose 1.19%, according to Reuters."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq Composite",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Nasdaq 100",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "Reuters · daily and weekly returns",
+          "url": "https://www.streetinsider.com/Reuters/Stocks+close+higher+for+third+day+but+Micron+weighs+on+chip+rally/27495926.html"
+        },
+        {
+          "name": "CNBC · market wrap",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-18T21:40:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-18T21:40:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-18T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "tech-stock-close",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "מניות · טכנולוגיה",
+        "en": "Stocks · technology"
+      },
+      "headline": {
+        "he": "אנתרופיק זינקה לקראת הצטרפותה לנאסד״ק 100, ומיקרון ירדה גם אחרי דוח מעל הצפי",
+        "en": "Anthropic jumped ahead of its Nasdaq 100 entry, while Micron fell despite an earnings beat"
+      },
+      "summary": {
+        "he": "אנתרופיק נסגרה בעלייה של 12.78% ל-155.07 דולר. נאסד״ק הודיעה ב-3 בדצמבר שהחברה תצטרף לנאסד״ק 100 לפני פתיחת המסחר ביום שני, 21 בדצמבר. מיקרון נסגרה בירידה של 6.22% ל-806.37 דולר, אחרי שהכנסותיה והרווח המתואם עברו את הצפי אך תחזית ההכנסות לרבעון הבא הייתה גבוהה רק במעט מהקונצנזוס, לפי CNBC. פאלו אלטו נטוורקס עלתה ב-4.61% ל-487.45 דולר.",
+        "en": "Anthropic closed up 12.78% at $155.07. Nasdaq announced on December 3 that the company would join the Nasdaq 100 before trading opens on Monday, December 21. Micron closed down 6.22% at $806.37 after beating revenue and adjusted earnings estimates, but its next-quarter revenue forecast was only slightly above consensus, according to CNBC. Palo Alto Networks closed up 4.61% at $487.45."
+      },
+      "source": {
+        "name": "CNBC · Anthropic regular close",
+        "url": "https://www.cnbc.com/quotes/ANT"
+      },
+      "secondarySources": [
+        {
+          "name": "Nasdaq · index inclusion announcement",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "name": "CNBC · Micron regular close",
+          "url": "https://www.cnbc.com/quotes/MU"
+        },
+        {
+          "name": "CNBC · Palo Alto Networks regular close",
+          "url": "https://www.cnbc.com/quotes/PANW"
+        },
+        {
+          "name": "CNBC · market wrap",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "darden-uber",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "חברות · מסעדות",
+        "en": "Companies · restaurants"
+      },
+      "headline": {
+        "he": "דארדן עלתה בכ-6% אחרי שמכירות אוליב גארדן עברו את הצפי והוכרז שיתוף פעולה עם Uber Eats",
+        "en": "Darden gained about 6% after Olive Garden sales beat estimates and an Uber Eats deal was announced"
+      },
+      "summary": {
+        "he": "דארדן נסגרה בעלייה של 5.99% ל-245.37 דולר. מכירות אוליב גארדן במסעדות קיימות צמחו ב-3.7% ברבעון, לעומת צפי של 2.7% לפי CNBC. דארדן הכריזה גם על שיתוף פעולה בתחום המשלוחים עם Uber Eats, שיתחיל באוליב גארדן, לפי wallstengine ב-{{time:uber}}.",
+        "en": "Darden closed up 5.99% at $245.37. Olive Garden same-store sales rose 3.7% in the quarter, compared with 2.7% expected, according to CNBC. Darden also announced a delivery partnership with Uber Eats that will start with Olive Garden, wallstengine reported at {{time:uber}}."
+      },
+      "source": {
+        "name": "CNBC · Darden regular close",
+        "url": "https://www.cnbc.com/quotes/DRI"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Darden earnings and delivery news",
+          "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "name": "Darden · fiscal Q2 results",
+          "url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-reports-fiscal-2027-second-quarter-results"
+        },
+        {
+          "name": "@wallstengine · {{time:uber}}",
+          "url": "https://x.com/wallstengine/status/2133896821927977318"
+        }
+      ],
+      "timeRefs": {
+        "uber": {
+          "at": "2026-12-18T12:07:02+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "section": "tech",
+      "priority": 4,
+      "kicker": {
+        "he": "טכנולוגיה · מודלי AI",
+        "en": "Technology · AI models"
+      },
+      "headline": {
+        "he": "גוגל השיקה את Gemini Helium, מודל שנועד למשימות רבות ולכתיבת קוד",
+        "en": "Google launched Gemini Helium, a model for high-volume work and coding"
+      },
+      "summary": {
+        "he": "גוגל השיקה את Gemini Helium, מודל שלדבריה נועד לבצע במהירות משימות רבות, ובהן כתיבת קוד ותהליכי עבודה מרובי שלבים. לפי החברה, ההפצה החלה בין היתר ב-Gemini API, ב-Google AI Studio ובאפליקציית Gemini.",
+        "en": "Google launched Gemini Helium, a model it says is designed to handle high-volume tasks quickly, including coding and multi-step workflows. Google said it began rolling the model out in the Gemini API, Google AI Studio and the Gemini app, among other products."
+      },
+      "source": {
+        "name": "Google · Gemini Helium announcement",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    },
+    {
+      "id": "oil-settlements",
+      "section": "markets",
+      "priority": 5,
+      "kicker": {
+        "he": "אנרגיה · סגירת חוזים",
+        "en": "Energy · futures settlements"
+      },
+      "headline": {
+        "he": "חוזי הנפט נסגרו במגמה מעורבת: WTI ירד וברנט עלה",
+        "en": "Oil futures settled mixed, with WTI down and Brent up"
+      },
+      "summary": {
+        "he": "חוזה WTI לינואר ירד ב-0.32% ונסגר ב-81.25 דולר לחבית, וחוזה ברנט לפברואר עלה ב-0.40% ונסגר ב-90.02 דולר, לפי דיווחי הסליקה של FirstSquawk ב-{{time:wti}} וב-{{time:brent}}.",
+        "en": "January WTI fell 0.32% to settle at $81.25 a barrel, while February Brent rose 0.40% to settle at $90.02, according to FirstSquawk's settlement reports at {{time:wti}} and {{time:brent}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2134011568954499129"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2134012200587239491"
+        },
+        {
+          "name": "The Star · contract settlement cross-check",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-18T19:43:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-18T19:45:31+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-compensation-fund",
+      "section": "israel",
+      "priority": 6,
+      "kicker": {
+        "he": "ישראל · מדיניות תקציבית",
+        "en": "Israel · fiscal policy"
+      },
+      "headline": {
+        "he": "משרד האוצר פרסם תזכיר להגדלת ההקצאה לקרן הפיצויים",
+        "en": "Israel's Finance Ministry published a draft to increase funding for the compensation fund"
+      },
+      "summary": {
+        "he": "לפי כלכליסט, תזכיר החוק של משרד האוצר מציע להעלות בדיעבד את שיעור תקבולי מס הרכישה ומס הרכוש שיוקצה לקרן הפיצויים ב-2026 מ-25% ל-100%. העיתון מעריך שכ-8 מיליארד שקל יופנו לקרן אם ההצעה תאושר. פרסום התזכיר אינו אישור של ההעברה.",
+        "en": "Calcalist reported that the Finance Ministry's draft bill would retroactively raise the share of 2026 purchase and property tax receipts allocated to the compensation fund from 25% to 100%. The outlet estimates about NIS 8 billion would be redirected if the proposal is enacted. Publication of the draft does not authorize the transfer."
+      },
+      "source": {
+        "name": "Calcalist · reporting on the draft legislation",
+        "url": "https://www.calcalist.co.il/local_news/article/hj9rahgwql"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    },
+    {
+      "id": "us-life-expectancy",
+      "section": "tech",
+      "priority": 7,
+      "kicker": {
+        "he": "מעבר לכותרות · בריאות",
+        "en": "Beyond the headlines · health"
+      },
+      "headline": {
+        "he": "תוחלת החיים בלידה בארה״ב הגיעה לשיא של 79.3 שנים ב-2025",
+        "en": "US life expectancy at birth reached a record 79.3 years in 2025"
+      },
+      "summary": {
+        "he": "לפי נתוני התמותה הסופיים שפרסם המרכז הלאומי לסטטיסטיקה של בריאות ב-CDC ב-17 בדצמבר, תוחלת החיים בלידה בארה״ב עלתה מ-79.0 שנים ב-2024 לשיא של 79.3 שנים ב-2025.",
+        "en": "US life expectancy at birth rose from 79.0 years in 2024 to a record 79.3 years in 2025, according to final mortality data released by the CDC's National Center for Health Statistics on December 17."
+      },
+      "source": {
+        "name": "CDC/NCHS · final mortality data",
+        "url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    }
+  ]
+}
