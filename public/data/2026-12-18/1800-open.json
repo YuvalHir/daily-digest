@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 50,
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "הדאו ו-S&P 500 עלו בתחילת המסחר; נאסד״ק 100 נחלש",
+    "en": "The Dow and S&P 500 rose early, while the Nasdaq 100 slipped"
+  },
+  "topSummary": {
+    "he": "הדאו ו-S&P 500 עלו בתחילת המסחר, אבל נאסד״ק 100 נחלש ומיקרון ירדה בחדות. הבנק המרכזי של יפן העלה את הריבית לרמה הגבוהה מאז 1995.",
+    "en": "The Dow and S&P 500 rose in early trading, but the Nasdaq 100 slipped and Micron fell sharply. The Bank of Japan raised rates to the highest level since 1995."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "MU",
+    "NKE"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-early",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early trading"
+      },
+      "headline": {
+        "he": "הדאו ו-S&P 500 עלו בתחילת המסחר, בעוד נאסד״ק 100 ירד מעט",
+        "en": "The Dow and S&P 500 rose in early trading, while the Nasdaq 100 slipped"
+      },
+      "summary": {
+        "he": "כ-45 דקות אחרי תחילת המסחר, מדד S&P 500 עלה ב-0.38% ל-7,223.78 נקודות ונאסד״ק 100 ירד ב-0.15%, לפי CNBC ב-{{time:sp}}. הדאו ג׳ונס עלה ב-0.78% ל-49,357.82, הנאסד״ק המשולב עלה ב-0.28% ל-24,489.22 ומדד התנודתיות VIX ירד ב-6.23% ל-19.11, לפי CNBC ב-{{time:dow}}. אלה נתוני מסחר תוך-יומיים, לא שערי פתיחה או נעילה. לפי CNBC, באותו יום פוקעים במקביל כמה סוגים של אופציות וחוזים עתידיים, מה שעשוי להגביר את התנודתיות.",
+        "en": "About 45 minutes into the session, the S&P 500 was up 0.38% at 7,223.78 and the Nasdaq 100 was down 0.15%, according to CNBC at {{time:sp}}. The Dow was up 0.78% at 49,357.82, the Nasdaq Composite rose 0.28% to 24,489.22 and the VIX fell 6.23% to 19.11, according to CNBC at {{time:dow}}. These are intraday snapshots, not opening or closing prices. CNBC noted that several types of options and futures expire the same day, which could add to volatility."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "CNBC · Friday market coverage",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-18T15:14:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-18T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-18T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-18T15:14:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-18T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "micron-nike",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "מניות · אחרי הדוחות",
+        "en": "Stocks · after earnings"
+      },
+      "headline": {
+        "he": "מיקרון ירדה בכ-10% למרות תחזית מעל הצפי, ונייקי ירדה אחרי שהחמיצה את תחזית ההכנסות",
+        "en": "Micron fell about 10% despite above-consensus guidance, and Nike slipped after missing revenue estimates"
+      },
+      "summary": {
+        "he": "מיקרון ירדה ב-9.98% ל-774.01 דולר ונייקי ירדה ב-5.03% ל-32.30 דולר ב-{{time:mu}}, לפי נתוני CNBC מתחילת המסחר. נקודת האמצע בתחזית מיקרון לרבעון השני היא הכנסות של 68 מיליארד דולר ורווח מתואם של 43.50 דולר למניה, לעומת צפי של 67.64 מיליארד ו-42.33 דולר, לפי אומדני LSEG שציטטה CNBC. נייקי דיווחה על הכנסות של 11.02 מיליארד דולר, מתחת לתחזית של 11.10 מיליארד. נתוני המניות אינם שערי סגירה.",
+        "en": "Micron was down 9.98% at $774.01 and Nike was down 5.03% at $32.30 at {{time:mu}} in CNBC's early-session data. Micron's fiscal Q2 guidance midpoints were $68 billion in revenue and $43.50 in adjusted earnings per share, against LSEG estimates of $67.64 billion and $42.33, respectively, as cited by CNBC. Nike reported $11.02 billion in revenue, below the $11.10 billion estimate. The share prices are intraday, not closes."
+      },
+      "source": {
+        "name": "CNBC · Micron · {{time:mu}}",
+        "url": "https://www.cnbc.com/quotes/MU"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Nike · {{time:nke}}",
+          "url": "https://www.cnbc.com/quotes/NKE"
+        },
+        {
+          "name": "CNBC · movers and consensus",
+          "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "name": "Micron · fiscal Q1 release",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "name": "Nike · fiscal Q2 release",
+          "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+        }
+      ],
+      "timeRefs": {
+        "mu": {
+          "at": "2026-12-18T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nke": {
+          "at": "2026-12-18T15:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "boj-rate",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "מאקרו · יפן",
+        "en": "Macro · Japan"
+      },
+      "headline": {
+        "he": "הבנק המרכזי של יפן העלה את הריבית ל-1.5%, הרמה הגבוהה מאז 1995",
+        "en": "The Bank of Japan raised rates to 1.5%, the highest since 1995"
+      },
+      "summary": {
+        "he": "הבנק המרכזי של יפן העלה את ריבית היעד ברבע נקודת אחוז לכ-1.5%. לפי רויטרס, זו הריבית הגבוהה ביפן מאז 1995.",
+        "en": "The Bank of Japan raised its policy rate by a quarter point to around 1.5%, the highest since 1995, Reuters reported."
+      },
+      "source": {
+        "name": "Reuters · Bank of Japan decision (via Yahoo Finance)",
+        "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    },
+    {
+      "id": "michigan-sentiment",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "מאקרו · ארה״ב",
+        "en": "Macro · US data"
+      },
+      "headline": {
+        "he": "מדד אמון הצרכנים של אוניברסיטת מישיגן עלה בדצמבר ל-56.4",
+        "en": "The University of Michigan consumer sentiment index rose to 56.4 in December"
+      },
+      "summary": {
+        "he": "הקריאה הסופית של מדד אמון הצרכנים של אוניברסיטת מישיגן לדצמבר עמדה על 56.4 לפי LiveSquawk ב-{{time:sent}}, לעומת 55.7 בקריאה המוקדמת ו-51.5 בקריאה הסופית של נובמבר, לפי הפרסום המוקדם של האוניברסיטה.",
+        "en": "The University of Michigan's final December consumer sentiment reading was 56.4, LiveSquawk reported at {{time:sent}}, up from December's preliminary 55.7 and November's final 51.5, as published in the university's preliminary release."
+      },
+      "source": {
+        "name": "@LiveSquawk · {{time:sent}}",
+        "url": "https://x.com/LiveSquawk/status/2133941010799439958"
+      },
+      "secondarySources": [
+        {
+          "name": "University of Michigan · December preliminary release",
+          "url": "https://www.sca.isr.umich.edu/?j=165916&jb=309&l=18_HTML&mid=100023879&sfmc_sub=26208797"
+        }
+      ],
+      "timeRefs": {
+        "sent": {
+          "at": "2026-12-18T15:02:38+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-compensation-fund",
+      "section": "israel",
+      "priority": 5,
+      "kicker": {
+        "he": "ישראל · מדיניות תקציבית",
+        "en": "Israel · fiscal policy"
+      },
+      "headline": {
+        "he": "משרד האוצר פרסם תזכיר להגדלת ההקצאה לקרן הפיצויים",
+        "en": "Israel's Finance Ministry published a draft to increase funding for the compensation fund"
+      },
+      "summary": {
+        "he": "משרד האוצר פרסם תזכיר חוק שמציע להגדיל בדיעבד את חלקם של תקבולי מס הרכישה ומס הרכוש שיוקצה לקרן הפיצויים ב-2026, מ-25% ל-100%. לפי הערכת כלכליסט, אם ההצעה תאושר, כ-8 מיליארד שקל יופנו לקרן שמשלמת פיצויים על נזקי מלחמה. התזכיר אינו חוק, ופרסומו אינו מעיד שהכסף הועבר.",
+        "en": "Israel's Finance Ministry published draft legislation that would retroactively raise the share of 2026 purchase and property tax receipts allocated to the compensation fund from 25% to 100%. Calcalist estimates the proposal, if enacted, would redirect about NIS 8 billion to the fund, which pays compensation for war damage. The draft is not law, and its publication does not establish that the money has been transferred."
+      },
+      "source": {
+        "name": "Calcalist · reporting on the draft legislation",
+        "url": "https://www.calcalist.co.il/local_news/article/hj9rahgwql"
+      },
+      "secondarySources": [
+        {
+          "name": "@globesnews · {{time:fund}}",
+          "url": "https://x.com/globesnews/status/2133938046848442487"
+        }
+      ],
+      "timeRefs": {
+        "fund": {
+          "at": "2026-12-18T14:50:51+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "clinical-ai-privacy",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "מעבר לכותרות · רפואה ופרטיות",
+        "en": "Beyond the headlines · health and privacy"
+      },
+      "headline": {
+        "he": "מאמר ב-Science מזהיר מפני סיכוני פרטיות במודלים של בינה מלאכותית ברפואה",
+        "en": "A Science perspective warns of privacy risks in clinical AI models"
+      },
+      "summary": {
+        "he": "במאמר עמדה ב-Science, חוקרים מציעים דרך להעריך את הסיכון שמודלים רפואיים יחשפו מידע על מטופלים, גם כשהוסרו מזהים אישיים מנתוני האימון. המאמר עוסק בסיכון כללי ואינו מדווח על תקרית במערכת מסוימת.",
+        "en": "In a Science perspective, researchers propose a way to assess the risk that clinical AI models could expose information about patients, even when personal identifiers have been removed from the training data. The article discusses a general risk and does not report a breach in a specific system."
+      },
+      "source": {
+        "name": "Science · perspective on clinical AI privacy",
+        "url": "https://science.org/doi/10.1126/science.aeh8575"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    }
+  ]
+}
