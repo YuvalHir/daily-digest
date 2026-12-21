@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 52,
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "מדדי S&P 500 והדאו עלו בתחילת שבוע המסחר המקוצר",
+    "en": "The S&P 500 and Dow rose early in the shortened trading week"
+  },
+  "topSummary": {
+    "he": "מדדי S&P 500 והדאו עלו בתחילת המסחר, בעוד נאסד״ק 100 ירד מעט. אנתרופיק ירדה בחדות ביום הצטרפותה למדד.",
+    "en": "The S&P 500 and Dow rose early, while the Nasdaq 100 edged lower. Anthropic fell sharply on its first day in the index."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "ANT",
+    "ASTS",
+    "TT"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-early",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early trading"
+      },
+      "headline": {
+        "he": "מדדי S&P 500 והדאו עלו בתחילת שבוע המסחר המקוצר, ונאסד״ק 100 ירד",
+        "en": "The S&P 500 and Dow rose early in the shortened trading week, while the Nasdaq 100 fell"
+      },
+      "summary": {
+        "he": "כ-50 דקות אחרי הפתיחה, מדד S&P 500 עלה ב-0.48% ל-7,336.47 נקודות, הדאו ג׳ונס עלה ב-0.35% ל-49,745.80 והנאסד״ק המשולב עלה ב-0.32% ל-24,967.82, לפי CNBC ב-{{time:sp}}. נאסד״ק 100 ירד ב-0.32% ל-27,736.53 ומדד התנודתיות VIX נותר ללא שינוי ברמה של 17.39 ב-{{time:ndx}}. אלה נתוני מסחר תוך-יומיים, לא שערי הפתיחה או הנעילה. לפי CNBC, המדדים המובילים עלו בשלושת ימי המסחר האחרונים בשבוע שעבר.",
+        "en": "About 50 minutes into the session, the S&P 500 was up 0.48% at 7,336.47, the Dow was up 0.35% at 49,745.80 and the Nasdaq Composite was up 0.32% at 24,967.82, per CNBC at {{time:sp}}. The Nasdaq 100 was down 0.32% at 27,736.53 and the VIX was unchanged at 17.39 at {{time:ndx}}. These are intraday snapshots, not opening or closing levels. CNBC reported that the major indexes rose in the last three sessions of the previous week."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "CNBC · Monday market coverage",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-21T15:20:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-21T15:20:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-21T15:20:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-21T15:21:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-21T15:21:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-index",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "מניות · הרכב המדדים",
+        "en": "Stocks · index changes"
+      },
+      "headline": {
+        "he": "אנתרופיק ירדה בכ-10% בתחילת המסחר ביום הצטרפותה לנאסד״ק 100",
+        "en": "Anthropic fell about 10% in early trading on its first day in the Nasdaq 100"
+      },
+      "summary": {
+        "he": "מניית אנתרופיק ירדה ב-10.30% ל-139.10 דולר ב-{{time:ant}}, לפי CNBC, אחרי שסגרה ביום שישי בעלייה של 12.78%. הצטרפות החברה לנאסד״ק 100 נכנסה לתוקף לפני פתיחת המסחר ביום שני, כפי שנאסד״ק הודיעה ב-3 בדצמבר. הירידה היא נתון מתוך המסחר, לא שער הסגירה.",
+        "en": "Anthropic was down 10.30% at $139.10 at {{time:ant}}, according to CNBC, after closing up 12.78% on Friday. Its Nasdaq 100 inclusion took effect before Monday's open, as Nasdaq announced on December 3. The decline is an intraday snapshot, not a closing price."
+      },
+      "source": {
+        "name": "CNBC · Anthropic · {{time:ant}}",
+        "url": "https://www.cnbc.com/quotes/ANT"
+      },
+      "secondarySources": [
+        {
+          "name": "Nasdaq · index inclusion notice",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        }
+      ],
+      "timeRefs": {
+        "ant": {
+          "at": "2026-12-21T15:21:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "ast-carrier-partnership",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "תקשורת · לוויינים",
+        "en": "Telecom · satellite service"
+      },
+      "headline": {
+        "he": "מיזם של שלוש מפעילות סלולר בחר ב-AST SpaceMobile כשותפת הלוויין הראשונה",
+        "en": "Three US carriers' joint venture picked AST SpaceMobile as its first satellite partner"
+      },
+      "summary": {
+        "he": "המיזם המשותף של AT&T, טי-מובייל וורייזון בחר ב-AST SpaceMobile כשותפה האסטרטגית הראשונה לחיבור ישיר בין לוויינים לטלפונים סלולריים, לפי הודעת AT&T. השותפות עדיין כפופה למשא ומתן ולחתימה על הסכמים סופיים. מניית AST עלתה ב-23.72% ל-34.79 דולר ב-{{time:ast}}, לפי CNBC.",
+        "en": "The joint venture of AT&T, T-Mobile and Verizon chose AST SpaceMobile as its first strategic partner for direct-to-phone satellite service, according to AT&T. The partnership is subject to negotiation and signing of definitive agreements. AST shares were up 23.72% at $34.79 at {{time:ast}}, according to CNBC."
+      },
+      "source": {
+        "name": "AT&T · joint venture announcement",
+        "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · AST SpaceMobile · {{time:ast}}",
+          "url": "https://www.cnbc.com/quotes/ASTS"
+        }
+      ],
+      "timeRefs": {
+        "ast": {
+          "at": "2026-12-21T15:20:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "trane-baltimore-aircoil",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "עסקאות · מערכות קירור",
+        "en": "Deals · cooling systems"
+      },
+      "headline": {
+        "he": "טריין טכנולוג׳יז חתמה על הסכם לרכישת בולטימור איירקויל ב-6.75 מיליארד דולר",
+        "en": "Trane Technologies signed a $6.75 billion deal to buy Baltimore Aircoil"
+      },
+      "summary": {
+        "he": "טריין טכנולוג׳יז הודיעה שחתמה על הסכם לרכישת בולטימור איירקויל, יצרנית מערכות לסילוק חום, תמורת 6.75 מיליארד דולר, או 6.23 מיליארד דולר לאחר הטבות מס. החברה צופה שהעסקה תושלם לקראת סוף הרבעון השני של 2027, בכפוף לתנאי סגירה ולאישורים רגולטוריים.",
+        "en": "Trane Technologies said it signed an agreement to buy Baltimore Aircoil, a maker of heat-rejection systems, for $6.75 billion, or $6.23 billion net of tax benefits. Trane expects the deal to close late in the second quarter of 2027, subject to closing conditions and regulatory approvals."
+      },
+      "source": {
+        "name": "Trane Technologies · acquisition announcement",
+        "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    },
+    {
+      "id": "esh-bank-license",
+      "section": "israel",
+      "priority": 5,
+      "kicker": {
+        "he": "ישראל · בנקאות",
+        "en": "Israel · banking"
+      },
+      "headline": {
+        "he": "בנק ישראל הסיר את ההגבלות מרישיונו של הבנק הדיגיטלי אש",
+        "en": "The Bank of Israel lifted the license restrictions on digital bank Esh"
+      },
+      "summary": {
+        "he": "בנק ישראל הודיע שבנק אש השלים את שלב ההקמה ועמד בדרישות הרישוי, ולכן הוסרו ההגבלות מרישיונו. לפי כלכליסט, בשלב זה הצטרפות מיידית אפשרית רק בהזמנה מלקוח קיים.",
+        "en": "The Bank of Israel said Esh completed its setup phase and met its licensing requirements, and the central bank removed the restrictions from its license. According to Calcalist, immediate signup is currently available only by invitation from an existing customer."
+      },
+      "source": {
+        "name": "Bank of Israel · licensing announcement",
+        "url": "https://www.boi.org.il/publications/pressreleases/21-12-2026b/"
+      },
+      "secondarySources": [
+        {
+          "name": "Calcalist · signup details",
+          "url": "https://www.calcalist.co.il/local_news/article/h15ssdizme"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "nyse-holiday-hours",
+      "section": "markets",
+      "priority": 6,
+      "kicker": {
+        "he": "לוח מסחר · חג המולד",
+        "en": "Trading calendar · Christmas"
+      },
+      "headline": {
+        "he": "בורסת ניו יורק תסגור מוקדם ביום חמישי ולא יתקיים בה מסחר ביום שישי",
+        "en": "The NYSE will close early Thursday and stay closed Friday"
+      },
+      "summary": {
+        "he": "לפי לוח החגים של NYSE, המסחר הרגיל במניות יסתיים ביום חמישי, 24 בדצמבר, ב-13:00 בניו יורק (20:00 בירושלים), והבורסה תהיה סגורה ביום שישי, 25 בדצמבר, בחג המולד.",
+        "en": "The NYSE holiday calendar lists a 1:00 PM New York close for regular equity trading on Thursday, December 24 (8:00 PM in Jerusalem), and a full closure on Friday, December 25, for Christmas."
+      },
+      "source": {
+        "name": "NYSE · holiday calendar",
+        "url": "https://www.nyse.com/trade/hours-calendars"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    }
+  ]
+}
