@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 53,
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T23:59:00+02:00",
+  "editionType": "close",
+  "editionSlug": "2359-close",
+  "editorialLead": {
+    "he": "מניות הטכנולוגיה הובילו יום רביעי ברציפות של עליות בוול סטריט",
+    "en": "Tech stocks led Wall Street to a fourth straight gain"
+  },
+  "topSummary": {
+    "he": "מניות הטכנולוגיה הובילו את וול סטריט ליום רביעי ברציפות של עליות. אנתרופיק ירדה ביום הצטרפותה לנאסד״ק 100 והשיקה שני מודלים של Claude.",
+    "en": "Technology stocks led Wall Street to a fourth straight gain. Anthropic fell on its first day in the Nasdaq 100 and released two Claude models."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "GOOGL",
+    "ANT",
+    "ASTS"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^GSPC",
+      "range": "1d",
+      "label": {
+        "he": "S&P 500",
+        "en": "S&P 500"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-close",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · נעילה",
+        "en": "Wall Street · close"
+      },
+      "headline": {
+        "he": "מניות הטכנולוגיה הובילו את וול סטריט ליום רביעי ברציפות של עליות",
+        "en": "Tech stocks led Wall Street to a fourth straight gain"
+      },
+      "summary": {
+        "he": "מדד S&P 500 עלה ב-0.66% ל-7,349.16 נקודות והדאו ג׳ונס עלה ב-0.45% ל-49,799.83, לפי נתוני הסגירה שהציגה CNBC ב-{{time:sp}}. הנאסד״ק המשולב עלה ב-0.52% ל-25,017.28 ונאסד״ק 100 עלה ב-0.26% ל-27,897.92. מדד התנודתיות VIX ירד ב-2.24% ל-17.00, לפי CNBC ב-{{time:vix}}. לפי רויטרס, מניות הטכנולוגיה הובילו את העליות, ושלושת המדדים המרכזיים עלו זה היום הרביעי ברציפות. אלפבית נסגרה בעלייה של 2.72%.",
+        "en": "The S&P 500 gained 0.66% to close at 7,349.16 and the Dow rose 0.45% to 49,799.83, according to CNBC's closing data displayed at {{time:sp}}. The Nasdaq Composite gained 0.52% to 25,017.28 and the Nasdaq 100 rose 0.26% to 27,897.92. The VIX fell 2.24% to 17.00 in CNBC's data at {{time:vix}}. Reuters reported that technology stocks led the rally and all three major indexes rose for a fourth straight session. Alphabet closed up 2.72%."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · Nasdaq Composite",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Nasdaq 100",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "CNBC · Alphabet regular close",
+          "url": "https://www.cnbc.com/quotes/GOOGL"
+        },
+        {
+          "name": "Reuters · closing report",
+          "url": "https://www.streetinsider.com/Reuters/Wall+St+closes+higher+for+fourth+straight+day+as+Alphabet%2C+Meta+climb/27498252.html"
+        },
+        {
+          "name": "CNBC · market wrap",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-21T21:43:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-21T21:43:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-21T21:15:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "טכנולוגיה · אנתרופיק",
+        "en": "Technology · Anthropic"
+      },
+      "headline": {
+        "he": "אנתרופיק סגרה בירידה של 4.24% ביום הצטרפותה לנאסד״ק 100 והשיקה שני מודלים",
+        "en": "Anthropic closed down 4.24% on its first day in the Nasdaq 100 and released two models"
+      },
+      "summary": {
+        "he": "אנתרופיק נסגרה ב-148.50 דולר, ירידה של 4.24%, לפי CNBC. הצטרפותה לנאסד״ק 100 נכנסה לתוקף לפני פתיחת המסחר, כפי שהודיעה נאסד״ק מוקדם יותר בדצמבר. בנפרד, אנתרופיק הודיעה ש-Claude Opus 5.6 ו-Claude Sonnet 5.6 זמינים החל מיום שני. החברה מייעדת אותם בין היתר לכתיבת קוד ולעבודה מקצועית.",
+        "en": "Anthropic closed at $148.50, down 4.24%, according to CNBC. It joined the Nasdaq 100 before the open, as Nasdaq announced earlier in December. Separately, Anthropic said Claude Opus 5.6 and Claude Sonnet 5.6 became available Monday. The company designed them in part for coding and professional work."
+      },
+      "source": {
+        "name": "CNBC · Anthropic regular close",
+        "url": "https://www.cnbc.com/quotes/ANT"
+      },
+      "secondarySources": [
+        {
+          "name": "Nasdaq · index inclusion notice",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "name": "Anthropic · Claude release notes",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "ast-regular-close",
+      "section": "tech",
+      "priority": 3,
+      "kicker": {
+        "he": "תקשורת · לוויינים",
+        "en": "Telecom · satellite service"
+      },
+      "headline": {
+        "he": "AST SpaceMobile סגרה בעלייה של 16.75% אחרי שנבחרה לשותפת הלוויין של מיזם הסלולר",
+        "en": "AST SpaceMobile closed up 16.75% after a carrier joint venture selected it as a satellite partner"
+      },
+      "summary": {
+        "he": "מניית AST SpaceMobile נסגרה ב-32.83 דולר, עלייה של 16.75%, לפי CNBC. המיזם המשותף של AT&T, טי-מובייל וורייזון בחר בחברה כשותפה האסטרטגית הראשונה שלו לחיבור ישיר בין לוויינים לטלפונים סלולריים. לפי הודעת AT&T, הצדדים עדיין צריכים לנהל משא ומתן ולחתום על הסכמים סופיים.",
+        "en": "AST SpaceMobile closed at $32.83, up 16.75%, according to CNBC. The joint venture of AT&T, T-Mobile and Verizon picked the company as its first strategic partner for direct-to-phone satellite service. AT&T said the parties still need to negotiate and sign definitive agreements."
+      },
+      "source": {
+        "name": "CNBC · AST SpaceMobile regular close",
+        "url": "https://www.cnbc.com/quotes/ASTS"
+      },
+      "secondarySources": [
+        {
+          "name": "AT&T · joint venture announcement",
+          "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "oil-settlements",
+      "section": "markets",
+      "priority": 4,
+      "kicker": {
+        "he": "אנרגיה · סגירת חוזים",
+        "en": "Energy · futures settlements"
+      },
+      "headline": {
+        "he": "חוזי הנפט עלו: WTI נסגר ב-81.94 דולר וברנט ב-90.61 דולר",
+        "en": "Oil futures rose, with WTI settling at $81.94 and Brent at $90.61"
+      },
+      "summary": {
+        "he": "חוזה WTI לינואר נסגר ב-81.94 דולר לחבית, עלייה של 0.85%, וחוזה ברנט לפברואר נסגר ב-90.61 דולר לחבית, עלייה של 0.66%, לפי דיווחי הסליקה של FirstSquawk ב-{{time:wti}} וב-{{time:brent}}.",
+        "en": "January WTI settled at $81.94 a barrel, up 0.85%, and February Brent settled at $90.61 a barrel, up 0.66%, according to FirstSquawk's settlement reports at {{time:wti}} and {{time:brent}}."
+      },
+      "source": {
+        "name": "@FirstSquawk · {{time:wti}}",
+        "url": "https://x.com/FirstSquawk/status/2135095946375811099"
+      },
+      "secondarySources": [
+        {
+          "name": "@FirstSquawk · {{time:brent}}",
+          "url": "https://x.com/FirstSquawk/status/2135100942941036922"
+        },
+        {
+          "name": "Xinhua · contract settlement cross-check",
+          "url": "https://english.news.cn/20261222/d5a0c2517c694750bd5e4e4573a1cbf0/c.html"
+        }
+      ],
+      "timeRefs": {
+        "wti": {
+          "at": "2026-12-21T19:31:56+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "brent": {
+          "at": "2026-12-21T19:51:47+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "israel-forecast-tase",
+      "section": "israel",
+      "priority": 5,
+      "kicker": {
+        "he": "ישראל · תחזית ובורסה",
+        "en": "Israel · growth outlook and markets"
+      },
+      "headline": {
+        "he": "האוצר צופה צמיחה של 6.3% ב-2027, או 4.5% בניכוי ייצור בחו״ל",
+        "en": "Israel's Treasury projects 6.3% growth in 2027, or 4.5% excluding overseas production"
+      },
+      "summary": {
+        "he": "לפי כלכליסט, אגף הכלכלן הראשי במשרד האוצר צופה צמיחה של 6.3% ב-2027. בניכוי הייצור בחו״ל של חברות ישראליות, התחזית היא 4.5%. בנפרד, מדד ת״א-35 ירד ב-0.65% ות״א-125 ב-0.92%, בהובלת מניות הבנייה והנדל״ן, לפי סיכום הבורסה ב-{{time:tase}}.",
+        "en": "The Finance Ministry's chief economist division projects 6.3% growth in 2027, or 4.5% excluding production abroad by Israeli companies, Calcalist reported. Separately, the TA-35 fell 0.65% and the TA-125 fell 0.92%, with construction and real estate leading the declines, according to the exchange's wrap at {{time:tase}}."
+      },
+      "source": {
+        "name": "Calcalist · Treasury forecast",
+        "url": "https://www.calcalist.co.il/local_news/article/bygu53uz7l"
+      },
+      "secondarySources": [
+        {
+          "name": "@TASE_IL · {{time:tase}}",
+          "url": "https://x.com/TASE_IL/status/2135044426938327193"
+        }
+      ],
+      "timeRefs": {
+        "tase": {
+          "at": "2026-12-21T16:07:13+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      }
+    },
+    {
+      "id": "starship-flight16",
+      "section": "tech",
+      "priority": 6,
+      "kicker": {
+        "he": "מעבר לכותרות · חלל",
+        "en": "Beyond the headlines · space"
+      },
+      "headline": {
+        "he": "ספייס־אקס תפסה את המאיץ בניסוי סטארשיפ 16; ניסיון החזרת השלב העליון צפוי ביום שלישי",
+        "en": "SpaceX caught the booster on Starship flight 16; the upper-stage return attempt was expected Tuesday"
+      },
+      "summary": {
+        "he": "לפי Space.com, מגדל השיגור בטקסס תפס את מאיץ ה-Super Heavy לאחר שיגור ניסוי הטיסה ה-16 של סטארשיפ. ניסיון החזרת השלב העליון צפוי ביום שלישי, 22 בדצמבר, אם הבדיקות יאפשרו זאת.",
+        "en": "Space.com reported that the launch tower in Texas caught the Super Heavy booster after Starship lifted off on its 16th test flight. An attempt to return the upper stage was expected on Tuesday, December 22, if checks went as planned."
+      },
+      "source": {
+        "name": "Space.com · flight 16 report",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    }
+  ]
+}
