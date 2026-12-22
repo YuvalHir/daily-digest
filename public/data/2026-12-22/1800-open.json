@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "2.0",
+  "editionNumber": 54,
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T18:00:00+02:00",
+  "editionType": "open",
+  "editionSlug": "1800-open",
+  "editorialLead": {
+    "he": "מניות השבבים נחלשו והנאסד״ק ירד בתחילת המסחר",
+    "en": "Chip stocks weakened and the Nasdaq fell in early trading"
+  },
+  "topSummary": {
+    "he": "מניות השבבים והנאסד״ק ירדו בתחילת המסחר בוול סטריט. הצעת החוק האמריקאית לפיקוח על יצוא שבבים עברה בשני בתי הקונגרס והועברה לנשיא.",
+    "en": "Chip stocks and the Nasdaq fell in early Wall Street trading. The US chip export bill cleared both chambers of Congress and went to the president."
+  },
+  "marketRibbon": [],
+  "contextSymbols": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^NDX",
+    "^VIX",
+    "AMD",
+    "NVDA"
+  ],
+  "heroCharts": [
+    {
+      "symbol": "^IXIC",
+      "range": "1d",
+      "label": {
+        "he": "נאסד״ק משולב",
+        "en": "Nasdaq Composite"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-street-early",
+      "section": "markets",
+      "priority": 1,
+      "kicker": {
+        "he": "וול סטריט · תחילת המסחר",
+        "en": "Wall Street · early trading"
+      },
+      "headline": {
+        "he": "הנאסד״ק ירד בכ-1% בתחילת המסחר, ומניות השבבים נחלשו",
+        "en": "The Nasdaq fell about 1% in early trading as chip stocks weakened"
+      },
+      "summary": {
+        "he": "כשעה אחרי הפתיחה, מדד S&P 500 ירד ב-0.46% ל-7,315.56 נקודות, הנאסד״ק המשולב ירד ב-0.99% ל-24,768.66 ונאסד״ק 100 ירד ב-1.37%. הדאו ג׳ונס עלה ב-0.05% ומדד התנודתיות VIX עלה ב-1.94% ל-17.33. אנבידיה ירדה ב-3.70% ו-AMD ב-6.77%. כל הנתונים הם תמונת מצב של CNBC ב-{{time:sp}}, לא שערי פתיחה או נעילה.",
+        "en": "About an hour into the session, the S&P 500 was down 0.46% at 7,315.56, the Nasdaq Composite was down 0.99% at 24,768.66 and the Nasdaq 100 fell 1.37%. The Dow edged up 0.05%, while the VIX rose 1.94% to 17.33. Nvidia was down 3.70% and AMD was down 6.77%. These are CNBC intraday snapshots at {{time:sp}}, not opening or closing levels."
+      },
+      "source": {
+        "name": "CNBC · S&P 500 · {{time:sp}}",
+        "url": "https://www.cnbc.com/quotes/.SPX"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · Nasdaq Composite · {{time:nas}}",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "name": "CNBC · Nasdaq 100 · {{time:ndx}}",
+          "url": "https://www.cnbc.com/quotes/.NDX"
+        },
+        {
+          "name": "CNBC · Dow Jones · {{time:dow}}",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "name": "CNBC · VIX · {{time:vix}}",
+          "url": "https://www.cnbc.com/quotes/.VIX"
+        },
+        {
+          "name": "CNBC · Nvidia · {{time:nvda}}",
+          "url": "https://www.cnbc.com/quotes/NVDA"
+        },
+        {
+          "name": "CNBC · AMD · {{time:amd}}",
+          "url": "https://www.cnbc.com/quotes/AMD"
+        }
+      ],
+      "timeRefs": {
+        "sp": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nas": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "ndx": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "dow": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "vix": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "nvda": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        },
+        "amd": {
+          "at": "2026-12-22T15:31:00+00:00",
+          "timeZone": "UTC",
+          "precision": "minute"
+        }
+      },
+      "isLead": true,
+      "marketCharts": [
+        {
+          "symbol": "^GSPC",
+          "range": "1d"
+        },
+        {
+          "symbol": "^IXIC",
+          "range": "1d"
+        }
+      ]
+    },
+    {
+      "id": "us-chip-export-bill",
+      "section": "tech",
+      "priority": 2,
+      "kicker": {
+        "he": "שבבים · מדיניות סחר",
+        "en": "Chips · trade policy"
+      },
+      "headline": {
+        "he": "שני בתי הקונגרס אישרו את הצעת החוק להגבלת יצוא שבבים מתקדמים",
+        "en": "Both chambers of Congress passed a bill to restrict advanced chip exports"
+      },
+      "summary": {
+        "he": "בית הנבחרים האמריקאי אישר את הצעת חוק S. 6088, לאחר שהסנאט אישר אותה. לפי הודעת ועדת בית הנבחרים, ההצעה כוללת אימות מיקום של שבבים ונועדה לתאם את הגבלות היצוא של ציוד לייצור שבבים עם בעלות בריתה של ארה״ב. ההצעה הועברה לנשיא; אישור הקונגרס אינו כניסה לתוקף.",
+        "en": "The US House passed S. 6088, the Export Controls Modernization Act, after the Senate cleared it. The House committee said the bill includes chip location verification and seeks to align allied export controls on semiconductor manufacturing equipment with US rules. The bill went to the president; congressional passage does not put its provisions into effect."
+      },
+      "source": {
+        "name": "House Select Committee · S. 6088 announcement",
+        "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+      },
+      "secondarySources": [
+        {
+          "name": "CNBC · congressional passage",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "name": "GovInfo · enrolled bill",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "us-consumer-confidence",
+      "section": "markets",
+      "priority": 3,
+      "kicker": {
+        "he": "מאקרו · ארה״ב",
+        "en": "Macro · US data"
+      },
+      "headline": {
+        "he": "מדד אמון הצרכנים של Conference Board ירד ל-92.2 בדצמבר",
+        "en": "The Conference Board consumer confidence index fell to 92.2 in December"
+      },
+      "summary": {
+        "he": "מדד אמון הצרכנים של Conference Board ירד ב-10.2 נקודות ל-92.2 בדצמבר, לעומת נתון מתוקן של 102.4 בנובמבר. לפי הארגון, מדד הציפיות לטווח הקצר בנוגע להכנסה, לעסקים ולשוק העבודה ירד ל-73.8. בנפרד, מדד מחירי ההוצאה לצריכה פרטית (PCE) לנובמבר צפוי להתפרסם ביום רביעי.",
+        "en": "The Conference Board consumer confidence index fell 10.2 points to 92.2 in December from a revised 102.4 in November. Its index of short-term expectations for income, business and labor market conditions fell to 73.8. Separately, the November personal consumption expenditures (PCE) price index is due Wednesday."
+      },
+      "source": {
+        "name": "The Conference Board · December release",
+        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+      },
+      "secondarySources": [
+        {
+          "name": "BEA · November release schedule",
+          "url": "https://www.bea.gov/node/43028"
+        },
+        {
+          "name": "CNBC · Tuesday market coverage",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "energix-golan",
+      "section": "israel",
+      "priority": 4,
+      "kicker": {
+        "he": "ישראל · אנרגיה",
+        "en": "Israel · energy"
+      },
+      "headline": {
+        "he": "אנרג׳יקס ביטלה את פרויקט טורבינות הרוח בגולן ומתכוונת לתבוע את המדינה",
+        "en": "Energix canceled its Golan wind project and intends to take legal action"
+      },
+      "summary": {
+        "he": "אנרג׳יקס דיווחה לבורסה שהחליטה להפסיק את פרויקט אר״ן בצפון רמת הגולן ולפעול להגשת תביעה נגד המדינה. לפי כלכליסט, הפרויקט כלל תכנון להקמת 21 טורבינות רוח. הדיווח על הכוונה לתבוע אינו הודעה על הגשת תביעה.",
+        "en": "Energix told the Tel Aviv Stock Exchange that it decided to discontinue the Aran project in the northern Golan Heights and intends to pursue legal action against the state. Calcalist reported that the project called for 21 wind turbines. The disclosure states an intent to sue, not that a lawsuit has been filed."
+      },
+      "source": {
+        "name": "TASE · Energix filing",
+        "url": "https://maya.tase.co.il/en/reports/companies/1790328"
+      },
+      "secondarySources": [
+        {
+          "name": "Calcalist · project details",
+          "url": "https://www.calcalist.co.il/market/article/b1zorjv11mx"
+        }
+      ],
+      "timeRefs": {}
+    },
+    {
+      "id": "starship-upper-stage",
+      "section": "tech",
+      "priority": 5,
+      "kicker": {
+        "he": "מעבר לכותרות · חלל",
+        "en": "Beyond the headlines · space"
+      },
+      "headline": {
+        "he": "ספייס־אקס מתכננת לנסות לתפוס את השלב העליון של סטארשיפ",
+        "en": "SpaceX plans to attempt a catch of Starship's upper stage"
+      },
+      "summary": {
+        "he": "לאחר שמגדל השיגור תפס את מאיץ ה-Super Heavy ביום שני בניסוי הטיסה ה-16 של סטארשיפ, ספייס־אקס מתכננת לנסות לתפוס גם את השלב העליון. לפי Space.com, הניסיון צפוי ביום שלישי בסביבות 14:45 בניו יורק (21:45 בירושלים), אם הטיסה תתקדם כמתוכנן.",
+        "en": "After the launch tower caught Starship's Super Heavy booster during flight 16 on Monday, SpaceX plans to attempt a catch of the upper stage as well. Space.com reported that the attempt was expected around 2:45 PM New York time (9:45 PM in Jerusalem) on Tuesday, if the flight went as planned."
+      },
+      "source": {
+        "name": "Space.com · planned upper-stage catch",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
+      },
+      "secondarySources": [],
+      "timeRefs": {}
+    }
+  ]
+}
